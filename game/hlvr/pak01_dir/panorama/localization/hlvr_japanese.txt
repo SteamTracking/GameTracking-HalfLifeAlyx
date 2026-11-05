@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"続行"
 "HLVR_MainMenu_LoadGame"					"ロード"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"クオリティ"
 "HLVR_Options_Graphics_desc"					 "パフォーマンス設定は自動で選択されます\n\nこちらを変更するとフレームレートに影響が出る場合があります"
 
+"HLVR_Options_Graphics_Category"				"グラフィック"
+"HLVR_Options_Graphics_Quality"					"画質"
+"HLVR_Options_Graphics_Performance"				"パフォーマンス"
+
 "HLVR_Options_Graphics_Textures_Base"			"テクスチャ"
 "HLVR_Options_Graphics_Textures_Desc"			"テクスチャの質を設定\n\nテクスチャの質はクオリティ設定で個別に設定可能です"
 "HLVR_Options_Graphics_Textures_Low"			"低"
 "HLVR_Options_Graphics_Textures_Medium"	"中"
 "HLVR_Options_Graphics_Textures_High"		"高"
 "HLVR_Options_Graphics_Textures_Ultra"		"最高"
+
+"HLVR_Options_Graphics_foveated_rendering"	"中心窩レンダリング"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"中心窩レンダリングは、アイトラッキングデータを利用して、視線が向けられていない領域の描画品質を下げることで、パフォーマンスを向上させる技術です。これを利用するには、VRヘッドセットの設定でアイトラッキングデータの共有を有効にする必要があります。"
 
 "HLVR_Options_Graphics_Shadows_Base"			"シャドウ"
 "HLVR_Options_Graphics_Shadows_Low"			"低"
@@ -698,6 +705,7 @@
 "HLVR_Commentary_Breakable_Glass"					"割れるガラス"
 "HLVR_Commentary_Weapon_Upgrades"					"武器の強化"
 "HLVR_Commentary_Comfort_Pacing"					"快適なプレイとペース"
+"HLVR_Commentary_Art_Pacing"						"アート＆ペース"
 "HLVR_Commentary_Headcrab_Foreshadowing"			"ヘッドクラブの前振り"
 
 // a2_hideout
@@ -1150,5 +1158,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"ワークショップタグ"
+
+"Workshop_Tag_AddonType"				"アドオンタイプ"
+"Workshop_Tag_AddonType_Maps"			"マップ"
+"Workshop_Tag_AddonType_Mods"			"ゲームMOD＆置き換えコンテンツ"
+"Workshop_Tag_AddonType_DevResources"	"開発者用リソース"
+"Workshop_Tag_AddonType_Other"			"その他のアドオンタイプ"
+
+"Workshop_Tag_GameContent"				"ゲームコンテンツ"
+"Workshop_Tag_GameContent_AssetPacks"	"アセットパック"
+"Workshop_Tag_GameContent_Prefabs"		"プレハブ"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"武器"
+"Workshop_Tag_GameContent_Models"		"モデル"
+"Workshop_Tag_GameContent_Textures"		"テクスチャ"
+"Workshop_Tag_GameContent_Sounds"		"サウンド"
+"Workshop_Tag_GameContent_Particles"	"パーティクル"
+"Workshop_Tag_GameContent_QualityOfLife"	"利便性向上"
+"Workshop_Tag_GameContent_CustomMechanics"	"カスタムメカニクス"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"スクリプト＆AI"
+"Workshop_Tag_GameContent_Misc"				"その他のコンテンツ"
+
+"Workshop_Tag_GameplayGenre"			"ゲームプレイジャンル"
+"Workshop_Tag_GameplayGenre_HLALike"	"HL:Aキャンペーン系"
+"Workshop_Tag_GameplayGenre_Action"		"アクション"
+"Workshop_Tag_GameplayGenre_Puzzle"		"パズル"
+"Workshop_Tag_GameplayGenre_Showcase"	"ショーケース＆景観"
+"Workshop_Tag_GameplayGenre_Platforming"	"プラットフォーム＆クライミング"
+"Workshop_Tag_GameplayGenre_Adventure" "アドベンチャー"
+"Workshop_Tag_GameplayGenre_Stealth"	"ステルス"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"アーケード＆ミニゲーム"
+"Workshop_Tag_GameplayGenre_Sandbox"	"サンドボックス"
+"Workshop_Tag_GameplayGenre_Other"		"その他のジャンル"
+
+"Workshop_Tag_Environment"				"環境"
+"Workshop_Tag_Environment_Urban"		"都市"
+"Workshop_Tag_Environment_Xenfestation"	"ゼンの蔓延"
+"Workshop_Tag_Environment_Combine"		"コンバインの建造物"
+"Workshop_Tag_Environment_Rural"		"田舎"
+"Workshop_Tag_Environment_Nature"		"自然"
+"Workshop_Tag_Environment_Industrial"	"インダストリアル"
+"Workshop_Tag_Environment_Underground"	"地下"
+"Workshop_Tag_Environment_Exotic"		"エキゾチック"
+"Workshop_Tag_Environment_Snow"			"雪"
+"Workshop_Tag_Environment_Water"		"水"
+"Workshop_Tag_Environment_Other"		"その他の環境"
+
+"Workshop_Tag_Theme"					"テーマ"
+"Workshop_Tag_Theme_Valve"				"Valveゲーム"
+"Workshop_Tag_Theme_Recreations"		"二次創作＆リメイク"
+"Workshop_Tag_Theme_Ports"				"移植コンテンツ"
+"Workshop_Tag_Theme_OpenWorld"			"オープンワールド"
+"Workshop_Tag_Theme_Defense"			"ディフェンス＆アリーナ"
+"Workshop_Tag_Theme_Vehicle"			"車両"
+"Workshop_Tag_Theme_Horror"				"ホラー"
+"Workshop_Tag_Theme_SciFi"				"SF"
+"Workshop_Tag_Theme_PopCulture"			"ポップカルチャー"
+"Workshop_Tag_Theme_Comedy"				"コメディー"
+"Workshop_Tag_Theme_Fantasy"			"ファンタジー"
+"Workshop_Tag_Theme_Musical"			"音楽"
+"Workshop_Tag_Theme_Crime"				"犯罪"
+"Workshop_Tag_Theme_Abstract"			"抽象"
+"Workshop_Tag_Theme_Historical"			"歴史"
+"Workshop_Tag_Theme_Seasonal"			"季節"
+"Workshop_Tag_Theme_Training"			"トレーニング"
+"Workshop_Tag_Theme_Educational"		"教育"
+"Workshop_Tag_Theme_Other"				"その他のテーマ"
+
+"Workshop_Tag_Enemies"					"敵＆NPCのタイプ"
+"Workshop_Tag_Enemies_Combine"			"コンバイン兵士"
+"Workshop_Tag_Enemies_Headcrabs"		"ヘッドクラブ"
+"Workshop_Tag_Enemies_Zombies"			"ゾンビ"
+"Workshop_Tag_Enemies_Antlions"			"アントライオン"
+"Workshop_Tag_Enemies_Jeff"				"ジェフ"
+"Workshop_Tag_Enemies_Friendlies"		"仲間キャラクター"
+"Workshop_Tag_Enemies_Other"			"その他の敵"
+
+"Workshop_Tag_Length"					"所要時間"
+"Workshop_Tag_Length_Short"				"短い（20分以内）"
+"Workshop_Tag_Length_Long"				"長い（1時間）"
+"Workshop_Tag_Length_Campaign"			"キャンペーン（2時間以上）"
+"Workshop_Tag_Length_Infinite"			"無限／ループ"
+
+"Workshop_Tag_Difficulty"				"難易度"
+"Workshop_Tag_Difficulty_NoCombat"		"戦闘なし"
+"Workshop_Tag_Difficulty_Beginner"		"初心者"
+"Workshop_Tag_Difficulty_Hardcore"		"ハードコア"
+
 } 
 }

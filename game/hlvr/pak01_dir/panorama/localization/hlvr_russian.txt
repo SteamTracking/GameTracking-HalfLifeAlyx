@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Продолжить"
 "HLVR_MainMenu_LoadGame"					"Загрузить сохранённую игру"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Качество"
 "HLVR_Options_Graphics_desc"					 "Настройки производительности игры задаются автоматически. Их изменение может повлиять на частоту кадров."
 
+"HLVR_Options_Graphics_Category"				"Графика"
+"HLVR_Options_Graphics_Quality"					"Качество"
+"HLVR_Options_Graphics_Performance"				"Производительность"
+
 "HLVR_Options_Graphics_Textures_Base"			"Текстуры"
 "HLVR_Options_Graphics_Textures_Desc"			"Задать качество текстур\n\nКачество текстур настраивается независимо от настроек качества производительности"
 "HLVR_Options_Graphics_Textures_Low"			"Низкое"
 "HLVR_Options_Graphics_Textures_Medium"	"Среднее"
 "HLVR_Options_Graphics_Textures_High"		"Высокое"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ультра"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Фовеальный рендеринг"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Фовеальный рендеринг использует данные об отслеживании глаз, чтобы повысить производительность за счёт снижения детализации там, куда игрок не смотрит. Для его использования необходимо предоставить доступ к данным об отслеживании движения глаз в настройках VR-шлема."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Тени"
 "HLVR_Options_Graphics_Shadows_Low"			"Низкое"
@@ -1150,5 +1157,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Метки в мастерской"
+
+"Workshop_Tag_AddonType"				"Тип аддона"
+"Workshop_Tag_AddonType_Maps"			"Карты"
+"Workshop_Tag_AddonType_Mods"			"Игровые модификации и замены"
+"Workshop_Tag_AddonType_DevResources"	"Ресурсы для разработчиков"
+"Workshop_Tag_AddonType_Other"			"Прочие аддоны"
+
+"Workshop_Tag_GameContent"				"Содержимое"
+"Workshop_Tag_GameContent_AssetPacks"	"Наборы ресурсов"
+"Workshop_Tag_GameContent_Prefabs"		"Префабы"
+"Workshop_Tag_GameContent_NPCs"			"Персонажи"
+"Workshop_Tag_GameContent_Weapons"		"Оружие"
+"Workshop_Tag_GameContent_Models"		"Модели"
+"Workshop_Tag_GameContent_Textures"		"Текстуры"
+"Workshop_Tag_GameContent_Sounds"		"Звуки"
+"Workshop_Tag_GameContent_Particles"	"Частицы"
+"Workshop_Tag_GameContent_QualityOfLife"	"Улучшения удобства"
+"Workshop_Tag_GameContent_CustomMechanics"	"Пользовательские механики"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Скрипты и ИИ"
+"Workshop_Tag_GameContent_Misc"				"Прочее содержимое"
+
+"Workshop_Tag_GameplayGenre"			"Жанр"
+"Workshop_Tag_GameplayGenre_HLALike"	"Похожие на кампанию HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Экшены"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Головоломки"
+"Workshop_Tag_GameplayGenre_Showcase"	"Демонстрации и постановки"
+"Workshop_Tag_GameplayGenre_Platforming"	"Платформинг и лазание"
+"Workshop_Tag_GameplayGenre_Adventure" "Приключения"
+"Workshop_Tag_GameplayGenre_Stealth"	"Стелс"
+"Workshop_Tag_GameplayGenre_RPG"		"Ролевые игры"
+"Workshop_Tag_GameplayGenre_Arcade"		"Аркадные и мини-игры"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Песочницы"
+"Workshop_Tag_GameplayGenre_Other"		"Другой жанр"
+
+"Workshop_Tag_Environment"				"Окружение"
+"Workshop_Tag_Environment_Urban"		"Город"
+"Workshop_Tag_Environment_Xenfestation"	"Зен-заражение"
+"Workshop_Tag_Environment_Combine"		"Постройки Альянса"
+"Workshop_Tag_Environment_Rural"		"Сельская местность"
+"Workshop_Tag_Environment_Nature"		"Природа"
+"Workshop_Tag_Environment_Industrial"	"Промзона"
+"Workshop_Tag_Environment_Underground"	"Подземелье"
+"Workshop_Tag_Environment_Exotic"		"Экзотическая местность"
+"Workshop_Tag_Environment_Snow"			"Снег"
+"Workshop_Tag_Environment_Water"		"Вода"
+"Workshop_Tag_Environment_Other"		"Другое окружение"
+
+"Workshop_Tag_Theme"					"Тема"
+"Workshop_Tag_Theme_Valve"				"Игры Valve"
+"Workshop_Tag_Theme_Recreations"		"Воссоздания и ремейки"
+"Workshop_Tag_Theme_Ports"				"Портированный контент"
+"Workshop_Tag_Theme_OpenWorld"			"Открытый мир"
+"Workshop_Tag_Theme_Defense"			"Оборона и арены"
+"Workshop_Tag_Theme_Vehicle"			"Транспорт"
+"Workshop_Tag_Theme_Horror"				"Хоррор"
+"Workshop_Tag_Theme_SciFi"				"Научная фантастика"
+"Workshop_Tag_Theme_PopCulture"			"Поп-культура"
+"Workshop_Tag_Theme_Comedy"				"Комедия"
+"Workshop_Tag_Theme_Fantasy"			"Фэнтези"
+"Workshop_Tag_Theme_Musical"			"Музыка"
+"Workshop_Tag_Theme_Crime"				"Преступления"
+"Workshop_Tag_Theme_Abstract"			"Абстрактные"
+"Workshop_Tag_Theme_Historical"			"История"
+"Workshop_Tag_Theme_Seasonal"			"Сезонные"
+"Workshop_Tag_Theme_Training"			"Тренировка"
+"Workshop_Tag_Theme_Educational"		"Обучающие"
+"Workshop_Tag_Theme_Other"				"Другая тема"
+
+"Workshop_Tag_Enemies"					"Типы врагов и персонажей"
+"Workshop_Tag_Enemies_Combine"			"Солдаты Альянса"
+"Workshop_Tag_Enemies_Headcrabs"		"Хедкрабы"
+"Workshop_Tag_Enemies_Zombies"			"Зомби"
+"Workshop_Tag_Enemies_Antlions"			"Муравьиные львы"
+"Workshop_Tag_Enemies_Jeff"				"Джефф"
+"Workshop_Tag_Enemies_Friendlies"		"Союзные компаньоны"
+"Workshop_Tag_Enemies_Other"			"Другие враги"
+
+"Workshop_Tag_Length"					"Продолжительность"
+"Workshop_Tag_Length_Short"				"Короткий (менее 20 минут)"
+"Workshop_Tag_Length_Long"				"Долгий (около часа)"
+"Workshop_Tag_Length_Campaign"			"Кампания (более 2 часов)"
+"Workshop_Tag_Length_Infinite"			"Бесконечный или зацикленный"
+
+"Workshop_Tag_Difficulty"				"Сложность"
+"Workshop_Tag_Difficulty_NoCombat"		"Без сражений"
+"Workshop_Tag_Difficulty_Beginner"		"Низкая"
+"Workshop_Tag_Difficulty_Hardcore"		"Высокая"
+
 } 
 }

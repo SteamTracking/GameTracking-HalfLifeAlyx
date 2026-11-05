@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Doorgaan"
 "HLVR_MainMenu_LoadGame"					"Opgeslagen spel laden"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Kwaliteit"
 "HLVR_Options_Graphics_desc"					 "De prestatie-instellingen van het spel worden automatisch ingesteld. Een aanpassing aan deze instellingen kan de framesnelheid beïnvloeden."
 
+"HLVR_Options_Graphics_Category"				"Graphics"
+"HLVR_Options_Graphics_Quality"					"Kwaliteit"
+"HLVR_Options_Graphics_Performance"				"Prestaties"
+
 "HLVR_Options_Graphics_Textures_Base"			"Texturen"
 "HLVR_Options_Graphics_Textures_Desc"			"Kwaliteit van texturen instellen\n\nTextuurkwaliteit wordt onafhankelijk van de prestatie-instellingen voor kwaliteit geconfigureerd"
 "HLVR_Options_Graphics_Textures_Low"			"Laag"
 "HLVR_Options_Graphics_Textures_Medium"	"Gemiddeld"
 "HLVR_Options_Graphics_Textures_High"		"Hoog"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Foveated rendering"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Foveated rendering gebruikt je oogvolgingsgegevens om de gebieden waar je ogen op dat moment niet naar kijken, op lagere kwaliteit te renderen. Dit zorgt voor betere prestaties bij het spelen. Je moet hiervoor het delen van gegevens over oogvolging inschakelen in de instellingen in je VR-headset."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Schaduwen"
 "HLVR_Options_Graphics_Shadows_Low"			"Laag"
@@ -681,5 +688,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Workshop-tags"
+
+"Workshop_Tag_AddonType"				"Type add-on"
+"Workshop_Tag_AddonType_Maps"			"Maps"
+"Workshop_Tag_AddonType_Mods"			"Spelmodificaties- en vervangingen"
+"Workshop_Tag_AddonType_DevResources"	"Ontwikkelaarsresources"
+"Workshop_Tag_AddonType_Other"			"Ander type add-on"
+
+"Workshop_Tag_GameContent"				"Spelinhoud"
+"Workshop_Tag_GameContent_AssetPacks"	"Elementpakketten"
+"Workshop_Tag_GameContent_Prefabs"		"Prefabs"
+"Workshop_Tag_GameContent_NPCs"			"NPC's"
+"Workshop_Tag_GameContent_Weapons"		"Wapens"
+"Workshop_Tag_GameContent_Models"		"Modellen"
+"Workshop_Tag_GameContent_Textures"		"Texturen"
+"Workshop_Tag_GameContent_Sounds"		"Geluiden"
+"Workshop_Tag_GameContent_Particles"	"Deeltjes"
+"Workshop_Tag_GameContent_QualityOfLife"	"Verbeteringen aan spelervaring"
+"Workshop_Tag_GameContent_CustomMechanics"	"Aangepaste mechanismen"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Scripts en AI"
+"Workshop_Tag_GameContent_Misc"				"Overige inhoud"
+
+"Workshop_Tag_GameplayGenre"			"Type gameplay"
+"Workshop_Tag_GameplayGenre_HLALike"	"Campagne in de stijl van HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Actie"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Puzzel"
+"Workshop_Tag_GameplayGenre_Showcase"	"Showcases en sfeer"
+"Workshop_Tag_GameplayGenre_Platforming"	"Platformen en klimmen"
+"Workshop_Tag_GameplayGenre_Adventure" "Avontuur"
+"Workshop_Tag_GameplayGenre_Stealth"	"Sluipen"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"Speelhal en minigames"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Ander type"
+
+"Workshop_Tag_Environment"				"Omgeving"
+"Workshop_Tag_Environment_Urban"		"Stad"
+"Workshop_Tag_Environment_Xenfestation"	"Xen-besmetting"
+"Workshop_Tag_Environment_Combine"		"Combine-constructies"
+"Workshop_Tag_Environment_Rural"		"Platteland"
+"Workshop_Tag_Environment_Nature"		"Natuur"
+"Workshop_Tag_Environment_Industrial"	"Industrieel"
+"Workshop_Tag_Environment_Underground"	"Ondergronds"
+"Workshop_Tag_Environment_Exotic"		"Exotisch"
+"Workshop_Tag_Environment_Snow"			"Sneeuw"
+"Workshop_Tag_Environment_Water"		"Water"
+"Workshop_Tag_Environment_Other"		"Andere omgeving"
+
+"Workshop_Tag_Theme"					"Thema"
+"Workshop_Tag_Theme_Valve"				"Valve-spellen"
+"Workshop_Tag_Theme_Recreations"		"Reproducties en remakes"
+"Workshop_Tag_Theme_Ports"				"Overgezette inhoud"
+"Workshop_Tag_Theme_OpenWorld"			"Open wereld"
+"Workshop_Tag_Theme_Defense"			"Verdediging en arena's"
+"Workshop_Tag_Theme_Vehicle"			"Voertuig"
+"Workshop_Tag_Theme_Horror"				"Horror"
+"Workshop_Tag_Theme_SciFi"				"Scifi"
+"Workshop_Tag_Theme_PopCulture"			"Popcultuur"
+"Workshop_Tag_Theme_Comedy"				"Humor"
+"Workshop_Tag_Theme_Fantasy"			"Fantasie"
+"Workshop_Tag_Theme_Musical"			"Musical"
+"Workshop_Tag_Theme_Crime"				"Misdaad"
+"Workshop_Tag_Theme_Abstract"			"Abstract"
+"Workshop_Tag_Theme_Historical"			"Historisch"
+"Workshop_Tag_Theme_Seasonal"			"Seizoensgebonden"
+"Workshop_Tag_Theme_Training"			"Training"
+"Workshop_Tag_Theme_Educational"		"Educatief"
+"Workshop_Tag_Theme_Other"				"Ander thema"
+
+"Workshop_Tag_Enemies"					"Type vijanden en NPC's"
+"Workshop_Tag_Enemies_Combine"			"Combine-soldaten"
+"Workshop_Tag_Enemies_Headcrabs"		"Hoofdkrabben"
+"Workshop_Tag_Enemies_Zombies"			"Zombies"
+"Workshop_Tag_Enemies_Antlions"			"Mierenleeuwen"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Vriendelijke bijpersonen"
+"Workshop_Tag_Enemies_Other"			"Andere vijand"
+
+"Workshop_Tag_Length"					"Duur"
+"Workshop_Tag_Length_Short"				"Kort (minder dan 20 min.)"
+"Workshop_Tag_Length_Long"				"Lang (een uur)"
+"Workshop_Tag_Length_Campaign"			"Campagne (2 uur of langer)"
+"Workshop_Tag_Length_Infinite"			"Oneindig/herhalend"
+
+"Workshop_Tag_Difficulty"				"Moeilijkheid"
+"Workshop_Tag_Difficulty_NoCombat"		"Zonder vechten"
+"Workshop_Tag_Difficulty_Beginner"		"Beginner"
+"Workshop_Tag_Difficulty_Hardcore"		"Hardcore"
+
 } 
 }

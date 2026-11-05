@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Pokračovat"
 "HLVR_MainMenu_LoadGame"					"Načíst uloženou hru"
@@ -297,7 +297,7 @@
 "HLVR_Options_SpectatorEye_left"				"Levé"
 "HLVR_Options_SpectatorEye_right"				"Pravé"
 
-"HLVR_Options_Graphics_Rendering"				"Renderování"
+"HLVR_Options_Graphics_Rendering"				"Vykreslování"
 "HLVR_Options_Graphics_Particles"				"Částice"
 "HLVR_Options_Graphics_Misc"					"Ostatní"
 "HLVR_Options_Graphics_Audio"					"Zvuk"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Kvalita"
 "HLVR_Options_Graphics_desc"					 "Nastavení výkonu hry jsou určována automaticky. Změna těchto hodnot může ovlivnit počet snímků za sekundu."
 
+"HLVR_Options_Graphics_Category"				"Grafika"
+"HLVR_Options_Graphics_Quality"					"Kvalita"
+"HLVR_Options_Graphics_Performance"				"Výkon"
+
 "HLVR_Options_Graphics_Textures_Base"			"Kvalita textur"
 "HLVR_Options_Graphics_Textures_Desc"			"Nastavuje kvalitu textur.\n\nKvalita textur je nezávislá na celkové kvalitě."
 "HLVR_Options_Graphics_Textures_Low"			"Nízká"
 "HLVR_Options_Graphics_Textures_Medium"	"Střední"
 "HLVR_Options_Graphics_Textures_High"		"Vysoká"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Foveované vykreslování"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Foveované vykreslování využívá data ze sledování očí, aby byly ve vyšší kvalitě vykreslovány pouze ty části obrazu, kam se díváš, vlivem čehož je zlepšen výkon hry. Nejprve však musíš v nastavení svého VR headsetu povolit sdílení dat ze sledování očí."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Kvalita stínů"
 "HLVR_Options_Graphics_Shadows_Low"			"Nízká"
@@ -359,13 +366,13 @@
 "HLVR_Options_High_Quality_Holograms_off"			"Ne"
 "HLVR_Options_r_light_flickering_enabled"			"Problikávající světla"
 
-"HLVR_Options_Rendering_API"					"Renderovací API"
+"HLVR_Options_Rendering_API"					"Vykreslovací API"
 "HLVR_Options_Rendering_API_D3D11"				"Direct3D 11"
 "HLVR_Options_Rendering_API_Vulkan"				"Vulkan"
 "HLVR_Options_Rendering_API_Current"			"Použité API:"
-"HLVR_Options_Rendering_API_Desc_Locked"		"Renderovací API bylo určeno v možnostech spuštění hry. Aby šlo vybrat zde, musíš nejprve odstranit tuto možnost spuštění."
+"HLVR_Options_Rendering_API_Desc_Locked"		"Vykreslovací API bylo určeno v možnostech spuštění hry. Aby šlo vybrat zde, musíš nejprve odstranit tuto možnost spuštění."
 "HLVR_Options_Rendering_API_Desc_Restart"		"\n\nZměny se projeví po restartování hry.\n\n"
-"HLVR_Options_Rendering_API_Desc"				"Pokud se hra po změně tohoto nastavení nespustí správně, přidej k možnostem spuštění „-safe_mode“ a hra se spustí s výchozím renderovacím API."
+"HLVR_Options_Rendering_API_Desc"				"Pokud se hra po změně tohoto nastavení nespustí správně, přidej k možnostem spuštění „-safe_mode“ a hra se spustí s výchozím vykreslovacím API."
 
 "HLVR_Options_cloth_rigid_update_Base"			"Realistické látky"
 
@@ -552,7 +559,7 @@
 "HLVR_CraftingStation_Acquiring"					"Získávání"
 "HLVR_CraftingStation_Acquired"						"Získáno"
 "HLVR_CraftingStation_Scanning"						"Skenování"
-"HLVR_CraftingStation_Rendering"					"Renderování"
+"HLVR_CraftingStation_Rendering"					"Vykreslování"
 "HLVR_CraftingStation_Printing"						"Tisknutí"
 "HLVR_CraftingStation_Complete"						"Vyrábění dokončeno"
 "HLVR_CraftingStation_Cancelled"					"Vyrábění zrušeno"
@@ -681,5 +688,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Značky ve workshopu"
+
+"Workshop_Tag_AddonType"				"Typ doplňku"
+"Workshop_Tag_AddonType_Maps"			"Mapy"
+"Workshop_Tag_AddonType_Mods"			"Modifikace hry a náhražky"
+"Workshop_Tag_AddonType_DevResources"	"Zdroje pro tvůrce"
+"Workshop_Tag_AddonType_Other"			"Jiný typ"
+
+"Workshop_Tag_GameContent"				"Typy obsahu"
+"Workshop_Tag_GameContent_AssetPacks"	"Balíčky prvků"
+"Workshop_Tag_GameContent_Prefabs"		"Prefabrikáty"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"Zbraně"
+"Workshop_Tag_GameContent_Models"		"Modely"
+"Workshop_Tag_GameContent_Textures"		"Textury"
+"Workshop_Tag_GameContent_Sounds"		"Zvuky"
+"Workshop_Tag_GameContent_Particles"	"Částice"
+"Workshop_Tag_GameContent_QualityOfLife"	"Vylepšení"
+"Workshop_Tag_GameContent_CustomMechanics"	"Vlastní mechaniky"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Skripty a AI"
+"Workshop_Tag_GameContent_Misc"				"Různý obsah"
+
+"Workshop_Tag_GameplayGenre"			"Žánry"
+"Workshop_Tag_GameplayGenre_HLALike"	"Plnohodnotná kampaň"
+"Workshop_Tag_GameplayGenre_Action"		"Akce"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Hádanky"
+"Workshop_Tag_GameplayGenre_Showcase"	"Přehlídky a vyhlídky"
+"Workshop_Tag_GameplayGenre_Platforming"	"Pohyb a šplhání"
+"Workshop_Tag_GameplayGenre_Adventure" "Dobrodružství"
+"Workshop_Tag_GameplayGenre_Stealth"	"Plížení"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arkády a minihry"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Kreativita"
+"Workshop_Tag_GameplayGenre_Other"		"Jiný žánr"
+
+"Workshop_Tag_Environment"				"Prostředí"
+"Workshop_Tag_Environment_Urban"		"Město"
+"Workshop_Tag_Environment_Xenfestation"	"Zamoření z Xenu"
+"Workshop_Tag_Environment_Combine"		"Struktury Combine"
+"Workshop_Tag_Environment_Rural"		"Venkov"
+"Workshop_Tag_Environment_Nature"		"Příroda"
+"Workshop_Tag_Environment_Industrial"	"Průmyslové zóny"
+"Workshop_Tag_Environment_Underground"	"Podzemí"
+"Workshop_Tag_Environment_Exotic"		"Exotika"
+"Workshop_Tag_Environment_Snow"			"Sníh"
+"Workshop_Tag_Environment_Water"		"Voda"
+"Workshop_Tag_Environment_Other"		"Jiné prostředí"
+
+"Workshop_Tag_Theme"					"Témata"
+"Workshop_Tag_Theme_Valve"				"Hry od Valve"
+"Workshop_Tag_Theme_Recreations"		"Remaky a rekreace"
+"Workshop_Tag_Theme_Ports"				"Portovaný obsah"
+"Workshop_Tag_Theme_OpenWorld"			"Otevřený svět"
+"Workshop_Tag_Theme_Defense"			"Vlny a arény"
+"Workshop_Tag_Theme_Vehicle"			"Vozidla"
+"Workshop_Tag_Theme_Horror"				"Horor"
+"Workshop_Tag_Theme_SciFi"				"Sci-fi"
+"Workshop_Tag_Theme_PopCulture"			"Populární kultura"
+"Workshop_Tag_Theme_Comedy"				"Komedie"
+"Workshop_Tag_Theme_Fantasy"			"Fantasy"
+"Workshop_Tag_Theme_Musical"			"Hudba"
+"Workshop_Tag_Theme_Crime"				"Krimi"
+"Workshop_Tag_Theme_Abstract"			"Abstrakce"
+"Workshop_Tag_Theme_Historical"			"Historie"
+"Workshop_Tag_Theme_Seasonal"			"Roční období"
+"Workshop_Tag_Theme_Training"			"Trénink"
+"Workshop_Tag_Theme_Educational"		"Vzdělávání"
+"Workshop_Tag_Theme_Other"				"Jiné téma"
+
+"Workshop_Tag_Enemies"					"Typy nepřátel a NPC"
+"Workshop_Tag_Enemies_Combine"			"Vojáci Combine"
+"Workshop_Tag_Enemies_Headcrabs"		"Headcrabové"
+"Workshop_Tag_Enemies_Zombies"			"Zombie"
+"Workshop_Tag_Enemies_Antlions"			"Antlioni"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Spojenci"
+"Workshop_Tag_Enemies_Other"			"Ostatní"
+
+"Workshop_Tag_Length"					"Délka"
+"Workshop_Tag_Length_Short"				"Krátká (méně než 20 minut)"
+"Workshop_Tag_Length_Long"				"Dlouhá (hodina)"
+"Workshop_Tag_Length_Campaign"			"Jako kampaň (2 a více hodin)"
+"Workshop_Tag_Length_Infinite"			"Nekonečná délka / smyčka"
+
+"Workshop_Tag_Difficulty"				"Obtížnost"
+"Workshop_Tag_Difficulty_NoCombat"		"Bez boje"
+"Workshop_Tag_Difficulty_Beginner"		"Pro začátečníky"
+"Workshop_Tag_Difficulty_Hardcore"		"Pro veterány"
+
 } 
 }

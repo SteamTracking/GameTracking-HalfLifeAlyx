@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Devam Et"
 "HLVR_MainMenu_LoadGame"					"Kayıtlı Oyunu Yükle"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Kalite"
 "HLVR_Options_Graphics_desc"					 "Oyunun performans ayarları otomatik olarak belirlendi. Bu ayarları değiştirirseniz FPS'iniz olumsuz etkilenebilir."
 
+"HLVR_Options_Graphics_Category"				"Grafikler"
+"HLVR_Options_Graphics_Quality"					"Kalite"
+"HLVR_Options_Graphics_Performance"				"Performans"
+
 "HLVR_Options_Graphics_Textures_Base"			"Dokular"
 "HLVR_Options_Graphics_Textures_Desc"			"Doku kalitesini belirler\n\nDoku kalitesi, performans kalitesi ayarlarından bağımsızdır"
 "HLVR_Options_Graphics_Textures_Low"			"Düşük"
 "HLVR_Options_Graphics_Textures_Medium"	"Orta"
 "HLVR_Options_Graphics_Textures_High"		"Yüksek"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Odağa Göre Görüntü İşleme"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Odağa göre görüntü işleme, göz izleme verilerini kullanarak bakmadığınız alanları daha düşük kalitede işler ve böylece performansı artırır. Bu özelliği kullanmak için VR başlığınızın ayarlarından göz izleme verilerinin paylaşımını etkinleştirmeniz gerekir."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Gölgeler"
 "HLVR_Options_Graphics_Shadows_Low"			"Düşük"
@@ -681,5 +688,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Atölye Etiketleri"
+
+"Workshop_Tag_AddonType"				"Eklenti Türü"
+"Workshop_Tag_AddonType_Maps"			"Haritalar"
+"Workshop_Tag_AddonType_Mods"			"Oyun Modları ve Değişiklikleri"
+"Workshop_Tag_AddonType_DevResources"	"Geliştirici Kaynakları"
+"Workshop_Tag_AddonType_Other"			"Diğer Eklenti Türleri"
+
+"Workshop_Tag_GameContent"				"Oyun İçeriği"
+"Workshop_Tag_GameContent_AssetPacks"	"Varlık Paketleri"
+"Workshop_Tag_GameContent_Prefabs"		"Hazır Nesneler"
+"Workshop_Tag_GameContent_NPCs"			"NPC'ler"
+"Workshop_Tag_GameContent_Weapons"		"Silahlar"
+"Workshop_Tag_GameContent_Models"		"Modeller"
+"Workshop_Tag_GameContent_Textures"		"Dokular"
+"Workshop_Tag_GameContent_Sounds"		"Sesler"
+"Workshop_Tag_GameContent_Particles"	"Parçacıklar"
+"Workshop_Tag_GameContent_QualityOfLife"	"İyileştirmeler"
+"Workshop_Tag_GameContent_CustomMechanics"	"Özel Mekanikler"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Kodlar ve Yapay Zekâ"
+"Workshop_Tag_GameContent_Misc"				"Diğer İçerikler"
+
+"Workshop_Tag_GameplayGenre"			"Oynanış Türü"
+"Workshop_Tag_GameplayGenre_HLALike"	"HL:A Tarzı Senaryo"
+"Workshop_Tag_GameplayGenre_Action"		"Aksiyon"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Bulmaca"
+"Workshop_Tag_GameplayGenre_Showcase"	"Vitrin ve Manzara"
+"Workshop_Tag_GameplayGenre_Platforming"	"Platform ve Tırmanma"
+"Workshop_Tag_GameplayGenre_Adventure" "Macera"
+"Workshop_Tag_GameplayGenre_Stealth"	"Gizlilik"
+"Workshop_Tag_GameplayGenre_RPG"		"RYO"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arcade ve Mini Oyunlar"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Diğer Türler"
+
+"Workshop_Tag_Environment"				"Ortam"
+"Workshop_Tag_Environment_Urban"		"Şehir"
+"Workshop_Tag_Environment_Xenfestation"	"Xen İstilası"
+"Workshop_Tag_Environment_Combine"		"İttifak Yapıları"
+"Workshop_Tag_Environment_Rural"		"Kırsal"
+"Workshop_Tag_Environment_Nature"		"Doğa"
+"Workshop_Tag_Environment_Industrial"	"Endüstriyel"
+"Workshop_Tag_Environment_Underground"	"Yeraltı"
+"Workshop_Tag_Environment_Exotic"		"Egzotik"
+"Workshop_Tag_Environment_Snow"			"Kar"
+"Workshop_Tag_Environment_Water"		"Su"
+"Workshop_Tag_Environment_Other"		"Diğer Ortamlar"
+
+"Workshop_Tag_Theme"					"Tema"
+"Workshop_Tag_Theme_Valve"				"Valve Oyunları"
+"Workshop_Tag_Theme_Recreations"		"Yeniden Yapımlar ve Uyarlamalar"
+"Workshop_Tag_Theme_Ports"				"Aktarılan İçerikler"
+"Workshop_Tag_Theme_OpenWorld"			"Açık Dünya"
+"Workshop_Tag_Theme_Defense"			"Savunma ve Arena"
+"Workshop_Tag_Theme_Vehicle"			"Araç"
+"Workshop_Tag_Theme_Horror"				"Korku"
+"Workshop_Tag_Theme_SciFi"				"Bilim Kurgu"
+"Workshop_Tag_Theme_PopCulture"			"Popüler Kültür"
+"Workshop_Tag_Theme_Comedy"				"Komedi"
+"Workshop_Tag_Theme_Fantasy"			"Fantastik"
+"Workshop_Tag_Theme_Musical"			"Müzikal"
+"Workshop_Tag_Theme_Crime"				"Suç"
+"Workshop_Tag_Theme_Abstract"			"Soyut"
+"Workshop_Tag_Theme_Historical"			"Tarih"
+"Workshop_Tag_Theme_Seasonal"			"Mevsimsel"
+"Workshop_Tag_Theme_Training"			"Eğitim"
+"Workshop_Tag_Theme_Educational"		"Öğretici"
+"Workshop_Tag_Theme_Other"				"Diğer Temalar"
+
+"Workshop_Tag_Enemies"					"Düşman ve NPC Türleri"
+"Workshop_Tag_Enemies_Combine"			"İttifak Askerleri"
+"Workshop_Tag_Enemies_Headcrabs"		"Kafayengeçleri"
+"Workshop_Tag_Enemies_Zombies"			"Zombiler"
+"Workshop_Tag_Enemies_Antlions"			"Karınca Aslanları"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Dost Yoldaşlar"
+"Workshop_Tag_Enemies_Other"			"Diğer Düşmanlar"
+
+"Workshop_Tag_Length"					"Süre"
+"Workshop_Tag_Length_Short"				"Kısa (20 dakikadan az)"
+"Workshop_Tag_Length_Long"				"Uzun (1 saat)"
+"Workshop_Tag_Length_Campaign"			"Senaryo (2 saat veya daha fazla)"
+"Workshop_Tag_Length_Infinite"			"Sonsuz / Döngü"
+
+"Workshop_Tag_Difficulty"				"Zorluk"
+"Workshop_Tag_Difficulty_NoCombat"		"Çatışma Yok"
+"Workshop_Tag_Difficulty_Beginner"		"Acemi"
+"Workshop_Tag_Difficulty_Hardcore"		"Uzman"
+
 } 
 }

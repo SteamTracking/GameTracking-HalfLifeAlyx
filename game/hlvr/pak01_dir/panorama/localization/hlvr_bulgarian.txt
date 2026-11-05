@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Продължаване"
 "HLVR_MainMenu_LoadGame"					"Зареждане на запазена игра"
@@ -140,7 +140,7 @@
 "HLVR_Options_On"					"Вкл."
 "HLVR_Options_Off"				"Изкл."
 
-"HLVR_Options_Commentary"					"Коментар на разработчик"
+"HLVR_Options_Commentary"					"Коментар от разработчика"
 "HLVR_Options_Commentary_desc"				"Активиране на балончета с коментари от разработчик по време на игра.\n\nПРЕДУПРЕЖДЕНИЕ: коментарът съдържа ЗНАЧИТЕЛНИ СПОЙЛЕРИ.\n\nПрепоръчваме Ви първо да завършите играта. \n\nBulgarian translation is not available."
 
 "HLVR_Options_Movement_Base"					"Придвижване"
@@ -194,8 +194,8 @@
 "HLVR_Options_Subtitles_Base"					"Субтитри"
 "HLVR_Options_Subtitles_None"					"Субтитри (изкл.)"
 "HLVR_Options_Subtitles_On"						"Субтитри (вкл.)"
-"HLVR_Options_Subtitles_CC_On"					"Субтитри и всички пояснения"
-"HLVR_Options_Subtitles_desc"					"Задайте, за да се изобразяват стандартните субтитри и такива с пояснения."
+"HLVR_Options_Subtitles_CC_On"					"Субтитри и надписи с всички пояснения"
+"HLVR_Options_Subtitles_desc"					"Задайте, за да се изобразяват субтитри и надписи с пояснения."
 
 "HLVR_Options_Subtitles_Speed"					"Скорост"
 "HLVR_Options_Subtitles_Slow_Speed"				"Бавна"
@@ -216,7 +216,7 @@
 "HLVR_Options_ClosedCaptions_Width_desc"		"Ширината за субтитрите на екрана."
 
 "HLVR_Options_Subtitles_Spectator_Only"			"Само в прозореца за наблюдатели"
-"HLVR_Options_Subtitles_Spectator_Only_desc"	"Показване на стандартните субтитри и такива с пояснения само в прозореца за наблюдатели."
+"HLVR_Options_Subtitles_Spectator_Only_desc"	"Показване на субтитри и надписи с пояснения само в прозореца за наблюдатели."
 
 "HLVR_Options_LeftHanded"						"Оръжейна ръка : Лява"
 "HLVR_Options_RightHanded"						"Оръжейна ръка : Дясна"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Прецизност"
 "HLVR_Options_Graphics_desc"					 "Игралните настройки за производителност се задават автоматично. Възможно е модифицирането тези настройки да окаже въздействие върху честотата на кадрите."
 
+"HLVR_Options_Graphics_Category"				"Графика"
+"HLVR_Options_Graphics_Quality"					"Качество"
+"HLVR_Options_Graphics_Performance"				"Производителност"
+
 "HLVR_Options_Graphics_Textures_Base"			"Текстури"
 "HLVR_Options_Graphics_Textures_Desc"			"Задайте качеството на текстурите.\n\nКачеството на текстурите се задава независимо от настройките за прецизност на производителността."
 "HLVR_Options_Graphics_Textures_Low"			"Ниски"
 "HLVR_Options_Graphics_Textures_Medium"	"Средни"
 "HLVR_Options_Graphics_Textures_High"		"Високи"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ултра"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Рендиране на полезрението"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Рендирането на полезрението използва данни от очното проследяване, за да рендира областите, към които погледът Ви не е насочен, с по-ниска прецизност, подобрявайки производителността. Трябва да включите споделянето на данни за очното проследяване в настройките на ВР шлема Ви."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Сенки"
 "HLVR_Options_Graphics_Shadows_Low"			"Ниски"
@@ -657,7 +664,204 @@
 
 "HLVR_Credits_ContractorsHeader"					"Допълнителна разработка"
 "HLVR_Credits_CastHeader"							"В ролите"
+
+
+
+// Commentary Titles
+
+// a1_intro_world
+"HLVR_Commentary_Intro1"							"Добре дошли"
+"HLVR_Commentary_Intro2"							"Въведение"
+"HLVR_Commentary_Citadel_Vista"						"Изглед към Цитаделата"
+"HLVR_Commentary_Greenhouse"						"Оранжерията"
+"HLVR_Commentary_Strider"							"Страйдърът"
+"HLVR_Commentary_Refuge"							"Убежището"
+"HLVR_Commentary_Olga"								"Олга"
+"HLVR_Commentary_Music"								"Музиката"
+"HLVR_Commentary_Alley"								"Алеята"
+
+// a1_intro_world_2
+"HLVR_Commentary_Van_Crash"							"Катастрофата на микробуса"
+"HLVR_Commentary_Pacing1"							"Поставяне на темпото 1"
+"HLVR_Commentary_Pacing2"							"Поставяне на темпото 2"
+"HLVR_Commentary_Pacing3"							"Поставяне на темпото 3"
+"HLVR_Commentary_Russell_Typing"					"Писането на Ръсел"
+"HLVR_Commentary_Russell_Choreo"					"Хореография на персонажите"
+"HLVR_Commentary_GG_Training_1"						"Обучение за гравитационните ръкавици 1"
+"HLVR_Commentary_GG_Training_2"						"Обучение за гравитационните ръкавици 2"
+
+// a2_quarantine_entrance
+"HLVR_Commentary_Resin"								"Смолата"
+"HLVR_Commentary_Toner_Intro"						"Електро графично проявяващи пъзели"
+"HLVR_Commentary_Lighting"							"Осветлението"
+"HLVR_Commentary_Barnacles"							"Лепките"
+"HLVR_Commentary_Pistol_Training1"					"Презареждане на пистолета"
+"HLVR_Commentary_Locker_Hacking"					"Хакването"
+
+// a2_pistol
+"HLVR_Commentary_Health_Injectors"					"Здравните инжектори"
+"HLVR_Commentary_Pistol_Training2"					"Обучение за пистолета"
+"HLVR_Commentary_Train_Cars"						"Клякането"
+"HLVR_Commentary_Breakable_Glass"					"Чупенето на стъкло"
+"HLVR_Commentary_Weapon_Upgrades"					"Подобрения на оръжията"
+"HLVR_Commentary_Comfort_Pacing"					"Удобство и поставяне на темпо от играчите"
+"HLVR_Commentary_Art_Pacing"						"Художествено творчество и поставяне на темпото"
+"HLVR_Commentary_Headcrab_Foreshadowing"			"Предвещаване на главораците"
+
+// a2_hideout
+"HLVR_Commentary_Mural"								"Стенописът на Half-Life"
+"HLVR_Commentary_Mural_Music"						"Музикални мотиви"
+"HLVR_Commentary_Alyx_Reacts"						"Реакциите на Аликс"
+"HLVR_Commentary_Hideout_Interactivity"				"Взаимодействие в скривалището"
+"HLVR_Commentary_Hideout_Scene"						"Сцената в скривалището"
+
+// a2_headcrabs_tunnel
+"HLVR_Commentary_ArmoredHeadcrabs1"					"Бронираните главораци 1"
+"HLVR_Commentary_ArmoredHeadcrabs2"					"Бронираните главораци 2"
+"HLVR_Commentary_ArmoredHeadcrabs3"					"Бронираните главораци 3"
+"HLVR_Commentary_ShotgunGate1"						"Порта с пушката 1"
+"HLVR_Commentary_ShotgunGate2"						"Порта с пушката 2"
+"HLVR_Commentary_ShotgunDesign1"					"Дизайнът на пушката 1"
+"HLVR_Commentary_ShotgunDesign2"					"Дизайнът на пушката 2"
+"HLVR_Commentary_DarknessGate"						"Порта с мрака"
+"HLVR_Commentary_TonerAirlock"						"Електро графично проявяващ „въздушен шлюз“"
+"HLVR_Commentary_Flashlight1"						"Фенерчето"
+"HLVR_Commentary_Flashlight2"						"Артикулация на фенерчето"
+"HLVR_Commentary_Sandwiches"						"Сандвичите"
+
+// a2_drainage
+"HLVR_Commentary_Budgeting"							"Бюджетът"
+"HLVR_Commentary_Barnacle_Sounds"					"Звуците на лепките"
+"HLVR_Commentary_Manhack_Introduction"				"Звуците на изкормвачите"
+"HLVR_Commentary_Exterior_Pacing"					"Поставяне на темпото на открито"
+"HLVR_Commentary_Xen_Barrels"						"Зен обрастване"
+"HLVR_Commentary_Volumetric_Lighting"				"Обемно осветление"
+
+// a2_train_yard
+"HLVR_Commentary_Combine_Sighting"					"Забелязване на интеграторите"
+"HLVR_Commentary_Single_Combine"					"Първият интегратор"
+"HLVR_Commentary_First_Combine_Skirmish"			"Сражаване с интеграторите"
+"HLVR_Commentary_Train_Crash"						"Железопътната катастрофа"
+"HLVR_Commentary_Eli_Rescue"						"Спасяването на Илай"
+
+// a3_station_street
+"HLVR_Commentary_Melee"								"Без козия крак?"
+"HLVR_Commentary_Vault_View"						"Гледка към трезора"
+"HLVR_Commentary_Throwing"							"Хвърлянето"
+"HLVR_Commentary_Optional_Toner"					"Електро графично проявяващ пъзел"
+"HLVR_Commentary_Substation_Music"					"Звуците на електрическата подстанция"
+
+// a3_hotel_lobby_basement
+"HLVR_Commentary_Physics_Sounds"					"Физичните звуци"
+"HLVR_Commentary_Liquid_Bottles"					"Течности в бутилки"
+"HLVR_Commentary_Xen_Art"							"Художественото творчество за Зен"
+"HLVR_Commentary_Xen_Animation"						"Анимиране на Зен флората"
+"HLVR_Commentary_Reviver_Intro"						"Въведение на съживителя"
+"HLVR_Commentary_Reviver_Animation"					"Анимиране на съживителя"
+"HLVR_Commentary_HLPR"								"Игралният трейлър"
+
+// a3_hotel_underground_pit
+"HLVR_Commentary_Teleport_Immersion"				"Телепортиране и задълбоченост"
+"HLVR_Commentary_Reviver_Foreshadowing"				"Предвещаване на съживителя"
+"HLVR_Commentary_Reviver_Training"					"Обучение за съживителя"
+"HLVR_Commentary_Reviver_Ground_Attack"				"Земната атака на съживителя"
+"HLVR_Commentary_Elevator_Comfort"					"Удобство в асансьора"
+"HLVR_Commentary_Substation_Design"					"Дизайнът на електрическата подстанция"
+
+// a3_hotel_interior_rooftop
+"HLVR_Commentary_Xen_Response"						"Отклик от Зен флората"
+"HLVR_Commentary_Particle_Effects"					"Частици във ВР"
+"HLVR_Commentary_Darkness"							"Мракът"
+"HLVR_Commentary_Ammo_Balancing_1"					"Балансиране на мунициите 1"
+"HLVR_Commentary_Ammo_Balancing_2"					"Балансиране на мунициите 2"
+"HLVR_Commentary_Ammo_Balancing_3"					"Балансиране на мунициите 3"
+"HLVR_Commentary_Double_Reviver"					"Сражение с два съживителя"
+
+// a3_hotel_street
+"HLVR_Commentary_Vort_Energy"						"Енергията на вортигонтите"
+"HLVR_Commentary_Substation_Vort"					"Анимиране на вортигонтa"
+"HLVR_Commentary_Prefabs"							"Заготовките"
+"HLVR_Commentary_Procedural_Displacement"			"Процедурно изместените повърхности"
+"HLVR_Commentary_Character_Movement"				"Придвижване на персонажите"
+"HLVR_Commentary_Trip_Mines"						"Мините с лазерно задействане"
+"HLVR_Commentary_Combat_Pacing"						"Поставяне на темпото за битките"
+"HLVR_Commentary_Xen_World_Building"				"Изграждане на Зен света"
+"HLVR_Commentary_Mannequin_Headcrab"				"Главоракът на манекена"
+
+// a3_c17_processing_plant
+"HLVR_Commentary_Pistol_Hopper"						"Подобрението за пълнача на пистолета"
+"HLVR_Commentary_Soundscapes"						"Звуковите пейзажи"
+"HLVR_Commentary_Suppressor_Intro"					"Въведение на потисника"
+"HLVR_Commentary_Environment_Art"					"Художественото творчество за обкръженията"
+"HLVR_Commentary_AI_In_VR"							"ИИ във ВР"
+"HLVR_Commentary_Ladders"							"Стълбите"
+
+// a3_distillery
+"HLVR_Commentary_Jeff"								"Джеф"
+"HLVR_Commentary_Xen_Ears"							"Зен ушите"
+"HLVR_Commentary_Xen_Clams"							"Зен мидите"
+"HLVR_Commentary_Larry"								"Лари"
+"HLVR_Commentary_Coughing"							"Кашлянето"
+"HLVR_Commentary_Single_Controller"					"Режимът за един контролер"
+"HLVR_Commentary_Jeff_Attack"						"Атака на Джеф"
+"HLVR_Commentary_Training_Alcove"					"Обучителната ниша"
+"HLVR_Commentary_Jeff_Design"						"Дизайнът на Джеф"
+"HLVR_Commentary_Freezer_Toner_Puzzle"				"Електро графично проявяващ пъзел за фризера"
 "HLVR_Commentary_Elevator"							"Elevator"
+"HLVR_Commentary_Cheeky_Headcrab"					"Бягството на дръзкия главорак"
+"HLVR_Commentary_Combine_Forcefields"				"Интеграторски силови полета"
+"HLVR_Commentary_Sounds"							"Звуците"
+"HLVR_Commentary_Jeff_Death"						"Смъртта на Джеф"
+
+// a4_c17_zoo
+"HLVR_Commentary_Antlion_Combat"					"Битките с мраволъвове"
+"HLVR_Commentary_Foliage"							"Зеленината"
+"HLVR_Commentary_Antlion_Sounds"					"Звуците на мраволъвовете"
+"HLVR_Commentary_Anim_Interactables"				"Анимиращите се модели за взаимодействие"
+"HLVR_Commentary_Toner_Puzzle1"						"Електро графично проявяващ пъзел"
+"HLVR_Commentary_Toner_Puzzle2"						"Критичната свързочна станция"
+
+// a4_c17_tanker_yard
+"HLVR_Commentary_Tractor_Beam"						"Придвижващият лъч"
+"HLVR_Commentary_Collaborator"						"Сътрудникът"
+"HLVR_Commentary_Scavenger_Hideout"					"Скривалището на вехтошаря"
+"HLVR_Commentary_Spectator_HUD"						"Проекционният дисплей за наблюдателите"
+"HLVR_Commentary_Tanker_Yard_Combat"				"Битката в депото с цистерните"
+
+// a4_c17_water_tower
+"HLVR_Commentary_Chasm_Puzzle"						"Пъзелът с пропастта"
+"HLVR_Commentary_Combine_Combat"					"Битките с интегратори"
+"HLVR_Commentary_Vertical_Tower"					"Вертикалността"
+"HLVR_Commentary_Vault_Panel"						"Панелът на трезора"
+
+// a4_c17_parking_garage
+"HLVR_Commentary_Strider_Intro"						"Въведение на страйдъра"
+"HLVR_Commentary_Lone_Combine"						"Самотният интегратор"
+"HLVR_Commentary_Disabled_Strider"					"Преустановеният страйдър"
+"HLVR_Commentary_Lion_And_Mouse"					"Лъвът и мишката"
+"HLVR_Commentary_AI_Animation"						"ИИ и анимацията"
+"HLVR_Commentary_Elevator"							"Возенето в асансьора"
+"HLVR_Commentary_Destructible_Cover"				"Разрушимото прикритие"
+"HLVR_Commentary_Minigun"							"Картечницата на страйдъра"
+"HLVR_Commentary_Doorframe_Bash"					"Разбиването на касата за вратата"
+"HLVR_Commentary_Strider_Sounds"					"Звуците на страйдъра"
+"HLVR_Commentary_Gauss_Cannon"						"Гаус оръдието"
+"HLVR_Commentary_Destroy_Strider"					"Разрушаването на страйдъра"
+"HLVR_Commentary_Mounted_Gun"						"Закрепеното оръжие"
+
+// a5_vault
+"HLVR_Commentary_Broken_Vault_Music"				"Музиката на счупения трезор"
+"HLVR_Commentary_Sideways_Music"					"Музиката от опаката стая"
+"HLVR_Commentary_Surreal_Vault"						"Сюрреалистичният трезор"
+"HLVR_Commentary_Vort_Lightning"					"Вортигонтски светкавици"
+
+
+// a5_ending
+"HLVR_Commentary_Coetaneous"						"Съвременно заплитане"
+"HLVR_Commentary_GMan_Room"							"Стаята на Джи-ман"
+
+
+
 // Game Tips
 "HLVR_LOADING_SCREEN_TIP_COUNT"				"22"
 "HLVR_LOADING_SCREEN_TIP_1"							"ЦИТАДЕЛАТА, ИНТЕГРАТОРСКАТА свръх структура, понастоящем е в процес на строителство."
@@ -954,5 +1158,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Тагове от работилницата"
+
+"Workshop_Tag_AddonType"				"Тип добавка"
+"Workshop_Tag_AddonType_Maps"			"Карти"
+"Workshop_Tag_AddonType_Mods"			"Игрални модификации и замени"
+"Workshop_Tag_AddonType_DevResources"	"Ресурси за разработчици"
+"Workshop_Tag_AddonType_Other"			"Друг тип добавка"
+
+"Workshop_Tag_GameContent"				"Игрално съдържание"
+"Workshop_Tag_GameContent_AssetPacks"	"Пакети с активи"
+"Workshop_Tag_GameContent_Prefabs"		"Заготовки"
+"Workshop_Tag_GameContent_NPCs"			"Неигрални персонажи"
+"Workshop_Tag_GameContent_Weapons"		"Оръжия"
+"Workshop_Tag_GameContent_Models"		"Модели"
+"Workshop_Tag_GameContent_Textures"		"Текстури"
+"Workshop_Tag_GameContent_Sounds"		"Звуци"
+"Workshop_Tag_GameContent_Particles"	"Частици"
+"Workshop_Tag_GameContent_QualityOfLife"	"Подобряване на жизнения стандарт"
+"Workshop_Tag_GameContent_CustomMechanics"	"Персонализирани механики"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Скриптове и ИИ"
+"Workshop_Tag_GameContent_Misc"				"Разнообразно съдържание"
+
+"Workshop_Tag_GameplayGenre"			"Жанр на игрално преживяване"
+"Workshop_Tag_GameplayGenre_HLALike"	"Подобни на HL:A кампании"
+"Workshop_Tag_GameplayGenre_Action"		"Екшъни"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Пъзели"
+"Workshop_Tag_GameplayGenre_Showcase"	"Изложения и живописи"
+"Workshop_Tag_GameplayGenre_Platforming"	"Платформи и катерене"
+"Workshop_Tag_GameplayGenre_Adventure" "Приключенски"
+"Workshop_Tag_GameplayGenre_Stealth"	"Стелт"
+"Workshop_Tag_GameplayGenre_RPG"		"Ролеви"
+"Workshop_Tag_GameplayGenre_Arcade"		"Аркадни и миниигри"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Пясъчник"
+"Workshop_Tag_GameplayGenre_Other"		"Друг жанр"
+
+"Workshop_Tag_Environment"				"Обкръжение"
+"Workshop_Tag_Environment_Urban"		"Градски"
+"Workshop_Tag_Environment_Xenfestation"	"Зен зараза"
+"Workshop_Tag_Environment_Combine"		"Интеграторска структура"
+"Workshop_Tag_Environment_Rural"		"Селски"
+"Workshop_Tag_Environment_Nature"		"Природни"
+"Workshop_Tag_Environment_Industrial"	"Индустриални"
+"Workshop_Tag_Environment_Underground"	"Подземието"
+"Workshop_Tag_Environment_Exotic"		"Екзотични"
+"Workshop_Tag_Environment_Snow"			"Снежни"
+"Workshop_Tag_Environment_Water"		"Вода"
+"Workshop_Tag_Environment_Other"		"Друго обкръжение"
+
+"Workshop_Tag_Theme"					"Тематика"
+"Workshop_Tag_Theme_Valve"				"Игри от Valve"
+"Workshop_Tag_Theme_Recreations"		"Преработки и преправяния"
+"Workshop_Tag_Theme_Ports"				"Пренесено съдържание"
+"Workshop_Tag_Theme_OpenWorld"			"Отворен свят"
+"Workshop_Tag_Theme_Defense"			"Отбрана и арени"
+"Workshop_Tag_Theme_Vehicle"			"Превозни средства"
+"Workshop_Tag_Theme_Horror"				"Ужаси"
+"Workshop_Tag_Theme_SciFi"				"Научна фантастика"
+"Workshop_Tag_Theme_PopCulture"			"Попкултура"
+"Workshop_Tag_Theme_Comedy"				"Комедийни"
+"Workshop_Tag_Theme_Fantasy"			"Фентъзи"
+"Workshop_Tag_Theme_Musical"			"Музика"
+"Workshop_Tag_Theme_Crime"				"Криминални"
+"Workshop_Tag_Theme_Abstract"			"Абстрактни"
+"Workshop_Tag_Theme_Historical"			"Исторически"
+"Workshop_Tag_Theme_Seasonal"			"Сезонни"
+"Workshop_Tag_Theme_Training"			"Обучение"
+"Workshop_Tag_Theme_Educational"		"Образователни"
+"Workshop_Tag_Theme_Other"				"Други тематики"
+
+"Workshop_Tag_Enemies"					"Типове врагове и неигрални персонажи"
+"Workshop_Tag_Enemies_Combine"			"Интеграторски войници "
+"Workshop_Tag_Enemies_Headcrabs"		"Главораци"
+"Workshop_Tag_Enemies_Zombies"			"Зомбита"
+"Workshop_Tag_Enemies_Antlions"			"Мраволъвове"
+"Workshop_Tag_Enemies_Jeff"				"Джеф"
+"Workshop_Tag_Enemies_Friendlies"		"Приятелски придружители"
+"Workshop_Tag_Enemies_Other"			"Други врагове"
+
+"Workshop_Tag_Length"					"Продължителност"
+"Workshop_Tag_Length_Short"				"Кратка (по-малко от 20 минути)"
+"Workshop_Tag_Length_Long"				"Дълга (един час)"
+"Workshop_Tag_Length_Campaign"			"Кампания (два часа или по-дълго)"
+"Workshop_Tag_Length_Infinite"			"Безкрайна / Цикълна"
+
+"Workshop_Tag_Difficulty"				"Трудност"
+"Workshop_Tag_Difficulty_NoCombat"		"Без бой"
+"Workshop_Tag_Difficulty_Beginner"		"Начинаещи"
+"Workshop_Tag_Difficulty_Hardcore"		"Закоравели"
+
 } 
 }

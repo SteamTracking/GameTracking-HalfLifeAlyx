@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Fortsett"
 "HLVR_MainMenu_LoadGame"					"Last inn lagret spill"
@@ -318,12 +318,19 @@
 "HLVR_Options_Graphics_Base"					"Kvalitet"
 "HLVR_Options_Graphics_desc"					 "Spillets ytelsesinnstillinger stilles inn automatisk. Bildefrekvensen kan påvirkes hvis du endrer disse innstillingene."
 
+"HLVR_Options_Graphics_Category"				"Grafikk"
+"HLVR_Options_Graphics_Quality"					"Kvalitet"
+"HLVR_Options_Graphics_Performance"				"Ytelse"
+
 "HLVR_Options_Graphics_Textures_Base"			"Teksturer"
 "HLVR_Options_Graphics_Textures_Desc"			"Velg teksturkvalitet.\n\nTeksturkvaliteten konfigureres uavhengig av ytelsesinnstillingen."
 "HLVR_Options_Graphics_Textures_Low"			"Lav"
 "HLVR_Options_Graphics_Textures_Medium"	"Middels"
 "HLVR_Options_Graphics_Textures_High"		"Høy"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Blikkstyrt gjengivelse"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Blikkstyrt gjengivelse bruker øyesporingsdata til å gjengi områdene man ikke ser på, med lavere kvalitet, noe som forbedrer ytelse. Du må slå på deling av øyesporingsdata i innstillingene til VR-hodesettet."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Skygge"
 "HLVR_Options_Graphics_Shadows_Low"			"Lav"
@@ -658,7 +665,16 @@
 
 "HLVR_Credits_ContractorsHeader"					"Ytterligere utvikling"
 "HLVR_Credits_CastHeader"							"Medvirkende"
+"HLVR_Commentary_Strider"							"skrider"
+"HLVR_Commentary_Olga"								"Olga"
+// a2_quarantine_entrance
+"HLVR_Commentary_Resin"								"Harpiks"
+// a3_distillery
+"HLVR_Commentary_Jeff"								"Jeff"
+"HLVR_Commentary_Larry"								"Larry"
 "HLVR_Commentary_Elevator"							"Elevator"
+"HLVR_Commentary_Sounds"							"Lyder"
+"HLVR_Commentary_Spectator_HUD"						"Tilskuer-HUD"
 // Game Tips
 "HLVR_LOADING_SCREEN_TIP_COUNT"				"22"
 "HLVR_LOADING_SCREEN_TIP_MAP_0_COUNT"		"6"		// a1_intro_world
@@ -682,5 +698,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Workshop-merkelapper"
+
+"Workshop_Tag_AddonType"				"Tilleggstype"
+"Workshop_Tag_AddonType_Maps"			"Kart"
+"Workshop_Tag_AddonType_Mods"			"Spillmodifikasjoner og -erstatninger"
+"Workshop_Tag_AddonType_DevResources"	"Ressurser for utviklere"
+"Workshop_Tag_AddonType_Other"			"Annen tilleggstype"
+
+"Workshop_Tag_GameContent"				"Spillinnhold"
+"Workshop_Tag_GameContent_AssetPacks"	"Ressurspakker"
+"Workshop_Tag_GameContent_Prefabs"		"Prefab"
+"Workshop_Tag_GameContent_NPCs"			"NPC-er"
+"Workshop_Tag_GameContent_Weapons"		"Våpen"
+"Workshop_Tag_GameContent_Models"		"Modeller"
+"Workshop_Tag_GameContent_Textures"		"Teksturer"
+"Workshop_Tag_GameContent_Sounds"		"Lyder"
+"Workshop_Tag_GameContent_Particles"	"Partikler"
+"Workshop_Tag_GameContent_QualityOfLife"	"Livskvalitet"
+"Workshop_Tag_GameContent_CustomMechanics"	"Tilpasset mekanikk"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Skript og KI"
+"Workshop_Tag_GameContent_Misc"				"Diverse innhold"
+
+"Workshop_Tag_GameplayGenre"			"Spillsjanger"
+"Workshop_Tag_GameplayGenre_HLALike"	"Kampanje lignende HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Action"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Hjernetrim"
+"Workshop_Tag_GameplayGenre_Showcase"	"Utstilling og scenisk"
+"Workshop_Tag_GameplayGenre_Platforming"	"Plattform og klatring"
+"Workshop_Tag_GameplayGenre_Adventure" "Eventyr"
+"Workshop_Tag_GameplayGenre_Stealth"	"Sniking"
+"Workshop_Tag_GameplayGenre_RPG"		"Rollespill"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arkade og minispill"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandkasse"
+"Workshop_Tag_GameplayGenre_Other"		"Annen sjanger"
+
+"Workshop_Tag_Environment"				"Miljø"
+"Workshop_Tag_Environment_Urban"		"Urban"
+"Workshop_Tag_Environment_Xenfestation"	"Xen-infestasjon"
+"Workshop_Tag_Environment_Combine"		"Combine-bygninger"
+"Workshop_Tag_Environment_Rural"		"Landlig"
+"Workshop_Tag_Environment_Nature"		"Natur"
+"Workshop_Tag_Environment_Industrial"	"Industrielt"
+"Workshop_Tag_Environment_Underground"	"Undergrunn"
+"Workshop_Tag_Environment_Exotic"		"Eksotisk"
+"Workshop_Tag_Environment_Snow"			"Snø"
+"Workshop_Tag_Environment_Water"		"Vann"
+"Workshop_Tag_Environment_Other"		"Annet miljø"
+
+"Workshop_Tag_Theme"					"Tema"
+"Workshop_Tag_Theme_Valve"				"Valve-spill"
+"Workshop_Tag_Theme_Recreations"		"Gjenskapelse og nyversjoner"
+"Workshop_Tag_Theme_Ports"				"Overført innhold"
+"Workshop_Tag_Theme_OpenWorld"			"Åpen verden"
+"Workshop_Tag_Theme_Defense"			"Forsvar og arenaer"
+"Workshop_Tag_Theme_Vehicle"			"Kjøretøy"
+"Workshop_Tag_Theme_Horror"				"Skrekk"
+"Workshop_Tag_Theme_SciFi"				"Sci-fi"
+"Workshop_Tag_Theme_PopCulture"			"Popkultur"
+"Workshop_Tag_Theme_Comedy"				"Komedie"
+"Workshop_Tag_Theme_Fantasy"			"Fantasi"
+"Workshop_Tag_Theme_Musical"			"Musikk"
+"Workshop_Tag_Theme_Crime"				"Krim"
+"Workshop_Tag_Theme_Abstract"			"Abstrakt"
+"Workshop_Tag_Theme_Historical"			"Historisk"
+"Workshop_Tag_Theme_Seasonal"			"Sesongbasert"
+"Workshop_Tag_Theme_Training"			"Trening"
+"Workshop_Tag_Theme_Educational"		"Undervisning"
+"Workshop_Tag_Theme_Other"				"Annet tema"
+
+"Workshop_Tag_Enemies"					"Fiende- og NPC-typer"
+"Workshop_Tag_Enemies_Combine"			"Combine-soldater"
+"Workshop_Tag_Enemies_Headcrabs"		"Hodekrabber"
+"Workshop_Tag_Enemies_Zombies"			"Zombier"
+"Workshop_Tag_Enemies_Antlions"			"Maurløver"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Kompanjonger"
+"Workshop_Tag_Enemies_Other"			"Andre fiender"
+
+"Workshop_Tag_Length"					"Lengde"
+"Workshop_Tag_Length_Short"				"Kort (mindre enn 20 min)"
+"Workshop_Tag_Length_Long"				"Lang (en time)"
+"Workshop_Tag_Length_Campaign"			"Kampanje (2 timer eller mer)"
+"Workshop_Tag_Length_Infinite"			"Uendelig/gjentakende"
+
+"Workshop_Tag_Difficulty"				"Vanskelighetsgrad"
+"Workshop_Tag_Difficulty_NoCombat"		"Ingen kamp"
+"Workshop_Tag_Difficulty_Beginner"		"Nybegynner"
+"Workshop_Tag_Difficulty_Hardcore"		"Hardbarket"
+
 } 
 }

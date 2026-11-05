@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Weiter"
 "HLVR_MainMenu_LoadGame"					"Gespeichertes Spiel laden"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Qualität"
 "HLVR_Options_Graphics_desc"					 "Die Leistungseinstellungen des Spiels werden automatisch gesetzt. Eine Änderung dieser Einstellungen können die Bildrate beeinflussen."
 
+"HLVR_Options_Graphics_Category"				"Grafik"
+"HLVR_Options_Graphics_Quality"					"Qualität"
+"HLVR_Options_Graphics_Performance"				"Leistung"
+
 "HLVR_Options_Graphics_Textures_Base"			"Texturen"
 "HLVR_Options_Graphics_Textures_Desc"			"Texturqualität einstellen\n\nDie Texturqualität wird unabhängig von den Leistungsqualitätseinstellungen konfiguriert."
 "HLVR_Options_Graphics_Textures_Low"			"Niedrig"
 "HLVR_Options_Graphics_Textures_Medium"	"Mittel"
 "HLVR_Options_Graphics_Textures_High"		"Hoch"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Foveated Rendering"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Foveated Rendering steigert die Leistung, indem es mithilfe der Augenverfolgung in Echtzeit Bereiche identifiziert, die sich außerhalb Ihres direkten Blickfelds befinden, und diese mit niedriger Bildqualität wiedergibt. Das Teilen von Augenverfolgungsdaten muss dafür in den Einstellungen des VR-Headsets aktiviert sein."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Schatten"
 "HLVR_Options_Graphics_Shadows_Low"			"Niedrig"
@@ -698,6 +705,7 @@
 "HLVR_Commentary_Breakable_Glass"					"Zerstörbares Glas"
 "HLVR_Commentary_Weapon_Upgrades"					"Die Waffen Upgrades"
 "HLVR_Commentary_Comfort_Pacing"					"Der Spielerkomfort & das Tempo"
+"HLVR_Commentary_Art_Pacing"						"Kunst & Tempo"
 "HLVR_Commentary_Headcrab_Foreshadowing"			"Die Vorausdeutung der Kopfkrabbe"
 
 // a2_hideout
@@ -1150,5 +1158,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Workshop-Tags"
+
+"Workshop_Tag_AddonType"				"Addon-Art"
+"Workshop_Tag_AddonType_Maps"			"Karten"
+"Workshop_Tag_AddonType_Mods"			"Spiele- und Replacer-Mods"
+"Workshop_Tag_AddonType_DevResources"	"Entwicklerressourcen"
+"Workshop_Tag_AddonType_Other"			"Andere Addon-Arten"
+
+"Workshop_Tag_GameContent"				"Spielinhalte"
+"Workshop_Tag_GameContent_AssetPacks"	"Elemente-Pakete"
+"Workshop_Tag_GameContent_Prefabs"		"Fertigteile"
+"Workshop_Tag_GameContent_NPCs"			"NPCs"
+"Workshop_Tag_GameContent_Weapons"		"Waffen"
+"Workshop_Tag_GameContent_Models"		"Modelle"
+"Workshop_Tag_GameContent_Textures"		"Texturen"
+"Workshop_Tag_GameContent_Sounds"		"Geräusche"
+"Workshop_Tag_GameContent_Particles"	"Partikel"
+"Workshop_Tag_GameContent_QualityOfLife"	"Lebensqualität"
+"Workshop_Tag_GameContent_CustomMechanics"	"Benutzerdefinierte Mechaniken"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Skripts & KI"
+"Workshop_Tag_GameContent_Misc"				"Verschiedene Inhalte"
+
+"Workshop_Tag_GameplayGenre"			"Gameplay-Genre"
+"Workshop_Tag_GameplayGenre_HLALike"	"HL:A-Kampagnen-nah"
+"Workshop_Tag_GameplayGenre_Action"		"Action"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Rätsel"
+"Workshop_Tag_GameplayGenre_Showcase"	"Präsentation & Ästhetik"
+"Workshop_Tag_GameplayGenre_Platforming"	"Plattformer & Kletterspiele"
+"Workshop_Tag_GameplayGenre_Adventure" "Abenteuer"
+"Workshop_Tag_GameplayGenre_Stealth"	"Schleichspiele"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arcade & Minispiele"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Andere Genres"
+
+"Workshop_Tag_Environment"				"Umgebung"
+"Workshop_Tag_Environment_Urban"		"Stadt"
+"Workshop_Tag_Environment_Xenfestation"	"Xen-Infestation"
+"Workshop_Tag_Environment_Combine"		"Gebäude der Combine"
+"Workshop_Tag_Environment_Rural"		"Auf dem Land"
+"Workshop_Tag_Environment_Nature"		"Natur"
+"Workshop_Tag_Environment_Industrial"	"Industrie"
+"Workshop_Tag_Environment_Underground"	"Im Untergrund"
+"Workshop_Tag_Environment_Exotic"		"Exotisch"
+"Workshop_Tag_Environment_Snow"			"Schnee"
+"Workshop_Tag_Environment_Water"		"Wasser"
+"Workshop_Tag_Environment_Other"		"Andere Umgebung"
+
+"Workshop_Tag_Theme"					"Thema"
+"Workshop_Tag_Theme_Valve"				"Valve-Spiele"
+"Workshop_Tag_Theme_Recreations"		"Nachstellungen & Remakes"
+"Workshop_Tag_Theme_Ports"				"Portierte Inhalte"
+"Workshop_Tag_Theme_OpenWorld"			"Offene Welt"
+"Workshop_Tag_Theme_Defense"			"Verteidigung & Arenen"
+"Workshop_Tag_Theme_Vehicle"			"Fahrzeuge"
+"Workshop_Tag_Theme_Horror"				"Horror"
+"Workshop_Tag_Theme_SciFi"				"Sci-Fi"
+"Workshop_Tag_Theme_PopCulture"			"Popkultur"
+"Workshop_Tag_Theme_Comedy"				"Humor"
+"Workshop_Tag_Theme_Fantasy"			"Fantasy"
+"Workshop_Tag_Theme_Musical"			"Musik"
+"Workshop_Tag_Theme_Crime"				"Krimi"
+"Workshop_Tag_Theme_Abstract"			"Abstrakt"
+"Workshop_Tag_Theme_Historical"			"Historisch"
+"Workshop_Tag_Theme_Seasonal"			"Saisonal"
+"Workshop_Tag_Theme_Training"			"Übung"
+"Workshop_Tag_Theme_Educational"		"Bildung"
+"Workshop_Tag_Theme_Other"				"Andere Themen"
+
+"Workshop_Tag_Enemies"					"Gegner und NPCs"
+"Workshop_Tag_Enemies_Combine"			"Combine-Soldat"
+"Workshop_Tag_Enemies_Headcrabs"		"Kopfkrabben"
+"Workshop_Tag_Enemies_Zombies"			"Zombies"
+"Workshop_Tag_Enemies_Antlions"			"Ameisenlöwen"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Freundliche Mitstreiter"
+"Workshop_Tag_Enemies_Other"			"Andere Gegner"
+
+"Workshop_Tag_Length"					"Dauer"
+"Workshop_Tag_Length_Short"				"Kurz (weniger als 20 Min.)"
+"Workshop_Tag_Length_Long"				"Lang (eine Stunde)"
+"Workshop_Tag_Length_Campaign"			"Kampagne (2 Std. oder länger)"
+"Workshop_Tag_Length_Infinite"			"Endlosschleife"
+
+"Workshop_Tag_Difficulty"				"Schwierigkeit"
+"Workshop_Tag_Difficulty_NoCombat"		"Kein Kampf"
+"Workshop_Tag_Difficulty_Beginner"		"Anfänger"
+"Workshop_Tag_Difficulty_Hardcore"		"Hardcore"
+
 } 
 }

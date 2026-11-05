@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Tiếp tục"
 "HLVR_MainMenu_LoadGame"					"Nạp tệp lưu"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Độ chân thực"
 "HLVR_Options_Graphics_desc"					 "Thiết lập hiệu năng của trò chơi được đặt tự động. Việc điều chỉnh có thể gây ảnh hưởng đến tốc độ khung hình."
 
+"HLVR_Options_Graphics_Category"				"Đồ họa"
+"HLVR_Options_Graphics_Quality"					"Chất lượng"
+"HLVR_Options_Graphics_Performance"				"Hiệu năng"
+
 "HLVR_Options_Graphics_Textures_Base"			"Kết cấu bề mặt"
 "HLVR_Options_Graphics_Textures_Desc"			"Thiết lập chất lượng bề mặt vật thể\n\nChất lượng kết cấu bề mặt được cấu hình độc lập với thiết lập độ chân thực"
 "HLVR_Options_Graphics_Textures_Low"			"Thấp"
 "HLVR_Options_Graphics_Textures_Medium"	"Vừa"
 "HLVR_Options_Graphics_Textures_High"		"Cao"
 "HLVR_Options_Graphics_Textures_Ultra"		"Siêu cao"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Dựng hình theo hố thị giác"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Dựng hình theo hố thị giác sử dụng dữ liệu theo dõi mắt để dựng hình khu vực nơi mắt bạn không nhìn vào ở độ phân giải thấp hơn, cải thiện hiệu năng. Bạn phải bật chia sẻ dữ liệu theo dõi mắt tới những ứng dụng khác trong thiết lập mũ chụp VR."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Đổ bóng"
 "HLVR_Options_Graphics_Shadows_Low"			"Thấp"
@@ -657,7 +664,204 @@
 
 "HLVR_Credits_ContractorsHeader"					"Đội ngũ phát triển bổ sung"
 "HLVR_Credits_CastHeader"							"Diễn viên"
+
+
+
+// Commentary Titles
+
+// a1_intro_world
+"HLVR_Commentary_Intro1"							"Chào mừng"
+"HLVR_Commentary_Intro2"							"Giới thiệu"
+"HLVR_Commentary_Citadel_Vista"						"Khung cảnh Citadel"
+"HLVR_Commentary_Greenhouse"						"Nhà kính"
+"HLVR_Commentary_Strider"							"Ba Cẳng"
+"HLVR_Commentary_Refuge"							"Nơi trú ẩn"
+"HLVR_Commentary_Olga"								"Olga"
+"HLVR_Commentary_Music"								"Âm nhạc"
+"HLVR_Commentary_Alley"								"Hẻm"
+
+// a1_intro_world_2
+"HLVR_Commentary_Van_Crash"							"Lật xe van"
+"HLVR_Commentary_Pacing1"							"Nhịp độ 1"
+"HLVR_Commentary_Pacing2"							"Nhịp độ 2"
+"HLVR_Commentary_Pacing3"							"Nhịp độ 3"
+"HLVR_Commentary_Russell_Typing"					"Russell đánh chữ"
+"HLVR_Commentary_Russell_Choreo"					"Biên đạo nhân vật"
+"HLVR_Commentary_GG_Training_1"						"Hướng dẫn găng tay trọng lực - Phần 1"
+"HLVR_Commentary_GG_Training_2"						"Hướng dẫn găng tay trọng lực - Phần 2"
+
+// a2_quarantine_entrance
+"HLVR_Commentary_Resin"								"Resin"
+"HLVR_Commentary_Toner_Intro"						"Giải đố đi cáp"
+"HLVR_Commentary_Lighting"							"Ánh sáng"
+"HLVR_Commentary_Barnacles"							"Thòng lọng"
+"HLVR_Commentary_Pistol_Training1"					"Nạp đạn súng lục"
+"HLVR_Commentary_Locker_Hacking"					"Hack"
+
+// a2_pistol
+"HLVR_Commentary_Health_Injectors"					"Ống tiêm máu"
+"HLVR_Commentary_Pistol_Training2"					"Tập dùng súng lục"
+"HLVR_Commentary_Train_Cars"						"Ngồi bò"
+"HLVR_Commentary_Breakable_Glass"					"Kính phá vỡ được"
+"HLVR_Commentary_Weapon_Upgrades"					"Nâng cấp vũ khí"
+"HLVR_Commentary_Comfort_Pacing"					"Sự thoải mái của người chơi & nhịp độ"
+"HLVR_Commentary_Art_Pacing"						"Mỹ thuật & nhịp độ"
+"HLVR_Commentary_Headcrab_Foreshadowing"			"Báo trước về cua mũ"
+
+// a2_hideout
+"HLVR_Commentary_Mural"								"Tranh Half-Life"
+"HLVR_Commentary_Mural_Music"						"Mô-típ âm nhạc"
+"HLVR_Commentary_Alyx_Reacts"						"Phản ứng của Alyx"
+"HLVR_Commentary_Hideout_Interactivity"				"Tương tác chỗ ẩn náu"
+"HLVR_Commentary_Hideout_Scene"						"Cảnh ẩn náu"
+
+// a2_headcrabs_tunnel
+"HLVR_Commentary_ArmoredHeadcrabs1"					"Cua mũ bọc giáp 1"
+"HLVR_Commentary_ArmoredHeadcrabs2"					"Cua mũ bọc giáp 2"
+"HLVR_Commentary_ArmoredHeadcrabs3"					"Cua mũ bọc giáp 3"
+"HLVR_Commentary_ShotgunGate1"						"Cửa shotgun - Phần 1"
+"HLVR_Commentary_ShotgunGate2"						"Cửa shotgun - Phần 2"
+"HLVR_Commentary_ShotgunDesign1"					"Thiết kế shotgun 1"
+"HLVR_Commentary_ShotgunDesign2"					"Thiết kế shotgun 2"
+"HLVR_Commentary_DarknessGate"						"Cổng tối đen"
+"HLVR_Commentary_TonerAirlock"						"Giải đố đi cáp - Chốt gió"
+"HLVR_Commentary_Flashlight1"						"Đèn pin"
+"HLVR_Commentary_Flashlight2"						"Đèn pin kiểu khớp nối"
+"HLVR_Commentary_Sandwiches"						"Sandwich"
+
+// a2_drainage
+"HLVR_Commentary_Budgeting"							"Mức độ ưu tiên"
+"HLVR_Commentary_Barnacle_Sounds"					"Tiếng thòng lọng"
+"HLVR_Commentary_Manhack_Introduction"				"Âm thanh máy xén"
+"HLVR_Commentary_Exterior_Pacing"					"Nhịp độ bên ngoài"
+"HLVR_Commentary_Xen_Barrels"						" Xen xâm chiếm"
+"HLVR_Commentary_Volumetric_Lighting"				"Ánh sáng thể tích"
+
+// a2_train_yard
+"HLVR_Commentary_Combine_Sighting"					"Khung cảnh Combine"
+"HLVR_Commentary_Single_Combine"					"Combine đầu tiên"
+"HLVR_Commentary_First_Combine_Skirmish"			"Chiến đấu Combine"
+"HLVR_Commentary_Train_Crash"						"Tàu lật"
+"HLVR_Commentary_Eli_Rescue"						"Giải cứu Eli"
+
+// a3_station_street
+"HLVR_Commentary_Melee"								"Không xà beng?"
+"HLVR_Commentary_Vault_View"						"Góc nhìn nhà kho"
+"HLVR_Commentary_Throwing"							"Ném đồ vật"
+"HLVR_Commentary_Optional_Toner"					"Giải đố đi cáp"
+"HLVR_Commentary_Substation_Music"					"Âm thanh trạm điện"
+
+// a3_hotel_lobby_basement
+"HLVR_Commentary_Physics_Sounds"					"Âm thanh vật lý"
+"HLVR_Commentary_Liquid_Bottles"					"Chất lỏng trong chai"
+"HLVR_Commentary_Xen_Art"							"Đồ họa môi trường Xen"
+"HLVR_Commentary_Xen_Animation"						"Diễn hoạt cây cỏ Xen"
+"HLVR_Commentary_Reviver_Intro"						"Giới thiệu chó tái sinh"
+"HLVR_Commentary_Reviver_Animation"					"Cử động của chó tái sinh"
+"HLVR_Commentary_HLPR"								"Trailer trò chơi"
+
+// a3_hotel_underground_pit
+"HLVR_Commentary_Teleport_Immersion"				"Dịch chuyển & hòa mình vào thế giới"
+"HLVR_Commentary_Reviver_Foreshadowing"				"Báo trước về chó tái sinh"
+"HLVR_Commentary_Reviver_Training"					"Tập huấn về chó tái sinh"
+"HLVR_Commentary_Reviver_Ground_Attack"				"Đòn tấn công mặt đất của chó tái sinh"
+"HLVR_Commentary_Elevator_Comfort"					"Thoải mái khi dùng thang máy"
+"HLVR_Commentary_Substation_Design"					"Thiết kế trạm điện"
+
+// a3_hotel_interior_rooftop
+"HLVR_Commentary_Xen_Response"						"Phản hồi của thực vật Xen"
+"HLVR_Commentary_Particle_Effects"					"Hiệu ứng hạt trong VR"
+"HLVR_Commentary_Darkness"							"Bóng tối"
+"HLVR_Commentary_Ammo_Balancing_1"					"Cân bằng đạn dược 1"
+"HLVR_Commentary_Ammo_Balancing_2"					"Cân bằng đạn dược 2"
+"HLVR_Commentary_Ammo_Balancing_3"					"Cân bằng đạn dược 3"
+"HLVR_Commentary_Double_Reviver"					"Đánh với hai chó tái sinh"
+
+// a3_hotel_street
+"HLVR_Commentary_Vort_Energy"						"Năng lượng Vortigaunt"
+"HLVR_Commentary_Substation_Vort"					"Cử động của Vortigaunt"
+"HLVR_Commentary_Prefabs"							"Khu vực prefab"
+"HLVR_Commentary_Procedural_Displacement"			"Dịch chuyển bằng thuật toán"
+"HLVR_Commentary_Character_Movement"				"Cử động nhân vật"
+"HLVR_Commentary_Trip_Mines"						"Mìn laze"
+"HLVR_Commentary_Combat_Pacing"						"Nhịp độ chiến đấu"
+"HLVR_Commentary_Xen_World_Building"				"Xây dựng thế giới Xen"
+"HLVR_Commentary_Mannequin_Headcrab"				"Cua mũ và hình nộm"
+
+// a3_c17_processing_plant
+"HLVR_Commentary_Pistol_Hopper"						"Nâng cấp hộp tiếp đạn súng lục"
+"HLVR_Commentary_Soundscapes"						"Cảnh quan âm thanh"
+"HLVR_Commentary_Suppressor_Intro"					"Giới thiệu lính Áp chế"
+"HLVR_Commentary_Environment_Art"					"Cảnh quan môi trường"
+"HLVR_Commentary_AI_In_VR"							"AI trong VR"
+"HLVR_Commentary_Ladders"							"Thang"
+
+// a3_distillery
+"HLVR_Commentary_Jeff"								"Jeff"
+"HLVR_Commentary_Xen_Ears"							"Tai Xen"
+"HLVR_Commentary_Xen_Clams"							"Sò Xen"
+"HLVR_Commentary_Larry"								"Larry"
+"HLVR_Commentary_Coughing"							"Ho"
+"HLVR_Commentary_Single_Controller"					"Chế độ một tay cầm"
+"HLVR_Commentary_Jeff_Attack"						"Đòn tấn công của Jeff"
+"HLVR_Commentary_Training_Alcove"					"Hốc phòng để tập huấn"
+"HLVR_Commentary_Jeff_Design"						"Thiết kế của Jeff"
+"HLVR_Commentary_Freezer_Toner_Puzzle"				"Giải đố đi cáp kho lạnh"
 "HLVR_Commentary_Elevator"							"Elevator"
+"HLVR_Commentary_Cheeky_Headcrab"					"Thoát khỏi pha nghịch ngợm của cua mũ"
+"HLVR_Commentary_Combine_Forcefields"				"Trường lực Combine"
+"HLVR_Commentary_Sounds"							"Âm thanh"
+"HLVR_Commentary_Jeff_Death"						"Jeff chết"
+
+// a4_c17_zoo
+"HLVR_Commentary_Antlion_Combat"					"Chiến đấu kiến sư tử"
+"HLVR_Commentary_Foliage"							"Cỏ cây và lá"
+"HLVR_Commentary_Antlion_Sounds"					"Âm thanh kiến sư tử"
+"HLVR_Commentary_Anim_Interactables"				"Tương tác cử động"
+"HLVR_Commentary_Toner_Puzzle1"						"Giải đố đi cáp"
+"HLVR_Commentary_Toner_Puzzle2"						"Mạch điện quan trọng"
+
+// a4_c17_tanker_yard
+"HLVR_Commentary_Tractor_Beam"						"Tia kéo"
+"HLVR_Commentary_Collaborator"						"Đồng lõa"
+"HLVR_Commentary_Scavenger_Hideout"					"Chỗ ẩn náu của phe ve chai"
+"HLVR_Commentary_Spectator_HUD"						"Giao diện khán giả"
+"HLVR_Commentary_Tanker_Yard_Combat"				"Chiến đấu ở bãi dự trữ nhiên liệu"
+
+// a4_c17_water_tower
+"HLVR_Commentary_Chasm_Puzzle"						"Đánh đố ở vực thẳm"
+"HLVR_Commentary_Combine_Combat"					"Giao tranh với Combine"
+"HLVR_Commentary_Vertical_Tower"					"Theo chiều dọc"
+"HLVR_Commentary_Vault_Panel"						"Bảng điều khiển Kho Kín"
+
+// a4_c17_parking_garage
+"HLVR_Commentary_Strider_Intro"						"Giới thiệu Ba Cẳng"
+"HLVR_Commentary_Lone_Combine"						"Combine đơn lẻ"
+"HLVR_Commentary_Disabled_Strider"					"Ba Cẳng bị vô hiệu"
+"HLVR_Commentary_Lion_And_Mouse"					"Sư tử và chuột"
+"HLVR_Commentary_AI_Animation"						"AI và cử động"
+"HLVR_Commentary_Elevator"							"Đi thang máy"
+"HLVR_Commentary_Destructible_Cover"				"Chỗ nấp có thể bị phá hủy"
+"HLVR_Commentary_Minigun"							"Súng máy của Ba Cẳng"
+"HLVR_Commentary_Doorframe_Bash"					"Đập vỡ khung cửa"
+"HLVR_Commentary_Strider_Sounds"					"Âm thanh Ba Cẳng"
+"HLVR_Commentary_Gauss_Cannon"						"Pháo Gauss"
+"HLVR_Commentary_Destroy_Strider"					"Phá hủy Ba Cẳng"
+"HLVR_Commentary_Mounted_Gun"						"Ụ súng"
+
+// a5_vault
+"HLVR_Commentary_Broken_Vault_Music"				"Âm nhạc cho Kho Kín hư hại"
+"HLVR_Commentary_Sideways_Music"					"Âm nhạc phòng xoay ngang"
+"HLVR_Commentary_Surreal_Vault"						"Kho Kín siêu thực"
+"HLVR_Commentary_Vort_Lightning"					"Tia sét Vortigaunt"
+
+
+// a5_ending
+"HLVR_Commentary_Coetaneous"						"Liên đới đồng thời"
+"HLVR_Commentary_GMan_Room"							"Phòng G-Man"
+
+
+
 // Game Tips
 "HLVR_LOADING_SCREEN_TIP_COUNT"				"22"
 "HLVR_LOADING_SCREEN_TIP_MAP_0_COUNT"		"6"		// a1_intro_world
@@ -681,5 +885,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Nhãn Workshop"
+
+"Workshop_Tag_AddonType"				"Loại addon"
+"Workshop_Tag_AddonType_Maps"			"Màn chơi"
+"Workshop_Tag_AddonType_Mods"			"Điều chỉnh trò chơi & thay thế"
+"Workshop_Tag_AddonType_DevResources"	"Tài nguyên nhà phát triển"
+"Workshop_Tag_AddonType_Other"			"Các loại addon khác"
+
+"Workshop_Tag_GameContent"				"Nội dung trò chơi"
+"Workshop_Tag_GameContent_AssetPacks"	"Gói tư liệu"
+"Workshop_Tag_GameContent_Prefabs"		"Mô hình 3D làm sẵn (Prefab)"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"Vũ khí"
+"Workshop_Tag_GameContent_Models"		"Mô hình"
+"Workshop_Tag_GameContent_Textures"		"Bề mặt"
+"Workshop_Tag_GameContent_Sounds"		"Âm thanh"
+"Workshop_Tag_GameContent_Particles"	"Hiệu ứng hạt"
+"Workshop_Tag_GameContent_QualityOfLife"	"Cải thiện trải nghiệm"
+"Workshop_Tag_GameContent_CustomMechanics"	"Cơ chế riêng"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Lập trình & AI"
+"Workshop_Tag_GameContent_Misc"				"Nội dung khác"
+
+"Workshop_Tag_GameplayGenre"			"Thể loại lối chơi"
+"Workshop_Tag_GameplayGenre_HLALike"	"Chiến dịch như HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Hành động"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Giải đố"
+"Workshop_Tag_GameplayGenre_Showcase"	"Trưng bày & cảnh quan"
+"Workshop_Tag_GameplayGenre_Platforming"	"Platformer & leo trèo"
+"Workshop_Tag_GameplayGenre_Adventure" "Phiêu lưu"
+"Workshop_Tag_GameplayGenre_Stealth"	"Lén lút"
+"Workshop_Tag_GameplayGenre_RPG"		"Nhập vai"
+"Workshop_Tag_GameplayGenre_Arcade"		"Đơn giản & trò chơi phụ"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Thể loại khác"
+
+"Workshop_Tag_Environment"				"Môi trường"
+"Workshop_Tag_Environment_Urban"		"Đô thị"
+"Workshop_Tag_Environment_Xenfestation"	"Xen xâm nhập"
+"Workshop_Tag_Environment_Combine"		"Kiến trúc Combine"
+"Workshop_Tag_Environment_Rural"		"Đồng quê"
+"Workshop_Tag_Environment_Nature"		"Thiên nhiên"
+"Workshop_Tag_Environment_Industrial"	"Công nghiệp"
+"Workshop_Tag_Environment_Underground"	"Lòng đất"
+"Workshop_Tag_Environment_Exotic"		"Độc lạ"
+"Workshop_Tag_Environment_Snow"			"Tuyết"
+"Workshop_Tag_Environment_Water"		"Nước"
+"Workshop_Tag_Environment_Other"		"Môi trường khác"
+
+"Workshop_Tag_Theme"					"Chủ đề"
+"Workshop_Tag_Theme_Valve"				"Trò chơi Valve"
+"Workshop_Tag_Theme_Recreations"		"Tiêu khiển & làm lại"
+"Workshop_Tag_Theme_Ports"				"Nội dung được port"
+"Workshop_Tag_Theme_OpenWorld"			"Thế giới mở"
+"Workshop_Tag_Theme_Defense"			"Phòng thủ & đấu trường"
+"Workshop_Tag_Theme_Vehicle"			"Xe cộ"
+"Workshop_Tag_Theme_Horror"				"Kinh dị"
+"Workshop_Tag_Theme_SciFi"				"Khoa học viễn tưởng"
+"Workshop_Tag_Theme_PopCulture"			"Văn hóa đại chúng"
+"Workshop_Tag_Theme_Comedy"				"Hài kịch"
+"Workshop_Tag_Theme_Fantasy"			"Kỳ ảo"
+"Workshop_Tag_Theme_Musical"			"Nhạc kịch"
+"Workshop_Tag_Theme_Crime"				"Tội phạm"
+"Workshop_Tag_Theme_Abstract"			"Trừu tượng"
+"Workshop_Tag_Theme_Historical"			"Lịch sử"
+"Workshop_Tag_Theme_Seasonal"			"Theo mùa"
+"Workshop_Tag_Theme_Training"			"Tập huấn"
+"Workshop_Tag_Theme_Educational"		"Giáo dục"
+"Workshop_Tag_Theme_Other"				"Chủ đề khác"
+
+"Workshop_Tag_Enemies"					"Loại kẻ thù và NPC"
+"Workshop_Tag_Enemies_Combine"			"Lính Combine"
+"Workshop_Tag_Enemies_Headcrabs"		"Cua mũ"
+"Workshop_Tag_Enemies_Zombies"			"Zombie"
+"Workshop_Tag_Enemies_Antlions"			"Kiến sư tử"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Bạn đồng hành"
+"Workshop_Tag_Enemies_Other"			"Kẻ thù khác"
+
+"Workshop_Tag_Length"					"Độ dài"
+"Workshop_Tag_Length_Short"				"Ngắn (ít hơn 20 phút)"
+"Workshop_Tag_Length_Long"				"Dài (một giờ)"
+"Workshop_Tag_Length_Campaign"			"Chiến dịch (từ 2 giờ trở lên)"
+"Workshop_Tag_Length_Infinite"			"Vô tận / Lặp lại"
+
+"Workshop_Tag_Difficulty"				"Độ khó"
+"Workshop_Tag_Difficulty_NoCombat"		"Không giao chiến"
+"Workshop_Tag_Difficulty_Beginner"		"Mới bắt đầu"
+"Workshop_Tag_Difficulty_Hardcore"		"Chuyên sâu"
+
 } 
 }

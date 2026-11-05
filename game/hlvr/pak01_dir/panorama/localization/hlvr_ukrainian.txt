@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Продовжити"
 "HLVR_MainMenu_LoadGame"					"Завантажити збереження"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Точність"
 "HLVR_Options_Graphics_desc"					 "Налаштування швидкодії гри встановлюються автоматично. Зміна цих налаштувань може вплинути на частоту кадрів."
 
+"HLVR_Options_Graphics_Category"				"Графіка"
+"HLVR_Options_Graphics_Quality"					"Якість"
+"HLVR_Options_Graphics_Performance"				"Швидкодія"
+
 "HLVR_Options_Graphics_Textures_Base"			"Текстури"
 "HLVR_Options_Graphics_Textures_Desc"			"Установлює якість текстур\n\nЯкість текстур визначається незалежно від налаштувань точності для швидкодії"
 "HLVR_Options_Graphics_Textures_Low"			"Низька"
 "HLVR_Options_Graphics_Textures_Medium"	"Середня"
 "HLVR_Options_Graphics_Textures_High"		"Висока"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ультра"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Фовеальна візуалізація"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Фовеальна візуалізація використовує дані відстеження руху очей для нижчої якості візуалізації зон, куди ваші очі не дивляться, що покращує швидкодію. Для цього в налаштуваннях шолома необхідно ввімкнути опцію «Ділитися даними відстеження руху очей з іншими застосунками на цьому ПК»."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Тіні"
 "HLVR_Options_Graphics_Shadows_Low"			"Низька"
@@ -657,7 +664,204 @@
 
 "HLVR_Credits_ContractorsHeader"					"Додаткова розробка"
 "HLVR_Credits_CastHeader"							"Актори"
+
+
+
+// Commentary Titles
+
+// a1_intro_world
+"HLVR_Commentary_Intro1"							"Вітаємо"
+"HLVR_Commentary_Intro2"							"Вступ"
+"HLVR_Commentary_Citadel_Vista"						"Панорама Цитаделі"
+"HLVR_Commentary_Greenhouse"						"Оранжерея"
+"HLVR_Commentary_Strider"							"Страйдер"
+"HLVR_Commentary_Refuge"							"Сховок"
+"HLVR_Commentary_Olga"								"Ольга"
+"HLVR_Commentary_Music"								"Музика"
+"HLVR_Commentary_Alley"								"Алея"
+
+// a1_intro_world_2
+"HLVR_Commentary_Van_Crash"							"Аварія фургона"
+"HLVR_Commentary_Pacing1"							"Темп 1"
+"HLVR_Commentary_Pacing2"							"Темп 2"
+"HLVR_Commentary_Pacing3"							"Темп 3"
+"HLVR_Commentary_Russell_Typing"					"Рассел друкує"
+"HLVR_Commentary_Russell_Choreo"					"Хореографія персонажів"
+"HLVR_Commentary_GG_Training_1"						"Навчання з гравірукавицями 1"
+"HLVR_Commentary_GG_Training_2"						"Навчання з гравірукавицями 2"
+
+// a2_quarantine_entrance
+"HLVR_Commentary_Resin"								"Полімер"
+"HLVR_Commentary_Toner_Intro"						"Головоломки з перемиканням"
+"HLVR_Commentary_Lighting"							"Освітлення"
+"HLVR_Commentary_Barnacles"							"Барнакли"
+"HLVR_Commentary_Pistol_Training1"					"Перезаряджання пістолета"
+"HLVR_Commentary_Locker_Hacking"					"Злам"
+
+// a2_pistol
+"HLVR_Commentary_Health_Injectors"					"Лікувальні ін’єкції"
+"HLVR_Commentary_Pistol_Training2"					"Навчання з пістолетом"
+"HLVR_Commentary_Train_Cars"						"Присідання"
+"HLVR_Commentary_Breakable_Glass"					"Биття скла"
+"HLVR_Commentary_Weapon_Upgrades"					"Покращення зброї"
+"HLVR_Commentary_Comfort_Pacing"					"Комфорт гравця й темп гри"
+"HLVR_Commentary_Art_Pacing"						"Візуальний бік і темп гри"
+"HLVR_Commentary_Headcrab_Foreshadowing"			"Натяк на хедкраба"
+
+// a2_hideout
+"HLVR_Commentary_Mural"								"Мурал із подіями Half-Life"
+"HLVR_Commentary_Mural_Music"						"Музичні мотиви"
+"HLVR_Commentary_Alyx_Reacts"						"Реакції Алікс"
+"HLVR_Commentary_Hideout_Interactivity"				"Взаємодія в сховку"
+"HLVR_Commentary_Hideout_Scene"						"Сцена в сховку"
+
+// a2_headcrabs_tunnel
+"HLVR_Commentary_ArmoredHeadcrabs1"					"Панцирний хедкраб 1"
+"HLVR_Commentary_ArmoredHeadcrabs2"					"Панцирний хедкраб 2"
+"HLVR_Commentary_ArmoredHeadcrabs3"					"Панцирний хедкраб 3"
+"HLVR_Commentary_ShotgunGate1"						"Поріг рушниці 1"
+"HLVR_Commentary_ShotgunGate2"						"Поріг рушниці 2"
+"HLVR_Commentary_ShotgunDesign1"					"Дизайн рушниці 1"
+"HLVR_Commentary_ShotgunDesign2"					"Дизайн рушниці 2"
+"HLVR_Commentary_DarknessGate"						"Поріг темряви"
+"HLVR_Commentary_TonerAirlock"						"Шлюз із перемиканням"
+"HLVR_Commentary_Flashlight1"						"Ліхтарик"
+"HLVR_Commentary_Flashlight2"						"Функціонування ліхтарика"
+"HLVR_Commentary_Sandwiches"						"Сендвічі"
+
+// a2_drainage
+"HLVR_Commentary_Budgeting"							"Бюджет"
+"HLVR_Commentary_Barnacle_Sounds"					"Звуки барнаклів"
+"HLVR_Commentary_Manhack_Introduction"				"Звуки людорізів"
+"HLVR_Commentary_Exterior_Pacing"					"Темп надворі"
+"HLVR_Commentary_Xen_Barrels"						"Зенівські зарості"
+"HLVR_Commentary_Volumetric_Lighting"				"Об’ємне освітлення"
+
+// a2_train_yard
+"HLVR_Commentary_Combine_Sighting"					"Спостереження за комбінантами"
+"HLVR_Commentary_Single_Combine"					"Перший комбінант"
+"HLVR_Commentary_First_Combine_Skirmish"			"Бої з комбінантами"
+"HLVR_Commentary_Train_Crash"						"Аварія потягу"
+"HLVR_Commentary_Eli_Rescue"						"Порятунок Ілая"
+
+// a3_station_street
+"HLVR_Commentary_Melee"								"Без лому?"
+"HLVR_Commentary_Vault_View"						"Вигляд сховища"
+"HLVR_Commentary_Throwing"							"Кидання"
+"HLVR_Commentary_Optional_Toner"					"Головоломка з перемиканням"
+"HLVR_Commentary_Substation_Music"					"Звуки підстанції"
+
+// a3_hotel_lobby_basement
+"HLVR_Commentary_Physics_Sounds"					"Звуки об’єктів"
+"HLVR_Commentary_Liquid_Bottles"					"Рідина в пляшках"
+"HLVR_Commentary_Xen_Art"							"Зображення флори Зену"
+"HLVR_Commentary_Xen_Animation"						"Анімація флори Зену"
+"HLVR_Commentary_Reviver_Intro"						"Поява оживлювача"
+"HLVR_Commentary_Reviver_Animation"					"Анімація оживлювача"
+"HLVR_Commentary_HLPR"								"Ігровий трейлер"
+
+// a3_hotel_underground_pit
+"HLVR_Commentary_Teleport_Immersion"				"Телепортація й занурення"
+"HLVR_Commentary_Reviver_Foreshadowing"				"Натяк на оживлювача"
+"HLVR_Commentary_Reviver_Training"					"Навчання з оживлювачем"
+"HLVR_Commentary_Reviver_Ground_Attack"				"Наземна атака оживлювача"
+"HLVR_Commentary_Elevator_Comfort"					"Зручність у ліфті"
+"HLVR_Commentary_Substation_Design"					"Дизайн підстанції"
+
+// a3_hotel_interior_rooftop
+"HLVR_Commentary_Xen_Response"						"Реакція флори Зену"
+"HLVR_Commentary_Particle_Effects"					"Частки у віртуальній реальності"
+"HLVR_Commentary_Darkness"							"Темрява"
+"HLVR_Commentary_Ammo_Balancing_1"					"Баланс набоїв 1"
+"HLVR_Commentary_Ammo_Balancing_2"					"Баланс набоїв 2"
+"HLVR_Commentary_Ammo_Balancing_3"					"Баланс набоїв 3"
+"HLVR_Commentary_Double_Reviver"					"Бій із двома оживлювачами"
+
+// a3_hotel_street
+"HLVR_Commentary_Vort_Energy"						"Енергія вортіґонтів"
+"HLVR_Commentary_Substation_Vort"					"Анімація вортіґонтів"
+"HLVR_Commentary_Prefabs"							"Заготовки"
+"HLVR_Commentary_Procedural_Displacement"			"Процедурна анімація"
+"HLVR_Commentary_Character_Movement"				"Рух персонажів"
+"HLVR_Commentary_Trip_Mines"						"Міни"
+"HLVR_Commentary_Combat_Pacing"						"Темп бою"
+"HLVR_Commentary_Xen_World_Building"				"Зенівське середовище"
+"HLVR_Commentary_Mannequin_Headcrab"				"Хедкраб на манекені"
+
+// a3_c17_processing_plant
+"HLVR_Commentary_Pistol_Hopper"						"Покращення пістолета"
+"HLVR_Commentary_Soundscapes"						"Звукове середовище"
+"HLVR_Commentary_Suppressor_Intro"					"Поява придушувача"
+"HLVR_Commentary_Environment_Art"					"Дизайн середовища"
+"HLVR_Commentary_AI_In_VR"							"ШІ у ВР"
+"HLVR_Commentary_Ladders"							"Драбини"
+
+// a3_distillery
+"HLVR_Commentary_Jeff"								"Джеф"
+"HLVR_Commentary_Xen_Ears"							"Зенівські вуха"
+"HLVR_Commentary_Xen_Clams"							"Зенівські мушлі"
+"HLVR_Commentary_Larry"								"Ларрі"
+"HLVR_Commentary_Coughing"							"Кашель"
+"HLVR_Commentary_Single_Controller"					"Режим одного контролера"
+"HLVR_Commentary_Jeff_Attack"						"Атака Джефа"
+"HLVR_Commentary_Training_Alcove"					"Ніша для тренування"
+"HLVR_Commentary_Jeff_Design"						"Дизайн Джефа"
+"HLVR_Commentary_Freezer_Toner_Puzzle"				"Перемикання в холодильнику"
 "HLVR_Commentary_Elevator"							"Elevator"
+"HLVR_Commentary_Cheeky_Headcrab"					"Втеча нахабного хедкраба"
+"HLVR_Commentary_Combine_Forcefields"				"Силові поля комбінантів"
+"HLVR_Commentary_Sounds"							"Звуки"
+"HLVR_Commentary_Jeff_Death"						"Смерть Джефа"
+
+// a4_c17_zoo
+"HLVR_Commentary_Antlion_Combat"					"Бої з мурашиними левами"
+"HLVR_Commentary_Foliage"							"Листя"
+"HLVR_Commentary_Antlion_Sounds"					"Звуки мурашиних левів"
+"HLVR_Commentary_Anim_Interactables"				"Анімовані інтерактиви"
+"HLVR_Commentary_Toner_Puzzle1"						"Головоломка з перемиканням"
+"HLVR_Commentary_Toner_Puzzle2"						"Критичний вузол"
+
+// a4_c17_tanker_yard
+"HLVR_Commentary_Tractor_Beam"						"Тягловий промінь"
+"HLVR_Commentary_Collaborator"						"Колаборант"
+"HLVR_Commentary_Scavenger_Hideout"					"Сховок мародера"
+"HLVR_Commentary_Spectator_HUD"						"Інтерфейс глядача"
+"HLVR_Commentary_Tanker_Yard_Combat"				"Бій у депо"
+
+// a4_c17_water_tower
+"HLVR_Commentary_Chasm_Puzzle"						"Головоломка з прірвою"
+"HLVR_Commentary_Combine_Combat"					"Бій із комбінантами"
+"HLVR_Commentary_Vertical_Tower"					"Вертикаль"
+"HLVR_Commentary_Vault_Panel"						"Панель керування сховищем"
+
+// a4_c17_parking_garage
+"HLVR_Commentary_Strider_Intro"						"Поява страйдера"
+"HLVR_Commentary_Lone_Combine"						"Самітний комбінант"
+"HLVR_Commentary_Disabled_Strider"					"Вимкнений страйдер"
+"HLVR_Commentary_Lion_And_Mouse"					"Лев і миша"
+"HLVR_Commentary_AI_Animation"						"ШІ та анімація"
+"HLVR_Commentary_Elevator"							"Подорож на ліфті"
+"HLVR_Commentary_Destructible_Cover"				"Укриття, що руйнуються"
+"HLVR_Commentary_Minigun"							"Кулемет страйдера"
+"HLVR_Commentary_Doorframe_Bash"					"Руйнування дверей"
+"HLVR_Commentary_Strider_Sounds"					"Звуки страйдера"
+"HLVR_Commentary_Gauss_Cannon"						"Гармата Ґауса"
+"HLVR_Commentary_Destroy_Strider"					"Знищення страйдера"
+"HLVR_Commentary_Mounted_Gun"						"Стаціонарна зброя"
+
+// a5_vault
+"HLVR_Commentary_Broken_Vault_Music"				"Музика зруйнованого сховища"
+"HLVR_Commentary_Sideways_Music"					"Музика в похиленій кімнаті"
+"HLVR_Commentary_Surreal_Vault"						"Сюрреалізм сховища"
+"HLVR_Commentary_Vort_Lightning"					"Блискавка вортіґонтів"
+
+
+// a5_ending
+"HLVR_Commentary_Coetaneous"						"Клубок одночасності"
+"HLVR_Commentary_GMan_Room"							"Кімната Джі-Мена"
+
+
+
 // Game Tips
 "HLVR_LOADING_SCREEN_TIP_COUNT"				"22"
 "HLVR_LOADING_SCREEN_TIP_MAP_0_COUNT"		"6"		// a1_intro_world
@@ -681,5 +885,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Позначки майстерні"
+
+"Workshop_Tag_AddonType"				"Тип доповнення"
+"Workshop_Tag_AddonType_Maps"			"Мапи"
+"Workshop_Tag_AddonType_Mods"			"Ігрові модифікації та заміни"
+"Workshop_Tag_AddonType_DevResources"	"Ресурси для розробників"
+"Workshop_Tag_AddonType_Other"			"Інші доповнення"
+
+"Workshop_Tag_GameContent"				"Вміст гри"
+"Workshop_Tag_GameContent_AssetPacks"	"Набори ресурсів"
+"Workshop_Tag_GameContent_Prefabs"		"Заготовки"
+"Workshop_Tag_GameContent_NPCs"			"НГП"
+"Workshop_Tag_GameContent_Weapons"		"Зброя"
+"Workshop_Tag_GameContent_Models"		"Моделі"
+"Workshop_Tag_GameContent_Textures"		"Текстури"
+"Workshop_Tag_GameContent_Sounds"		"Звуки"
+"Workshop_Tag_GameContent_Particles"	"Частки"
+"Workshop_Tag_GameContent_QualityOfLife"	"Невеликі поліпшення"
+"Workshop_Tag_GameContent_CustomMechanics"	"Нестандартні механіки"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Скрипти та ШІ"
+"Workshop_Tag_GameContent_Misc"				"Інший вміст"
+
+"Workshop_Tag_GameplayGenre"			"Ігроладний жанр"
+"Workshop_Tag_GameplayGenre_HLALike"	"Схоже на кампанію HL:A "
+"Workshop_Tag_GameplayGenre_Action"		"Бойовик"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Головоломка"
+"Workshop_Tag_GameplayGenre_Showcase"	"Демонстрація та пейзажі"
+"Workshop_Tag_GameplayGenre_Platforming"	"Платформи й лазіння"
+"Workshop_Tag_GameplayGenre_Adventure" "Пригоди"
+"Workshop_Tag_GameplayGenre_Stealth"	"Скрадання"
+"Workshop_Tag_GameplayGenre_RPG"		"Рольова гра"
+"Workshop_Tag_GameplayGenre_Arcade"		"Аркади та міні-ігри"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Пісочниця"
+"Workshop_Tag_GameplayGenre_Other"		"Інший жанр"
+
+"Workshop_Tag_Environment"				"Середовище"
+"Workshop_Tag_Environment_Urban"		"Місто"
+"Workshop_Tag_Environment_Xenfestation"	"Зен-зараження"
+"Workshop_Tag_Environment_Combine"		"Споруди комбінантів"
+"Workshop_Tag_Environment_Rural"		"Провінція"
+"Workshop_Tag_Environment_Nature"		"Природа"
+"Workshop_Tag_Environment_Industrial"	"Індустріальна зона"
+"Workshop_Tag_Environment_Underground"	"Підземелля"
+"Workshop_Tag_Environment_Exotic"		"Екзотика"
+"Workshop_Tag_Environment_Snow"			"Сніг"
+"Workshop_Tag_Environment_Water"		"Вода"
+"Workshop_Tag_Environment_Other"		"Інше середовище"
+
+"Workshop_Tag_Theme"					"Тема"
+"Workshop_Tag_Theme_Valve"				"Ігри Valve"
+"Workshop_Tag_Theme_Recreations"		"Відтворення та перероблення"
+"Workshop_Tag_Theme_Ports"				"Портований вміст"
+"Workshop_Tag_Theme_OpenWorld"			"Відкритий світ"
+"Workshop_Tag_Theme_Defense"			"Захист і арени"
+"Workshop_Tag_Theme_Vehicle"			"Транспорт"
+"Workshop_Tag_Theme_Horror"				"Жахи"
+"Workshop_Tag_Theme_SciFi"				"Наукова фантастика"
+"Workshop_Tag_Theme_PopCulture"			"Поп-культура"
+"Workshop_Tag_Theme_Comedy"				"Комедія"
+"Workshop_Tag_Theme_Fantasy"			"Фентезі"
+"Workshop_Tag_Theme_Musical"			"Музика"
+"Workshop_Tag_Theme_Crime"				"Кримінал"
+"Workshop_Tag_Theme_Abstract"			"Абстрактна"
+"Workshop_Tag_Theme_Historical"			"Історична"
+"Workshop_Tag_Theme_Seasonal"			"Сезонна"
+"Workshop_Tag_Theme_Training"			"Тренування"
+"Workshop_Tag_Theme_Educational"		"Навчальна"
+"Workshop_Tag_Theme_Other"				"Інша тема"
+
+"Workshop_Tag_Enemies"					"Типи ворогів та НГП"
+"Workshop_Tag_Enemies_Combine"			"Солдати-комбінанти"
+"Workshop_Tag_Enemies_Headcrabs"		"Хедкраби"
+"Workshop_Tag_Enemies_Zombies"			"Зомбі"
+"Workshop_Tag_Enemies_Antlions"			"Мурашині леви"
+"Workshop_Tag_Enemies_Jeff"				"Джеф"
+"Workshop_Tag_Enemies_Friendlies"		"Дружні компаньйони"
+"Workshop_Tag_Enemies_Other"			"Інші вороги"
+
+"Workshop_Tag_Length"					"Тривалість"
+"Workshop_Tag_Length_Short"				"Коротка (менш як 20 хв)"
+"Workshop_Tag_Length_Long"				"Довга (година)"
+"Workshop_Tag_Length_Campaign"			"Кампанія (2 години чи більше)"
+"Workshop_Tag_Length_Infinite"			"Нескінченна або зациклена"
+
+"Workshop_Tag_Difficulty"				"Складність"
+"Workshop_Tag_Difficulty_NoCombat"		"Без бою"
+"Workshop_Tag_Difficulty_Beginner"		"Низька"
+"Workshop_Tag_Difficulty_Hardcore"		"Висока"
+
 } 
 }

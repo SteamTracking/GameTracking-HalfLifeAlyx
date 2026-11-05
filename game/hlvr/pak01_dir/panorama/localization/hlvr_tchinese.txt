@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"繼續"
 "HLVR_MainMenu_LoadGame"					"載入存檔"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"逼真度"
 "HLVR_Options_Graphics_desc"					 "遊戲的效能設定為自動設定。修改這些設定可能會影響幀率。"
 
+"HLVR_Options_Graphics_Category"				"圖像"
+"HLVR_Options_Graphics_Quality"					"品質"
+"HLVR_Options_Graphics_Performance"				"效能"
+
 "HLVR_Options_Graphics_Textures_Base"			"材質"
 "HLVR_Options_Graphics_Textures_Desc"			"設定材質品質\n\n材質品質為獨立設定，與效能逼真設定無關"
 "HLVR_Options_Graphics_Textures_Low"			"低"
 "HLVR_Options_Graphics_Textures_Medium"	"中"
 "HLVR_Options_Graphics_Textures_High"		"高"
 "HLVR_Options_Graphics_Textures_Ultra"		"超高"
+
+"HLVR_Options_Graphics_foveated_rendering"	"注視點渲染"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"注視點渲染使用眼動追蹤資料，在渲染眼睛未注視的區域時降低逼真度，以提高效能。必須在 VR 頭戴顯示器的設定中啟用眼動追蹤資料分享。"
 
 "HLVR_Options_Graphics_Shadows_Base"			"陰影"
 "HLVR_Options_Graphics_Shadows_Low"			"低"
@@ -1151,5 +1158,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"工作坊標籤"
+
+"Workshop_Tag_AddonType"				"附加元件類型"
+"Workshop_Tag_AddonType_Maps"			"地圖"
+"Workshop_Tag_AddonType_Mods"			"遊戲內容修改與替換"
+"Workshop_Tag_AddonType_DevResources"	"開發者資源"
+"Workshop_Tag_AddonType_Other"			"其它附加元件類型"
+
+"Workshop_Tag_GameContent"				"遊戲內容"
+"Workshop_Tag_GameContent_AssetPacks"	"資產包"
+"Workshop_Tag_GameContent_Prefabs"		"預製套件"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"武器"
+"Workshop_Tag_GameContent_Models"		"模型"
+"Workshop_Tag_GameContent_Textures"		"材質"
+"Workshop_Tag_GameContent_Sounds"		"音效"
+"Workshop_Tag_GameContent_Particles"	"粒子"
+"Workshop_Tag_GameContent_QualityOfLife"	"使用體驗"
+"Workshop_Tag_GameContent_CustomMechanics"	"自訂機制"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"腳本和 AI"
+"Workshop_Tag_GameContent_Misc"				"其它內容"
+
+"Workshop_Tag_GameplayGenre"			"玩法類型"
+"Workshop_Tag_GameplayGenre_HLALike"	"艾莉克絲戰役類型"
+"Workshop_Tag_GameplayGenre_Action"		"動作"
+"Workshop_Tag_GameplayGenre_Puzzle"		"解謎"
+"Workshop_Tag_GameplayGenre_Showcase"	"展示和風景"
+"Workshop_Tag_GameplayGenre_Platforming"	"平台和攀爬"
+"Workshop_Tag_GameplayGenre_Adventure" "冒險"
+"Workshop_Tag_GameplayGenre_Stealth"	"潛行"
+"Workshop_Tag_GameplayGenre_RPG"		"角色扮演"
+"Workshop_Tag_GameplayGenre_Arcade"		"街機和小遊戲"
+"Workshop_Tag_GameplayGenre_Sandbox"	"沙盒"
+"Workshop_Tag_GameplayGenre_Other"		"其它類型"
+
+"Workshop_Tag_Environment"				"環境"
+"Workshop_Tag_Environment_Urban"		"城市"
+"Workshop_Tag_Environment_Xenfestation"	"Xen 生物入侵"
+"Workshop_Tag_Environment_Combine"		"合成人建物"
+"Workshop_Tag_Environment_Rural"		"鄉村"
+"Workshop_Tag_Environment_Nature"		"自然"
+"Workshop_Tag_Environment_Industrial"	"工業"
+"Workshop_Tag_Environment_Underground"	"地下"
+"Workshop_Tag_Environment_Exotic"		"異國"
+"Workshop_Tag_Environment_Snow"			"雪"
+"Workshop_Tag_Environment_Water"		"水"
+"Workshop_Tag_Environment_Other"		"其它環境"
+
+"Workshop_Tag_Theme"					"主題"
+"Workshop_Tag_Theme_Valve"				"Valve 遊戲"
+"Workshop_Tag_Theme_Recreations"		"二次創作和重製"
+"Workshop_Tag_Theme_Ports"				"移植內容"
+"Workshop_Tag_Theme_OpenWorld"			"開放世界"
+"Workshop_Tag_Theme_Defense"			"防禦和競技場"
+"Workshop_Tag_Theme_Vehicle"			"載具"
+"Workshop_Tag_Theme_Horror"				"恐怖"
+"Workshop_Tag_Theme_SciFi"				"科幻"
+"Workshop_Tag_Theme_PopCulture"			"流行文化"
+"Workshop_Tag_Theme_Comedy"				"喜劇"
+"Workshop_Tag_Theme_Fantasy"			"奇幻"
+"Workshop_Tag_Theme_Musical"			"音樂"
+"Workshop_Tag_Theme_Crime"				"犯罪"
+"Workshop_Tag_Theme_Abstract"			"抽象"
+"Workshop_Tag_Theme_Historical"			"歷史"
+"Workshop_Tag_Theme_Seasonal"			"季節性"
+"Workshop_Tag_Theme_Training"			"訓練"
+"Workshop_Tag_Theme_Educational"		"教育"
+"Workshop_Tag_Theme_Other"				"其它主題"
+
+"Workshop_Tag_Enemies"					"敵人和 NPC 類型"
+"Workshop_Tag_Enemies_Combine"			"合成人士兵"
+"Workshop_Tag_Enemies_Headcrabs"		"食腦蟲"
+"Workshop_Tag_Enemies_Zombies"			"喪屍"
+"Workshop_Tag_Enemies_Antlions"			"獅蟻"
+"Workshop_Tag_Enemies_Jeff"				"傑夫"
+"Workshop_Tag_Enemies_Friendlies"		"友方"
+"Workshop_Tag_Enemies_Other"			"其它敵人"
+
+"Workshop_Tag_Length"					"長度"
+"Workshop_Tag_Length_Short"				"短（低於 20 分鐘）"
+"Workshop_Tag_Length_Long"				"長（1 小時）"
+"Workshop_Tag_Length_Campaign"			"戰役（2 小時以上）"
+"Workshop_Tag_Length_Infinite"			"無限 / 循環"
+
+"Workshop_Tag_Difficulty"				"難度"
+"Workshop_Tag_Difficulty_NoCombat"		"無戰鬥"
+"Workshop_Tag_Difficulty_Beginner"		"新手"
+"Workshop_Tag_Difficulty_Hardcore"		"高手"
+
 } 
 }

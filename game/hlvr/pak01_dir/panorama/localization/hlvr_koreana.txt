@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"이어서 하기"
 "HLVR_MainMenu_LoadGame"					"저장된 게임 불러오기"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"정밀도"
 "HLVR_Options_Graphics_desc"					 "게임의 성능 설정이 자동으로 설정되어 있습니다. 설정을 변경할 경우 프레임 속도에 영향을 줄 수 있습니다."
 
+"HLVR_Options_Graphics_Category"				"그래픽"
+"HLVR_Options_Graphics_Quality"					"품질"
+"HLVR_Options_Graphics_Performance"				"성능"
+
 "HLVR_Options_Graphics_Textures_Base"			"텍스처"
 "HLVR_Options_Graphics_Textures_Desc"			"텍스처 품질 설정\n\n텍스처 품질은 성능 정밀도와는 별도로 설정됩니다"
 "HLVR_Options_Graphics_Textures_Low"			"낮음"
 "HLVR_Options_Graphics_Textures_Medium"	"중간"
 "HLVR_Options_Graphics_Textures_High"		"높음"
 "HLVR_Options_Graphics_Textures_Ultra"		"최상"
+
+"HLVR_Options_Graphics_foveated_rendering"	"포비에이티드 렌더링"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"포비에이티드 렌더링은 시선 추적 데이터를 사용하여 눈이 실제로 응시하지 않는 부분을 저해상도로 처리하여 성능을 개선합니다. VR 헤드셋 설정에서 시선 추적 데이터 공유를 활성화해야 사용이 가능합니다."
 
 "HLVR_Options_Graphics_Shadows_Base"			"그림자"
 "HLVR_Options_Graphics_Shadows_Low"			"낮음"
@@ -717,7 +724,7 @@
 "HLVR_Commentary_ShotgunDesign2"					"산탄총 디자인 2"
 "HLVR_Commentary_DarknessGate"						"어둠 관문"
 "HLVR_Commentary_TonerAirlock"						"토너 에어락"
-"HLVR_Commentary_Flashlight1"						"플래시"
+"HLVR_Commentary_Flashlight1"						"손전등"
 "HLVR_Commentary_Flashlight2"						"플래시 표현"
 "HLVR_Commentary_Sandwiches"						"샌드위치"
 
@@ -1150,5 +1157,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"창작마당 태그"
+
+"Workshop_Tag_AddonType"				"애드온 유형"
+"Workshop_Tag_AddonType_Maps"			"맵"
+"Workshop_Tag_AddonType_Mods"			"게임 수정 및 교체"
+"Workshop_Tag_AddonType_DevResources"	"개발자 리소스"
+"Workshop_Tag_AddonType_Other"			"기타 애드온 유형"
+
+"Workshop_Tag_GameContent"				"게임 콘텐츠"
+"Workshop_Tag_GameContent_AssetPacks"	"자산 패키지"
+"Workshop_Tag_GameContent_Prefabs"		"프리팹"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"무기"
+"Workshop_Tag_GameContent_Models"		"모델"
+"Workshop_Tag_GameContent_Textures"		"텍스처"
+"Workshop_Tag_GameContent_Sounds"		"사운드"
+"Workshop_Tag_GameContent_Particles"	"입자"
+"Workshop_Tag_GameContent_QualityOfLife"	"편의성"
+"Workshop_Tag_GameContent_CustomMechanics"	"맞춤 메커니즘"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"스크립트 및 AI"
+"Workshop_Tag_GameContent_Misc"				"기타 콘텐츠"
+
+"Workshop_Tag_GameplayGenre"			"게임플레이 장르"
+"Workshop_Tag_GameplayGenre_HLALike"	"HL:A 캠페인"
+"Workshop_Tag_GameplayGenre_Action"		"액션"
+"Workshop_Tag_GameplayGenre_Puzzle"		"퍼즐"
+"Workshop_Tag_GameplayGenre_Showcase"	"쇼케이스 및 풍경"
+"Workshop_Tag_GameplayGenre_Platforming"	"플랫폼 및 등반"
+"Workshop_Tag_GameplayGenre_Adventure" "어드벤처"
+"Workshop_Tag_GameplayGenre_Stealth"	"잠입"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"아케이드 및 미니게임"
+"Workshop_Tag_GameplayGenre_Sandbox"	"샌드박스"
+"Workshop_Tag_GameplayGenre_Other"		"기타 장르"
+
+"Workshop_Tag_Environment"				"환경"
+"Workshop_Tag_Environment_Urban"		"도시"
+"Workshop_Tag_Environment_Xenfestation"	"젠 감염"
+"Workshop_Tag_Environment_Combine"		"콤바인 건축물"
+"Workshop_Tag_Environment_Rural"		"시골"
+"Workshop_Tag_Environment_Nature"		"자연"
+"Workshop_Tag_Environment_Industrial"	"산업"
+"Workshop_Tag_Environment_Underground"	"지하"
+"Workshop_Tag_Environment_Exotic"		"이국적"
+"Workshop_Tag_Environment_Snow"			"눈"
+"Workshop_Tag_Environment_Water"		"물"
+"Workshop_Tag_Environment_Other"		"기타 환경"
+
+"Workshop_Tag_Theme"					"테마"
+"Workshop_Tag_Theme_Valve"				"Valve 게임"
+"Workshop_Tag_Theme_Recreations"		"재현 및 리메이크"
+"Workshop_Tag_Theme_Ports"				"포팅 콘텐츠"
+"Workshop_Tag_Theme_OpenWorld"			"오픈 월드"
+"Workshop_Tag_Theme_Defense"			"방어 및 아레나"
+"Workshop_Tag_Theme_Vehicle"			"탈것"
+"Workshop_Tag_Theme_Horror"				"공포"
+"Workshop_Tag_Theme_SciFi"				"공상과학"
+"Workshop_Tag_Theme_PopCulture"			"대중문화"
+"Workshop_Tag_Theme_Comedy"				"코미디"
+"Workshop_Tag_Theme_Fantasy"			"판타지"
+"Workshop_Tag_Theme_Musical"			"뮤지컬"
+"Workshop_Tag_Theme_Crime"				"범죄"
+"Workshop_Tag_Theme_Abstract"			"추상적"
+"Workshop_Tag_Theme_Historical"			"역사"
+"Workshop_Tag_Theme_Seasonal"			"계절"
+"Workshop_Tag_Theme_Training"			"훈련"
+"Workshop_Tag_Theme_Educational"		"교육"
+"Workshop_Tag_Theme_Other"				"기타 테마"
+
+"Workshop_Tag_Enemies"					"적 및 NPC 유형"
+"Workshop_Tag_Enemies_Combine"			"콤바인 병사"
+"Workshop_Tag_Enemies_Headcrabs"		"헤드크랩"
+"Workshop_Tag_Enemies_Zombies"			"좀비"
+"Workshop_Tag_Enemies_Antlions"			"개미귀신"
+"Workshop_Tag_Enemies_Jeff"				"제프"
+"Workshop_Tag_Enemies_Friendlies"		"친근한 동료"
+"Workshop_Tag_Enemies_Other"			"기타 적군"
+
+"Workshop_Tag_Length"					"길이"
+"Workshop_Tag_Length_Short"				"짧음(20분 미만)"
+"Workshop_Tag_Length_Long"				"김(1시간)"
+"Workshop_Tag_Length_Campaign"			"캠페인(2시간 이상)"
+"Workshop_Tag_Length_Infinite"			"무한 및 반복"
+
+"Workshop_Tag_Difficulty"				"난이도"
+"Workshop_Tag_Difficulty_NoCombat"		"전투 없음"
+"Workshop_Tag_Difficulty_Beginner"		"초보자"
+"Workshop_Tag_Difficulty_Hardcore"		"숙련자"
+
 } 
 }

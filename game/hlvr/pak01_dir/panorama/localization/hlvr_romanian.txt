@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Continuă"
 "HLVR_MainMenu_LoadGame"					"Încarcă un joc salvat"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Calitate"
 "HLVR_Options_Graphics_desc"					 "Parametrii de performanță ai jocului sunt setați automat. Modificarea acestor parametri poate avea un impact asupra frecvenței de cadre."
 
+"HLVR_Options_Graphics_Category"				"Grafică"
+"HLVR_Options_Graphics_Quality"					"Calitate"
+"HLVR_Options_Graphics_Performance"				"Performanță"
+
 "HLVR_Options_Graphics_Textures_Base"			"Texturi"
 "HLVR_Options_Graphics_Textures_Desc"			"Setează calitatea texturii\n\nCalitatea texturii este configurată independent de setarea calității performanței"
 "HLVR_Options_Graphics_Textures_Low"			"Scăzută"
 "HLVR_Options_Graphics_Textures_Medium"	"Medie"
 "HLVR_Options_Graphics_Textures_High"		"Ridicată"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Randare controlată de vederea centrală"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Randarea controlată de vederea centrală utilizează datele de urmărire a ochilor pentru a randa la o calitate inferioară zonele spre care ochii tăi nu privesc, îmbunățind astfel performanța. Trebuie să activezi setarea „Partajează datele de urmărire a ochilor cu alte aplicații de pe acest computer” din setările RV ale căștii."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Umbre"
 "HLVR_Options_Graphics_Shadows_Low"			"Scăzută"
@@ -681,5 +688,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Etichete de atelier"
+
+"Workshop_Tag_AddonType"				"Tipul addonului"
+"Workshop_Tag_AddonType_Maps"			"Hărți"
+"Workshop_Tag_AddonType_Mods"			"Modificări și înlocuiri pentru joc"
+"Workshop_Tag_AddonType_DevResources"	"Resurse pentru dezvoltatori"
+"Workshop_Tag_AddonType_Other"			"Alt tip de addon"
+
+"Workshop_Tag_GameContent"				"Conținut de joc"
+"Workshop_Tag_GameContent_AssetPacks"	"Pachete cu resurse"
+"Workshop_Tag_GameContent_Prefabs"		"Prefabricate"
+"Workshop_Tag_GameContent_NPCs"			"Personaje non-jucător"
+"Workshop_Tag_GameContent_Weapons"		"Arme"
+"Workshop_Tag_GameContent_Models"		"Modele"
+"Workshop_Tag_GameContent_Textures"		"Texturi"
+"Workshop_Tag_GameContent_Sounds"		"Sunete"
+"Workshop_Tag_GameContent_Particles"	"Particule"
+"Workshop_Tag_GameContent_QualityOfLife"	"Îmbunătățiri generale"
+"Workshop_Tag_GameContent_CustomMechanics"	"Mecanici personalizate"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Scripturi și IA"
+"Workshop_Tag_GameContent_Misc"				"Conținut divers"
+
+"Workshop_Tag_GameplayGenre"			"Tipul experienței de joc"
+"Workshop_Tag_GameplayGenre_HLALike"	"Campanie similară cu HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Acțiune"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Perspicacitate"
+"Workshop_Tag_GameplayGenre_Showcase"	"Prezentare și peisaje"
+"Workshop_Tag_GameplayGenre_Platforming"	"Platforme și cățărat"
+"Workshop_Tag_GameplayGenre_Adventure" "Aventură"
+"Workshop_Tag_GameplayGenre_Stealth"	"Infiltrare"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arcade și minijocuri"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Alt timp de experiență"
+
+"Workshop_Tag_Environment"				"Mediu"
+"Workshop_Tag_Environment_Urban"		"Urban"
+"Workshop_Tag_Environment_Xenfestation"	"Infestație Xen"
+"Workshop_Tag_Environment_Combine"		"Structuri Combine"
+"Workshop_Tag_Environment_Rural"		"Rural"
+"Workshop_Tag_Environment_Nature"		"Natură"
+"Workshop_Tag_Environment_Industrial"	"Industrial"
+"Workshop_Tag_Environment_Underground"	"Subteran"
+"Workshop_Tag_Environment_Exotic"		"Exotic"
+"Workshop_Tag_Environment_Snow"			"Zăpadă"
+"Workshop_Tag_Environment_Water"		"Apă"
+"Workshop_Tag_Environment_Other"		"Alt mediu"
+
+"Workshop_Tag_Theme"					"Tematică"
+"Workshop_Tag_Theme_Valve"				"Jocuri Valve"
+"Workshop_Tag_Theme_Recreations"		"Recreeri și reconceperi"
+"Workshop_Tag_Theme_Ports"				"Conținut portat"
+"Workshop_Tag_Theme_OpenWorld"			"Lume deschisă"
+"Workshop_Tag_Theme_Defense"			"Apărare și arene"
+"Workshop_Tag_Theme_Vehicle"			"Vehicul"
+"Workshop_Tag_Theme_Horror"				"Horror"
+"Workshop_Tag_Theme_SciFi"				"SF"
+"Workshop_Tag_Theme_PopCulture"			"Cultură pop"
+"Workshop_Tag_Theme_Comedy"				"Comedie"
+"Workshop_Tag_Theme_Fantasy"			"Fantastic"
+"Workshop_Tag_Theme_Musical"			"Muzical"
+"Workshop_Tag_Theme_Crime"				"Infracțiune"
+"Workshop_Tag_Theme_Abstract"			"Abstract"
+"Workshop_Tag_Theme_Historical"			"Istoric"
+"Workshop_Tag_Theme_Seasonal"			"Sezonier"
+"Workshop_Tag_Theme_Training"			"Instrucție"
+"Workshop_Tag_Theme_Educational"		"Educațional"
+"Workshop_Tag_Theme_Other"				"Altă tematică"
+
+"Workshop_Tag_Enemies"					"Tipuri de inamici și personaje non-jucător"
+"Workshop_Tag_Enemies_Combine"			"Soldați Combine"
+"Workshop_Tag_Enemies_Headcrabs"		"Raci-de-cap"
+"Workshop_Tag_Enemies_Zombies"			"Zombi"
+"Workshop_Tag_Enemies_Antlions"			"Lei-furnică"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Companioni prietenoși"
+"Workshop_Tag_Enemies_Other"			"Alți inamici"
+
+"Workshop_Tag_Length"					"Durată"
+"Workshop_Tag_Length_Short"				"Scurtă (sub 20 min.)"
+"Workshop_Tag_Length_Long"				"Lungă (o oră)"
+"Workshop_Tag_Length_Campaign"			"Campanie (minim 2 ore)"
+"Workshop_Tag_Length_Infinite"			"Infinită/buclă"
+
+"Workshop_Tag_Difficulty"				"Dificultate"
+"Workshop_Tag_Difficulty_NoCombat"		"Fără lupte"
+"Workshop_Tag_Difficulty_Beginner"		"Începător"
+"Workshop_Tag_Difficulty_Hardcore"		"Expert"
+
 } 
 }

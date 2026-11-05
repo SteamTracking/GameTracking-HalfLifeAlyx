@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"เล่นต่อ"
 "HLVR_MainMenu_LoadGame"					"โหลดเกมที่บันทึกไว้"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"คุณภาพ"
 "HLVR_Options_Graphics_desc"					 "การตั้งค่าประสิทธิภาพของเกม\nจะถูกกำหนดโดยอัตโนมัติ\nการเปลี่ยนแปลงการตั้งค่าเหล่านี้\nอาจส่งผลกระทบต่ออัตราเฟรม"
 
+"HLVR_Options_Graphics_Category"				"กราฟิก"
+"HLVR_Options_Graphics_Quality"					"คุณภาพ"
+"HLVR_Options_Graphics_Performance"				"ประสิทธิภาพ"
+
 "HLVR_Options_Graphics_Textures_Base"			"พื้นผิว"
 "HLVR_Options_Graphics_Textures_Desc"			"กำหนดคุณภาพพื้นผิว\n\nคุณภาพพื้นผิวถูกกำหนดค่า\nอย่างเป็นอิสระ\nจากการตั้งค่าคุณภาพประสิทธิภาพ"
 "HLVR_Options_Graphics_Textures_Low"			"ต่ำ"
 "HLVR_Options_Graphics_Textures_Medium"	"กลาง"
 "HLVR_Options_Graphics_Textures_High"		"สูง"
 "HLVR_Options_Graphics_Textures_Ultra"		"สูงสุด"
+
+"HLVR_Options_Graphics_foveated_rendering"	"การเรนเดอร์ตามจุดโฟกัส"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"การเรนเดอร์ตามจุดโฟกัสใช้ข้อมูลการติดตามสายตาในการเรนเดอร์พื้นที่ที่คุณไม่ได้มองในระดับคุณภาพที่ต่ำลง ซึ่งจะทำให้ประสิทธิภาพสูงขึ้น ทั้งนี้คุณต้องเปิดใช้งานการแบ่งปันข้อมูลการติดตามสายตาในการตั้งค่าเครื่องสวมศีรษะ VR ของคุณ"
 
 "HLVR_Options_Graphics_Shadows_Base"			"เงา"
 "HLVR_Options_Graphics_Shadows_Low"			"ต่ำ"
@@ -681,5 +688,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"แท็กเวิร์กชอป"
+
+"Workshop_Tag_AddonType"				"ประเภทส่วนเสริม"
+"Workshop_Tag_AddonType_Maps"			"แผนที่"
+"Workshop_Tag_AddonType_Mods"			"การดัดแปลงและการทดแทนเกม"
+"Workshop_Tag_AddonType_DevResources"	"แหล่งข้อมูลสำหรับผู้พัฒนา"
+"Workshop_Tag_AddonType_Other"			"ประเภทส่วนเสริมอื่น ๆ"
+
+"Workshop_Tag_GameContent"				"เนื้อหาเกม"
+"Workshop_Tag_GameContent_AssetPacks"	"แพ็กทรัพยากร"
+"Workshop_Tag_GameContent_Prefabs"		"ชิ้นส่วนสำเร็จรูป"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"อาวุธ"
+"Workshop_Tag_GameContent_Models"		"โมเดล"
+"Workshop_Tag_GameContent_Textures"		"พื้นผิว"
+"Workshop_Tag_GameContent_Sounds"		"เสียง"
+"Workshop_Tag_GameContent_Particles"	"อนุภาค"
+"Workshop_Tag_GameContent_QualityOfLife"	"คุณภาพชีวิต"
+"Workshop_Tag_GameContent_CustomMechanics"	"กลไกแบบกำหนดเอง"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"สคริปต์และ AI"
+"Workshop_Tag_GameContent_Misc"				"เนื้อหาเบ็ดเตล็ด"
+
+"Workshop_Tag_GameplayGenre"			"แนวเกมเพลย์"
+"Workshop_Tag_GameplayGenre_HLALike"	"เหมือนแคมเปญ HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"แอ็คชัน"
+"Workshop_Tag_GameplayGenre_Puzzle"		"ปริศนา"
+"Workshop_Tag_GameplayGenre_Showcase"	"แสดงผลงานและฉากสวยงาม"
+"Workshop_Tag_GameplayGenre_Platforming"	"แพลตฟอร์มและปีนป่าย"
+"Workshop_Tag_GameplayGenre_Adventure" "ผจญภัย"
+"Workshop_Tag_GameplayGenre_Stealth"	"ลอบเร้น"
+"Workshop_Tag_GameplayGenre_RPG"		"เกมสวมบทบาท"
+"Workshop_Tag_GameplayGenre_Arcade"		"อาร์เคดและมินิเกม"
+"Workshop_Tag_GameplayGenre_Sandbox"	"แซนด์บ็อกซ์"
+"Workshop_Tag_GameplayGenre_Other"		"แนวอื่น"
+
+"Workshop_Tag_Environment"				"สภาพแวดล้อม"
+"Workshop_Tag_Environment_Urban"		"ในเมือง"
+"Workshop_Tag_Environment_Xenfestation"	"การแพร่ระบาดของเซน"
+"Workshop_Tag_Environment_Combine"		"สิ่งปลูกสร้างของคอมไบน์"
+"Workshop_Tag_Environment_Rural"		"ชนบท"
+"Workshop_Tag_Environment_Nature"		"ธรรมชาติ"
+"Workshop_Tag_Environment_Industrial"	"เขตอุตสาหกรรม"
+"Workshop_Tag_Environment_Underground"	"ใต้ดิน"
+"Workshop_Tag_Environment_Exotic"		"แปลกใหม่"
+"Workshop_Tag_Environment_Snow"			"หิมะ"
+"Workshop_Tag_Environment_Water"		"น้ำ"
+"Workshop_Tag_Environment_Other"		"สภาพแวดล้อมอื่น"
+
+"Workshop_Tag_Theme"					"ธีม"
+"Workshop_Tag_Theme_Valve"				"เกมของ Valve"
+"Workshop_Tag_Theme_Recreations"		"การสร้างใหม่และการนำกลับมาทำใหม่"
+"Workshop_Tag_Theme_Ports"				"เนื้อหาที่พอร์ตมา"
+"Workshop_Tag_Theme_OpenWorld"			"ท่องโลกกว้าง"
+"Workshop_Tag_Theme_Defense"			"การป้องกันและสนามประลอง"
+"Workshop_Tag_Theme_Vehicle"			"ยานพาหนะ"
+"Workshop_Tag_Theme_Horror"				"สยองขวัญ"
+"Workshop_Tag_Theme_SciFi"				"ไซไฟ"
+"Workshop_Tag_Theme_PopCulture"			"วัฒนธรรมป็อป"
+"Workshop_Tag_Theme_Comedy"				"ตลก"
+"Workshop_Tag_Theme_Fantasy"			"แฟนตาซี"
+"Workshop_Tag_Theme_Musical"			"ดนตรี"
+"Workshop_Tag_Theme_Crime"				"อาชญากรรม"
+"Workshop_Tag_Theme_Abstract"			"นามธรรม"
+"Workshop_Tag_Theme_Historical"			"เชิงประวัติศาสตร์"
+"Workshop_Tag_Theme_Seasonal"			"ตามฤดูกาล"
+"Workshop_Tag_Theme_Training"			"การฝึกฝน"
+"Workshop_Tag_Theme_Educational"		"การศึกษา"
+"Workshop_Tag_Theme_Other"				"ธีมอื่น ๆ"
+
+"Workshop_Tag_Enemies"					"ประเภทศัตรูและ NPC"
+"Workshop_Tag_Enemies_Combine"			"ทหารคอมไบน์"
+"Workshop_Tag_Enemies_Headcrabs"		"เฮดแครบ"
+"Workshop_Tag_Enemies_Zombies"			"ซอมบี้"
+"Workshop_Tag_Enemies_Antlions"			"แอนต์ไลออน"
+"Workshop_Tag_Enemies_Jeff"				"เจฟฟ์"
+"Workshop_Tag_Enemies_Friendlies"		"เพื่อนร่วมทางที่เป็นมิตร"
+"Workshop_Tag_Enemies_Other"			"ศัตรูอื่น ๆ"
+
+"Workshop_Tag_Length"					"ความยาว"
+"Workshop_Tag_Length_Short"				"สั้น (น้อยกว่า 20 นาที)"
+"Workshop_Tag_Length_Long"				"ยาว (1 ชั่วโมง)"
+"Workshop_Tag_Length_Campaign"			"แคมเปญ (2 ชั่วโมงขึ้นไป)"
+"Workshop_Tag_Length_Infinite"			"ไม่สิ้นสุด/วนซ้ำ"
+
+"Workshop_Tag_Difficulty"				"ความยาก"
+"Workshop_Tag_Difficulty_NoCombat"		"ไม่มีการต่อสู้"
+"Workshop_Tag_Difficulty_Beginner"		"มือใหม่"
+"Workshop_Tag_Difficulty_Hardcore"		"ฮาร์ดคอร์"
+
 } 
 }

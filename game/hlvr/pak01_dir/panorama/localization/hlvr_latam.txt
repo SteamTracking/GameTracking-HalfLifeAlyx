@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Continuar"
 "HLVR_MainMenu_LoadGame"					"Cargar partida guardada"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Fidelidad"
 "HLVR_Options_Graphics_desc"					 "Los ajustes de rendimiento del juego se establecen automáticamente. Modificar estos ajustes puede afectar a la frecuencia de los fotogramas."
 
+"HLVR_Options_Graphics_Category"				"Gráficos"
+"HLVR_Options_Graphics_Quality"					"Calidad"
+"HLVR_Options_Graphics_Performance"				"Rendimiento"
+
 "HLVR_Options_Graphics_Textures_Base"			"Texturas"
 "HLVR_Options_Graphics_Textures_Desc"			"Establece la calidad de la textura\n\nLa calidad de la textura se configura independientemente de la configuración de fidelidad de rendimiento"
 "HLVR_Options_Graphics_Textures_Low"			"Bajo"
 "HLVR_Options_Graphics_Textures_Medium"	"Medio"
 "HLVR_Options_Graphics_Textures_High"		"Alto"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Renderizado foveado"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"El renderizado foveado utiliza los datos del seguimiento ocular para renderizar con menor fidelidad las zonas a las que no estás mirando, lo que mejora el rendimiento. Debes activar el uso compartido de los datos del seguimiento ocular en las configuraciones de tu visor de RV."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Sombras"
 "HLVR_Options_Graphics_Shadows_Low"			"Baja"
@@ -698,6 +705,7 @@
 "HLVR_Commentary_Breakable_Glass"					"Vidrio rompible"
 "HLVR_Commentary_Weapon_Upgrades"					"Mejoras de armas"
 "HLVR_Commentary_Comfort_Pacing"					"Comodidad y ritmo de juego"
+"HLVR_Commentary_Art_Pacing"						"Arte y ritmo"
 "HLVR_Commentary_Headcrab_Foreshadowing"			"Presentación del cangrejo"
 
 // a2_hideout
@@ -1150,5 +1158,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Etiquetas del Workshop"
+
+"Workshop_Tag_AddonType"				"Tipo de complemento"
+"Workshop_Tag_AddonType_Maps"			"Mapas"
+"Workshop_Tag_AddonType_Mods"			"Modificaciones y reemplazos del juego"
+"Workshop_Tag_AddonType_DevResources"	"Recursos para desarrolladores"
+"Workshop_Tag_AddonType_Other"			"Otro tipo de complemento"
+
+"Workshop_Tag_GameContent"				"Contenido del juego"
+"Workshop_Tag_GameContent_AssetPacks"	"Paquetes de recursos"
+"Workshop_Tag_GameContent_Prefabs"		"Prefabricados"
+"Workshop_Tag_GameContent_NPCs"			"PNJ"
+"Workshop_Tag_GameContent_Weapons"		"Armas"
+"Workshop_Tag_GameContent_Models"		"Modelos"
+"Workshop_Tag_GameContent_Textures"		"Texturas"
+"Workshop_Tag_GameContent_Sounds"		"Sonidos"
+"Workshop_Tag_GameContent_Particles"	"Partículas"
+"Workshop_Tag_GameContent_QualityOfLife"	"Calidad de vida"
+"Workshop_Tag_GameContent_CustomMechanics"	"Mecánicas personalizadas"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Scripts e IA"
+"Workshop_Tag_GameContent_Misc"				"Contenido misceláneo"
+
+"Workshop_Tag_GameplayGenre"			"Género de jugabilidad"
+"Workshop_Tag_GameplayGenre_HLALike"	"Campaña al estilo HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Acción"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Rompecabezas"
+"Workshop_Tag_GameplayGenre_Showcase"	"Representaciones y paisajes"
+"Workshop_Tag_GameplayGenre_Platforming"	"Plataformas y escalada"
+"Workshop_Tag_GameplayGenre_Adventure" "Aventura"
+"Workshop_Tag_GameplayGenre_Stealth"	"Sigilo"
+"Workshop_Tag_GameplayGenre_RPG"		"Rol"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arcade y minijuegos"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Otro género"
+
+"Workshop_Tag_Environment"				"Entorno"
+"Workshop_Tag_Environment_Urban"		"Urbano"
+"Workshop_Tag_Environment_Xenfestation"	"Infestación Xen"
+"Workshop_Tag_Environment_Combine"		"Estructuras de la Alianza"
+"Workshop_Tag_Environment_Rural"		"Rural"
+"Workshop_Tag_Environment_Nature"		"Naturaleza"
+"Workshop_Tag_Environment_Industrial"	"Industrial"
+"Workshop_Tag_Environment_Underground"	"Subterráneo"
+"Workshop_Tag_Environment_Exotic"		"Exótico"
+"Workshop_Tag_Environment_Snow"			"Nieve"
+"Workshop_Tag_Environment_Water"		"Agua"
+"Workshop_Tag_Environment_Other"		"Otro entorno"
+
+"Workshop_Tag_Theme"					"Temática"
+"Workshop_Tag_Theme_Valve"				"Juegos de Valve"
+"Workshop_Tag_Theme_Recreations"		"Recreaciones y versiones nuevas"
+"Workshop_Tag_Theme_Ports"				"Contenido portado"
+"Workshop_Tag_Theme_OpenWorld"			"Mundo abierto"
+"Workshop_Tag_Theme_Defense"			"Defensa y arenas"
+"Workshop_Tag_Theme_Vehicle"			"Vehículos"
+"Workshop_Tag_Theme_Horror"				"Terror"
+"Workshop_Tag_Theme_SciFi"				"Ciencia ficción"
+"Workshop_Tag_Theme_PopCulture"			"Cultura pop"
+"Workshop_Tag_Theme_Comedy"				"Comedia"
+"Workshop_Tag_Theme_Fantasy"			"Fantasía"
+"Workshop_Tag_Theme_Musical"			"Musical"
+"Workshop_Tag_Theme_Crime"				"Crimen"
+"Workshop_Tag_Theme_Abstract"			"Abstracto"
+"Workshop_Tag_Theme_Historical"			"Histórico"
+"Workshop_Tag_Theme_Seasonal"			"Estacional"
+"Workshop_Tag_Theme_Training"			"Prácticas"
+"Workshop_Tag_Theme_Educational"		"Educativo"
+"Workshop_Tag_Theme_Other"				"Otra temática"
+
+"Workshop_Tag_Enemies"					"Tipos de enemigos y PNJ"
+"Workshop_Tag_Enemies_Combine"			"Soldados de la Alianza"
+"Workshop_Tag_Enemies_Headcrabs"		"Cangrejos"
+"Workshop_Tag_Enemies_Zombies"			"Zombis"
+"Workshop_Tag_Enemies_Antlions"			"Hormigas león"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Compañeros aliados"
+"Workshop_Tag_Enemies_Other"			"Otros enemigos"
+
+"Workshop_Tag_Length"					"Duración"
+"Workshop_Tag_Length_Short"				"Breve (menos de 20 minutos)"
+"Workshop_Tag_Length_Long"				"Larga (una hora)"
+"Workshop_Tag_Length_Campaign"			"Campaña (2 horas o más)"
+"Workshop_Tag_Length_Infinite"			"Infinita o en bucle"
+
+"Workshop_Tag_Difficulty"				"Dificultad"
+"Workshop_Tag_Difficulty_NoCombat"		"Sin combates"
+"Workshop_Tag_Difficulty_Beginner"		"Principiante"
+"Workshop_Tag_Difficulty_Hardcore"		"Experto"
+
 } 
 }

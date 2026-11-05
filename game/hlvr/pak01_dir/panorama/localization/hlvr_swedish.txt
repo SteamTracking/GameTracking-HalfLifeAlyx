@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Fortsätt"
 "HLVR_MainMenu_LoadGame"					"Läs in sparat spel"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Kvalitet"
 "HLVR_Options_Graphics_desc"					 "Spelets prestandainställningar ställs in automatiskt. Att modifiera dessa inställningar kan påverka bildfrekvensen."
 
+"HLVR_Options_Graphics_Category"				"Grafik"
+"HLVR_Options_Graphics_Quality"					"Kvalitet"
+"HLVR_Options_Graphics_Performance"				"Prestanda"
+
 "HLVR_Options_Graphics_Textures_Base"			"Texturer"
 "HLVR_Options_Graphics_Textures_Desc"			"Ställ in texturkvalitet.\n\nTexturkvalitet konfigureras oberoende från inställningen för prestandakvalitet"
 "HLVR_Options_Graphics_Textures_Low"			"Låg"
 "HLVR_Options_Graphics_Textures_Medium"	"Medium"
 "HLVR_Options_Graphics_Textures_High"		"Hög"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Foveated rendering"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Foveated rendering använder ögonspårningsdata för att rendera områden du inte tittar på med lägre detaljgrad, vilket förbättrar prestandan. Du kan aktivera delning av ögonspårningsdata i inställningarna för VR-headsetet."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Skuggor"
 "HLVR_Options_Graphics_Shadows_Low"			"Låg"
@@ -657,7 +664,14 @@
 
 "HLVR_Credits_ContractorsHeader"					"Ytterligare utveckling"
 "HLVR_Credits_CastHeader"							"Medverkande"
+"HLVR_Commentary_Olga"								"Olga"
+// a2_quarantine_entrance
+"HLVR_Commentary_Resin"								"Resin"
+// a3_distillery
+"HLVR_Commentary_Jeff"								"Jeff"
+"HLVR_Commentary_Larry"								"Larry"
 "HLVR_Commentary_Elevator"							"Elevator"
+"HLVR_Commentary_Sounds"							"Ljud"
 // Game Tips
 "HLVR_LOADING_SCREEN_TIP_COUNT"				"22"
 "HLVR_LOADING_SCREEN_TIP_MAP_0_COUNT"		"6"		// a1_intro_world
@@ -681,5 +695,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Workshoptaggar"
+
+"Workshop_Tag_AddonType"				"Tilläggstyp"
+"Workshop_Tag_AddonType_Maps"			"Banor"
+"Workshop_Tag_AddonType_Mods"			"Spelmodifieringar och ersättningar"
+"Workshop_Tag_AddonType_DevResources"	"Resurser för utvecklare"
+"Workshop_Tag_AddonType_Other"			"Andra tilläggstyper"
+
+"Workshop_Tag_GameContent"				"Spelinnehåll"
+"Workshop_Tag_GameContent_AssetPacks"	"Resurspaket"
+"Workshop_Tag_GameContent_Prefabs"		"Prefab"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"Vapen"
+"Workshop_Tag_GameContent_Models"		"Modeller"
+"Workshop_Tag_GameContent_Textures"		"Texturer"
+"Workshop_Tag_GameContent_Sounds"		"Ljud"
+"Workshop_Tag_GameContent_Particles"	"Partiklar"
+"Workshop_Tag_GameContent_QualityOfLife"	"Livskvalitet"
+"Workshop_Tag_GameContent_CustomMechanics"	"Anpassade spelmekaniker"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Skript och AI"
+"Workshop_Tag_GameContent_Misc"				"Övrigt innehåll"
+
+"Workshop_Tag_GameplayGenre"			"Spelgenre"
+"Workshop_Tag_GameplayGenre_HLALike"	"Kampanj liknande HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Action"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Pussel"
+"Workshop_Tag_GameplayGenre_Showcase"	"Showcase och naturskönt"
+"Workshop_Tag_GameplayGenre_Platforming"	"Plattformande och klättring"
+"Workshop_Tag_GameplayGenre_Adventure" "Äventyr"
+"Workshop_Tag_GameplayGenre_Stealth"	"Stealth"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arkadspel och minispel"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandlåda"
+"Workshop_Tag_GameplayGenre_Other"		"Andra genrer"
+
+"Workshop_Tag_Environment"				"Miljö"
+"Workshop_Tag_Environment_Urban"		"Stadsmiljö"
+"Workshop_Tag_Environment_Xenfestation"	"Xen-invasion"
+"Workshop_Tag_Environment_Combine"		"Combine-strukturer"
+"Workshop_Tag_Environment_Rural"		"Landsbygd"
+"Workshop_Tag_Environment_Nature"		"Natur"
+"Workshop_Tag_Environment_Industrial"	"Industriell"
+"Workshop_Tag_Environment_Underground"	"Under jord"
+"Workshop_Tag_Environment_Exotic"		"Exotisk"
+"Workshop_Tag_Environment_Snow"			"Snö"
+"Workshop_Tag_Environment_Water"		"Vatten"
+"Workshop_Tag_Environment_Other"		"Andra miljöer"
+
+"Workshop_Tag_Theme"					"Tema"
+"Workshop_Tag_Theme_Valve"				"Valve-spel"
+"Workshop_Tag_Theme_Recreations"		"Återskapanden och nyversioner"
+"Workshop_Tag_Theme_Ports"				"Överfört innehåll"
+"Workshop_Tag_Theme_OpenWorld"			"Öppen värld"
+"Workshop_Tag_Theme_Defense"			"Försvar och arenor"
+"Workshop_Tag_Theme_Vehicle"			"Fordon"
+"Workshop_Tag_Theme_Horror"				"Skräck"
+"Workshop_Tag_Theme_SciFi"				"Sci-fi"
+"Workshop_Tag_Theme_PopCulture"			"Populärkultur"
+"Workshop_Tag_Theme_Comedy"				"Humor"
+"Workshop_Tag_Theme_Fantasy"			"Fantasy"
+"Workshop_Tag_Theme_Musical"			"Musikal"
+"Workshop_Tag_Theme_Crime"				"Brott"
+"Workshop_Tag_Theme_Abstract"			"Abstrakt"
+"Workshop_Tag_Theme_Historical"			"Historiskt"
+"Workshop_Tag_Theme_Seasonal"			"Säsongsbetonat"
+"Workshop_Tag_Theme_Training"			"Träning"
+"Workshop_Tag_Theme_Educational"		"Utbildande"
+"Workshop_Tag_Theme_Other"				"Andra teman"
+
+"Workshop_Tag_Enemies"					"Fiende- och NPC-typer"
+"Workshop_Tag_Enemies_Combine"			"Combine-soldater"
+"Workshop_Tag_Enemies_Headcrabs"		"Huvudkrabbor"
+"Workshop_Tag_Enemies_Zombies"			"Zombier"
+"Workshop_Tag_Enemies_Antlions"			"Myrlejon"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Vänliga följeslagare"
+"Workshop_Tag_Enemies_Other"			"Andra fiender"
+
+"Workshop_Tag_Length"					"Längd"
+"Workshop_Tag_Length_Short"				"Kort (mindre än 20 minuter)"
+"Workshop_Tag_Length_Long"				"Lång (en timme)"
+"Workshop_Tag_Length_Campaign"			"Kampanj (2 timmar eller mer)"
+"Workshop_Tag_Length_Infinite"			"Oändlig/loopad"
+
+"Workshop_Tag_Difficulty"				"Svårighetsgrad"
+"Workshop_Tag_Difficulty_NoCombat"		"Ingen strid"
+"Workshop_Tag_Difficulty_Beginner"		"Nybörjare"
+"Workshop_Tag_Difficulty_Hardcore"		"Hardcore"
+
 } 
 }

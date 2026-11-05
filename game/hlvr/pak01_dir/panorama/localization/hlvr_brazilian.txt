@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Continuar"
 "HLVR_MainMenu_LoadGame"					"Carregar jogo"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Fidelidade"
 "HLVR_Options_Graphics_desc"					 "As configurações de desempenho do jogo são configuradas automaticamente. Modificá-las pode afetar a taxa de quadros."
 
+"HLVR_Options_Graphics_Category"				"Gráficos"
+"HLVR_Options_Graphics_Quality"					"Qualidade"
+"HLVR_Options_Graphics_Performance"				"Desempenho"
+
 "HLVR_Options_Graphics_Textures_Base"			"Qualid. texturas"
 "HLVR_Options_Graphics_Textures_Desc"			"Define a qualidade das texturas.\n\nA qualidade das texturas independe da configuração de fidelidade."
 "HLVR_Options_Graphics_Textures_Low"			"Baixa"
 "HLVR_Options_Graphics_Textures_Medium"	"Média"
 "HLVR_Options_Graphics_Textures_High"		"Alta"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Renderização foveada"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"A renderização foveada usa os dados de rastreamento dos olhos para renderizar as áreas na sua visão periférica em menor fidelidade, melhorando o desempenho. É necessário ativar o compartilhamento dos dados de rastreamento dos olhos nas configurações do seu headset de RV."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Qualid. sombras"
 "HLVR_Options_Graphics_Shadows_Low"			"Baixa"
@@ -681,5 +688,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Marcadores da Oficina"
+
+"Workshop_Tag_AddonType"				"Tipo de conteúdo"
+"Workshop_Tag_AddonType_Maps"			"Mapas"
+"Workshop_Tag_AddonType_Mods"			"Modificações e substituições para o jogo"
+"Workshop_Tag_AddonType_DevResources"	"Recursos de desenvolvimento"
+"Workshop_Tag_AddonType_Other"			"Outro tipo de conteúdo"
+
+"Workshop_Tag_GameContent"				"Conteúdo do jogo"
+"Workshop_Tag_GameContent_AssetPacks"	"Pacotes de objetos"
+"Workshop_Tag_GameContent_Prefabs"		"Prefabs"
+"Workshop_Tag_GameContent_NPCs"			"Personagens não jogáveis (NPCs)"
+"Workshop_Tag_GameContent_Weapons"		"Armas"
+"Workshop_Tag_GameContent_Models"		"Modelos"
+"Workshop_Tag_GameContent_Textures"		"Texturas"
+"Workshop_Tag_GameContent_Sounds"		"Sons"
+"Workshop_Tag_GameContent_Particles"	"Partículas"
+"Workshop_Tag_GameContent_QualityOfLife"	"Melhorias da experiência"
+"Workshop_Tag_GameContent_CustomMechanics"	"Mecânicas personalizadas"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Scripts e IA"
+"Workshop_Tag_GameContent_Misc"				"Conteúdo diverso"
+
+"Workshop_Tag_GameplayGenre"			"Gênero da jogabilidade"
+"Workshop_Tag_GameplayGenre_HLALike"	"Semelhante à campanha do HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Ação"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Quebra-cabeça"
+"Workshop_Tag_GameplayGenre_Showcase"	"Exposições e cênicos"
+"Workshop_Tag_GameplayGenre_Platforming"	"Plataformas e escalada"
+"Workshop_Tag_GameplayGenre_Adventure" "Aventura"
+"Workshop_Tag_GameplayGenre_Stealth"	"Furtivo"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"Fliperama e minijogos"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Faça o que quiser"
+"Workshop_Tag_GameplayGenre_Other"		"Outro gênero"
+
+"Workshop_Tag_Environment"				"Ambiente"
+"Workshop_Tag_Environment_Urban"		"Urbano"
+"Workshop_Tag_Environment_Xenfestation"	"Xenfestação"
+"Workshop_Tag_Environment_Combine"		"Estruturas da Combine"
+"Workshop_Tag_Environment_Rural"		"Rural"
+"Workshop_Tag_Environment_Nature"		"Natural"
+"Workshop_Tag_Environment_Industrial"	"Industrial"
+"Workshop_Tag_Environment_Underground"	"Subterrâneo"
+"Workshop_Tag_Environment_Exotic"		"Exótico"
+"Workshop_Tag_Environment_Snow"			"Neve"
+"Workshop_Tag_Environment_Water"		"Água"
+"Workshop_Tag_Environment_Other"		"Outro tipo de ambiente"
+
+"Workshop_Tag_Theme"					"Tema"
+"Workshop_Tag_Theme_Valve"				"Jogos da Valve"
+"Workshop_Tag_Theme_Recreations"		"Recriações e remakes"
+"Workshop_Tag_Theme_Ports"				"Conteúdo portado"
+"Workshop_Tag_Theme_OpenWorld"			"Mundo aberto"
+"Workshop_Tag_Theme_Defense"			"Defesa e arenas"
+"Workshop_Tag_Theme_Vehicle"			"Veículo"
+"Workshop_Tag_Theme_Horror"				"Terror"
+"Workshop_Tag_Theme_SciFi"				"Ficção científica"
+"Workshop_Tag_Theme_PopCulture"			"Cultura pop"
+"Workshop_Tag_Theme_Comedy"				"Comédia"
+"Workshop_Tag_Theme_Fantasy"			"Fantasia"
+"Workshop_Tag_Theme_Musical"			"Musical"
+"Workshop_Tag_Theme_Crime"				"Crime"
+"Workshop_Tag_Theme_Abstract"			"Abstrato"
+"Workshop_Tag_Theme_Historical"			"Histórico"
+"Workshop_Tag_Theme_Seasonal"			"Sazonal"
+"Workshop_Tag_Theme_Training"			"Treinamento"
+"Workshop_Tag_Theme_Educational"		"Didático"
+"Workshop_Tag_Theme_Other"				"Outro tema"
+
+"Workshop_Tag_Enemies"					"Tipos de inimigos e personagens não jogáveis (NPCs)"
+"Workshop_Tag_Enemies_Combine"			"Soldados da Combine"
+"Workshop_Tag_Enemies_Headcrabs"		"Chupa-crânios"
+"Workshop_Tag_Enemies_Zombies"			"Zumbis"
+"Workshop_Tag_Enemies_Antlions"			"Formigas-leão"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Companheiros aliados"
+"Workshop_Tag_Enemies_Other"			"Outros inimigos"
+
+"Workshop_Tag_Length"					"Duração"
+"Workshop_Tag_Length_Short"				"Curto (menos de 20 minutos)"
+"Workshop_Tag_Length_Long"				"Longo (uma hora)"
+"Workshop_Tag_Length_Campaign"			"Campanha (duas horas ou mais)"
+"Workshop_Tag_Length_Infinite"			"Infinito ou repetido"
+
+"Workshop_Tag_Difficulty"				"Dificuldade"
+"Workshop_Tag_Difficulty_NoCombat"		"Sem combate"
+"Workshop_Tag_Difficulty_Beginner"		"Iniciante"
+"Workshop_Tag_Difficulty_Hardcore"		"Difícil"
+
 } 
 }

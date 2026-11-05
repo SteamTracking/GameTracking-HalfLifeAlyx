@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Fortsæt"
 "HLVR_MainMenu_LoadGame"					"Indlæs gemt spil"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Kvalitet"
 "HLVR_Options_Graphics_desc"					 "Spillets ydelsesindstillinger indstilles automatisk. Ændring af disse indstillinger kan påvirke billedhastigheden."
 
+"HLVR_Options_Graphics_Category"				"Grafik"
+"HLVR_Options_Graphics_Quality"					"Kvalitet"
+"HLVR_Options_Graphics_Performance"				"Ydelse"
+
 "HLVR_Options_Graphics_Textures_Base"			"Teksturer"
 "HLVR_Options_Graphics_Textures_Desc"			"Indstil teksturkvalitet\n\nTeksturkvaliteten konfigureres uafhængigt af ydelsesindstillingen"
 "HLVR_Options_Graphics_Textures_Low"			"Lav"
 "HLVR_Options_Graphics_Textures_Medium"	"Medium"
 "HLVR_Options_Graphics_Textures_High"		"Høj"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Blikfokuseret gengivelse"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Blikfokuseret gengivelse bruger øjesporingsdata til at gengive de områder, øjnene ikke ser på, med lavere kvalitet, hvilket forbedrer ydelsen. Du skal slå deling af øjesporingsdata til i indstillingerne for VR-headsettet."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Skygge"
 "HLVR_Options_Graphics_Shadows_Low"			"Lav"
@@ -657,7 +664,12 @@
 
 "HLVR_Credits_ContractorsHeader"					"Yderligere udvikling"
 "HLVR_Credits_CastHeader"							"Medvirkende"
+"HLVR_Commentary_Olga"								"Olga"
+// a3_distillery
+"HLVR_Commentary_Jeff"								"Jeff"
+"HLVR_Commentary_Larry"								"Larry"
 "HLVR_Commentary_Elevator"							"Elevator"
+"HLVR_Commentary_Sounds"							"Lyde"
 // Game Tips
 "HLVR_LOADING_SCREEN_TIP_COUNT"				"22"
 "HLVR_LOADING_SCREEN_TIP_MAP_0_COUNT"		"6"		// a1_intro_world
@@ -681,5 +693,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Værkstedstags"
+
+"Workshop_Tag_AddonType"				"Tilføjelsestype"
+"Workshop_Tag_AddonType_Maps"			"Baner"
+"Workshop_Tag_AddonType_Mods"			"Spilmodifikationer og -erstatninger"
+"Workshop_Tag_AddonType_DevResources"	"Resurser til udviklere"
+"Workshop_Tag_AddonType_Other"			"Anden tilføjelsestype"
+
+"Workshop_Tag_GameContent"				"Spilindhold"
+"Workshop_Tag_GameContent_AssetPacks"	"Assetpakke"
+"Workshop_Tag_GameContent_Prefabs"		"Prefabs"
+"Workshop_Tag_GameContent_NPCs"			"NPC'er"
+"Workshop_Tag_GameContent_Weapons"		"Våben"
+"Workshop_Tag_GameContent_Models"		"Modeller"
+"Workshop_Tag_GameContent_Textures"		"Teksturer"
+"Workshop_Tag_GameContent_Sounds"		"Lyde"
+"Workshop_Tag_GameContent_Particles"	"Partikler"
+"Workshop_Tag_GameContent_QualityOfLife"	"Livskvalitet"
+"Workshop_Tag_GameContent_CustomMechanics"	"Tilpassede mekanikker"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Scripts og AI"
+"Workshop_Tag_GameContent_Misc"				"Diverse indhold"
+
+"Workshop_Tag_GameplayGenre"			"Spilgenre"
+"Workshop_Tag_GameplayGenre_HLALike"	"Kampagne i stil med HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Action"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Puzzle"
+"Workshop_Tag_GameplayGenre_Showcase"	"Rammer og landskab"
+"Workshop_Tag_GameplayGenre_Platforming"	"Platform og klatring"
+"Workshop_Tag_GameplayGenre_Adventure" "Eventyr"
+"Workshop_Tag_GameplayGenre_Stealth"	"Stealth"
+"Workshop_Tag_GameplayGenre_RPG"		"Rollespil"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arkade og minispil"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandkasse"
+"Workshop_Tag_GameplayGenre_Other"		"Anden genre"
+
+"Workshop_Tag_Environment"				"Miljø"
+"Workshop_Tag_Environment_Urban"		"Bymiljø"
+"Workshop_Tag_Environment_Xenfestation"	"Xen-angreb"
+"Workshop_Tag_Environment_Combine"		"Combine-bygninger"
+"Workshop_Tag_Environment_Rural"		"Landdistrikt"
+"Workshop_Tag_Environment_Nature"		"Natur"
+"Workshop_Tag_Environment_Industrial"	"Industrielt"
+"Workshop_Tag_Environment_Underground"	"Under jorden"
+"Workshop_Tag_Environment_Exotic"		"Eksotisk"
+"Workshop_Tag_Environment_Snow"			"Sne"
+"Workshop_Tag_Environment_Water"		"Vand"
+"Workshop_Tag_Environment_Other"		"Andet miljø"
+
+"Workshop_Tag_Theme"					"Tema"
+"Workshop_Tag_Theme_Valve"				"Valve-spil"
+"Workshop_Tag_Theme_Recreations"		"Genskabelser og remakes"
+"Workshop_Tag_Theme_Ports"				"Overført indhold"
+"Workshop_Tag_Theme_OpenWorld"			"Åben verden"
+"Workshop_Tag_Theme_Defense"			"Forsvar og arenaer"
+"Workshop_Tag_Theme_Vehicle"			"Køretøj"
+"Workshop_Tag_Theme_Horror"				"Horror"
+"Workshop_Tag_Theme_SciFi"				"Sci-fi"
+"Workshop_Tag_Theme_PopCulture"			"Popkultur"
+"Workshop_Tag_Theme_Comedy"				"Humor"
+"Workshop_Tag_Theme_Fantasy"			"Fantasi"
+"Workshop_Tag_Theme_Musical"			"Musical"
+"Workshop_Tag_Theme_Crime"				"Krimi"
+"Workshop_Tag_Theme_Abstract"			"Abstrakt"
+"Workshop_Tag_Theme_Historical"			"Historisk"
+"Workshop_Tag_Theme_Seasonal"			"Sæsonbestemt"
+"Workshop_Tag_Theme_Training"			"Træning"
+"Workshop_Tag_Theme_Educational"		"Uddannelse"
+"Workshop_Tag_Theme_Other"				"Andet tema"
+
+"Workshop_Tag_Enemies"					"Fjende- og NPC-typer"
+"Workshop_Tag_Enemies_Combine"			"Combine-soldater"
+"Workshop_Tag_Enemies_Headcrabs"		"Headcrabs"
+"Workshop_Tag_Enemies_Zombies"			"Zombier"
+"Workshop_Tag_Enemies_Antlions"			"Antlioner"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Venlige ledsagere"
+"Workshop_Tag_Enemies_Other"			"Andre fjender"
+
+"Workshop_Tag_Length"					"Længde"
+"Workshop_Tag_Length_Short"				"Kort (under 20 min.)"
+"Workshop_Tag_Length_Long"				"Lang (en time)"
+"Workshop_Tag_Length_Campaign"			"Kampagne (2 timer eller mere)"
+"Workshop_Tag_Length_Infinite"			"Uendelig/loopet"
+
+"Workshop_Tag_Difficulty"				"Sværhedsgrad"
+"Workshop_Tag_Difficulty_NoCombat"		"Ingen kamp"
+"Workshop_Tag_Difficulty_Beginner"		"Begynder"
+"Workshop_Tag_Difficulty_Hardcore"		"Hardcore"
+
 } 
 }

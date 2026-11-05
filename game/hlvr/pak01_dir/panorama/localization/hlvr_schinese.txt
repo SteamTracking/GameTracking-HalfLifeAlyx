@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"继续游戏"
 "HLVR_MainMenu_LoadGame"					"加载存档"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"保真度"
 "HLVR_Options_Graphics_desc"					 "本游戏的性能设置已自动设置。修改这些设置可能会影响帧速率。"
 
+"HLVR_Options_Graphics_Category"				"图形"
+"HLVR_Options_Graphics_Quality"					"质量"
+"HLVR_Options_Graphics_Performance"				"性能"
+
 "HLVR_Options_Graphics_Textures_Base"			"纹理"
 "HLVR_Options_Graphics_Textures_Desc"			"设置纹理质量\n\n纹理质量的配置独立于性能保真度设置"
 "HLVR_Options_Graphics_Textures_Low"			"较低"
 "HLVR_Options_Graphics_Textures_Medium"	"中等"
 "HLVR_Options_Graphics_Textures_High"		"较高"
 "HLVR_Options_Graphics_Textures_Ultra"		"超高"
+
+"HLVR_Options_Graphics_foveated_rendering"	"注视点渲染"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"注视点渲染使用眼动追踪数据，以较低的分辨率渲染您的双眼未注视的区域，从而提升性能。您必须在 VR 头显的设置中启用眼动追踪数据共享。"
 
 "HLVR_Options_Graphics_Shadows_Base"			"阴影"
 "HLVR_Options_Graphics_Shadows_Low"			"较低"
@@ -771,8 +778,8 @@
 "HLVR_Commentary_Double_Reviver"					"对战两个回生者"
 
 // a3_hotel_street
-"HLVR_Commentary_Vort_Energy"						"弗地岗人能量"
-"HLVR_Commentary_Substation_Vort"					"弗地岗人动画"
+"HLVR_Commentary_Vort_Energy"						"弗地冈人能量"
+"HLVR_Commentary_Substation_Vort"					"弗地冈人动画"
 "HLVR_Commentary_Prefabs"							"预制件"
 "HLVR_Commentary_Procedural_Displacement"			"程序性位移"
 "HLVR_Commentary_Character_Movement"				"角色移动方式"
@@ -846,7 +853,7 @@
 "HLVR_Commentary_Broken_Vault_Music"				"破损金库的音乐"
 "HLVR_Commentary_Sideways_Music"					"侧室音乐"
 "HLVR_Commentary_Surreal_Vault"						"超现实金库"
-"HLVR_Commentary_Vort_Lightning"					"弗地岗人闪电"
+"HLVR_Commentary_Vort_Lightning"					"弗地冈人闪电"
 
 
 // a5_ending
@@ -1151,5 +1158,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"创意工坊标签"
+
+"Workshop_Tag_AddonType"				"加载项类型"
+"Workshop_Tag_AddonType_Maps"			"地图"
+"Workshop_Tag_AddonType_Mods"			"游戏内容修改及替换"
+"Workshop_Tag_AddonType_DevResources"	"开发者资源"
+"Workshop_Tag_AddonType_Other"			"其他加载项类型"
+
+"Workshop_Tag_GameContent"				"游戏内容"
+"Workshop_Tag_GameContent_AssetPacks"	"资产包"
+"Workshop_Tag_GameContent_Prefabs"		"预制件"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"武器"
+"Workshop_Tag_GameContent_Models"		"模型"
+"Workshop_Tag_GameContent_Textures"		"纹理"
+"Workshop_Tag_GameContent_Sounds"		"音效"
+"Workshop_Tag_GameContent_Particles"	"粒子"
+"Workshop_Tag_GameContent_QualityOfLife"	"使用体验"
+"Workshop_Tag_GameContent_CustomMechanics"	"自定义机制"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"脚本与 AI"
+"Workshop_Tag_GameContent_Misc"				"杂项内容"
+
+"Workshop_Tag_GameplayGenre"			"玩法类型"
+"Workshop_Tag_GameplayGenre_HLALike"	"《爱莉克斯》战役式"
+"Workshop_Tag_GameplayGenre_Action"		"动作"
+"Workshop_Tag_GameplayGenre_Puzzle"		"解谜"
+"Workshop_Tag_GameplayGenre_Showcase"	"展示性与观赏性"
+"Workshop_Tag_GameplayGenre_Platforming"	"平台与攀爬"
+"Workshop_Tag_GameplayGenre_Adventure" "冒险"
+"Workshop_Tag_GameplayGenre_Stealth"	"潜行"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"街机与迷你游戏"
+"Workshop_Tag_GameplayGenre_Sandbox"	"沙盒"
+"Workshop_Tag_GameplayGenre_Other"		"其他类型"
+
+"Workshop_Tag_Environment"				"环境"
+"Workshop_Tag_Environment_Urban"		"城市"
+"Workshop_Tag_Environment_Xenfestation"	"Xen 星滋生区"
+"Workshop_Tag_Environment_Combine"		"联合军构筑物"
+"Workshop_Tag_Environment_Rural"		"乡村"
+"Workshop_Tag_Environment_Nature"		"自然"
+"Workshop_Tag_Environment_Industrial"	"工业"
+"Workshop_Tag_Environment_Underground"	"地下"
+"Workshop_Tag_Environment_Exotic"		"异域"
+"Workshop_Tag_Environment_Snow"			"雪"
+"Workshop_Tag_Environment_Water"		"水"
+"Workshop_Tag_Environment_Other"		"其他环境"
+
+"Workshop_Tag_Theme"					"主题"
+"Workshop_Tag_Theme_Valve"				"Valve 游戏"
+"Workshop_Tag_Theme_Recreations"		"再创作与重制"
+"Workshop_Tag_Theme_Ports"				"移植内容"
+"Workshop_Tag_Theme_OpenWorld"			"开放世界"
+"Workshop_Tag_Theme_Defense"			"防御与竞技场"
+"Workshop_Tag_Theme_Vehicle"			"载具"
+"Workshop_Tag_Theme_Horror"				"恐怖"
+"Workshop_Tag_Theme_SciFi"				"科幻"
+"Workshop_Tag_Theme_PopCulture"			"流行文化"
+"Workshop_Tag_Theme_Comedy"				"喜剧"
+"Workshop_Tag_Theme_Fantasy"			"奇幻"
+"Workshop_Tag_Theme_Musical"			"音乐"
+"Workshop_Tag_Theme_Crime"				"犯罪"
+"Workshop_Tag_Theme_Abstract"			"抽象"
+"Workshop_Tag_Theme_Historical"			"历史"
+"Workshop_Tag_Theme_Seasonal"			"季节性"
+"Workshop_Tag_Theme_Training"			"训练"
+"Workshop_Tag_Theme_Educational"		"教育性"
+"Workshop_Tag_Theme_Other"				"其他主题"
+
+"Workshop_Tag_Enemies"					"敌人和 NPC 类型"
+"Workshop_Tag_Enemies_Combine"			"联合军士兵"
+"Workshop_Tag_Enemies_Headcrabs"		"猎头蟹"
+"Workshop_Tag_Enemies_Zombies"			"僵尸"
+"Workshop_Tag_Enemies_Antlions"			"蚁狮"
+"Workshop_Tag_Enemies_Jeff"				"杰夫"
+"Workshop_Tag_Enemies_Friendlies"		"友军"
+"Workshop_Tag_Enemies_Other"			"其他敌人"
+
+"Workshop_Tag_Length"					"长度"
+"Workshop_Tag_Length_Short"				"短（少于 20 分钟）"
+"Workshop_Tag_Length_Long"				"长（1 小时）"
+"Workshop_Tag_Length_Campaign"			"战役（至少 2 小时）"
+"Workshop_Tag_Length_Infinite"			"无限/循环"
+
+"Workshop_Tag_Difficulty"				"难度"
+"Workshop_Tag_Difficulty_NoCombat"		"无战斗"
+"Workshop_Tag_Difficulty_Beginner"		"新手"
+"Workshop_Tag_Difficulty_Hardcore"		"硬核"
+
 } 
 }

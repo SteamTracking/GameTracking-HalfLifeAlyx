@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Folytatás"
 "HLVR_MainMenu_LoadGame"					"Játékmentés betöltése"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Minőség"
 "HLVR_Options_Graphics_desc"					 "A játék teljesítménybeállításai automatikusan vannak megadva. Ezek módosítása hatással lehet a képkockaszámra."
 
+"HLVR_Options_Graphics_Category"				"Grafika"
+"HLVR_Options_Graphics_Quality"					"Minőség"
+"HLVR_Options_Graphics_Performance"				"Teljesítmény"
+
 "HLVR_Options_Graphics_Textures_Base"			"Textúrák"
 "HLVR_Options_Graphics_Textures_Desc"			"Textúraminőség beállítása.\n\nA Textúraminőség független a Teljesítmény Minőség beállításától."
 "HLVR_Options_Graphics_Textures_Low"			"Alacsony"
 "HLVR_Options_Graphics_Textures_Medium"	"Közepes"
 "HLVR_Options_Graphics_Textures_High"		"Magas"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Fovea-alapú képalkotás"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"A fovea-alapú képalkotás szemkövetési adatokat használ, hogy azokat a területeket, ahova a szemeid nem néznek, alacsonyabb minőségben jelenítse meg, javítva a teljesítményt. Engedélyezned kell a szemkövetési adatok megosztását a VR-fejszetted beállításaiban."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Árnyékok"
 "HLVR_Options_Graphics_Shadows_Low"			"Alacsony"
@@ -681,5 +688,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Műhely-címkék"
+
+"Workshop_Tag_AddonType"				"Kiegészítő típusa"
+"Workshop_Tag_AddonType_Maps"			"Pályák"
+"Workshop_Tag_AddonType_Mods"			"Játékmodok és helyettesítők"
+"Workshop_Tag_AddonType_DevResources"	"Fejlesztői anyagok"
+"Workshop_Tag_AddonType_Other"			"Más típusú kiegészítők"
+
+"Workshop_Tag_GameContent"				"Játéktartalom"
+"Workshop_Tag_GameContent_AssetPacks"	"Elemcsomagok"
+"Workshop_Tag_GameContent_Prefabs"		"Prefabek"
+"Workshop_Tag_GameContent_NPCs"			"NPC-k"
+"Workshop_Tag_GameContent_Weapons"		"Fegyverek"
+"Workshop_Tag_GameContent_Models"		"Modellek"
+"Workshop_Tag_GameContent_Textures"		"Textúrák"
+"Workshop_Tag_GameContent_Sounds"		"Hangok"
+"Workshop_Tag_GameContent_Particles"	"Részecskék"
+"Workshop_Tag_GameContent_QualityOfLife"	"Használhatóság"
+"Workshop_Tag_GameContent_CustomMechanics"	"Egyedi mechanikák"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Szkriptek és MI"
+"Workshop_Tag_GameContent_Misc"				"Egyéb tartalom"
+
+"Workshop_Tag_GameplayGenre"			"Játékmenet műfaja"
+"Workshop_Tag_GameplayGenre_HLALike"	"HL:A kampányszerű"
+"Workshop_Tag_GameplayGenre_Action"		"Akció"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Rejtvény"
+"Workshop_Tag_GameplayGenre_Showcase"	"Bemutató és látványos"
+"Workshop_Tag_GameplayGenre_Platforming"	"Ugrálós és mászós"
+"Workshop_Tag_GameplayGenre_Adventure" "Kaland"
+"Workshop_Tag_GameplayGenre_Stealth"	"Lopakodás"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"Árkád és minijátékok"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Más műfaj"
+
+"Workshop_Tag_Environment"				"Környezet"
+"Workshop_Tag_Environment_Urban"		"Városi"
+"Workshop_Tag_Environment_Xenfestation"	"Xen-fertőzés"
+"Workshop_Tag_Environment_Combine"		"Társulási épületek"
+"Workshop_Tag_Environment_Rural"		"Vidéki"
+"Workshop_Tag_Environment_Nature"		"Természet"
+"Workshop_Tag_Environment_Industrial"	"Ipari"
+"Workshop_Tag_Environment_Underground"	"Föld alatti"
+"Workshop_Tag_Environment_Exotic"		"Egzotikus"
+"Workshop_Tag_Environment_Snow"			"Havas"
+"Workshop_Tag_Environment_Water"		"Vízi"
+"Workshop_Tag_Environment_Other"		"Más környezet"
+
+"Workshop_Tag_Theme"					"Téma"
+"Workshop_Tag_Theme_Valve"				"Valve játékok"
+"Workshop_Tag_Theme_Recreations"		"Újragondolások és felújítások"
+"Workshop_Tag_Theme_Ports"				"Portolt tartalom"
+"Workshop_Tag_Theme_OpenWorld"			"Nyílt világú"
+"Workshop_Tag_Theme_Defense"			"Védekezés és arénák"
+"Workshop_Tag_Theme_Vehicle"			"Jármű"
+"Workshop_Tag_Theme_Horror"				"Horror"
+"Workshop_Tag_Theme_SciFi"				"Sci-fi"
+"Workshop_Tag_Theme_PopCulture"			"Popkultúra"
+"Workshop_Tag_Theme_Comedy"				"Komédia"
+"Workshop_Tag_Theme_Fantasy"			"Fantasy"
+"Workshop_Tag_Theme_Musical"			"Zenés"
+"Workshop_Tag_Theme_Crime"				"Bűnügyi"
+"Workshop_Tag_Theme_Abstract"			"Absztrakt"
+"Workshop_Tag_Theme_Historical"			"Történelmi"
+"Workshop_Tag_Theme_Seasonal"			"Szezonális"
+"Workshop_Tag_Theme_Training"			"Kiképzés"
+"Workshop_Tag_Theme_Educational"		"Oktatás"
+"Workshop_Tag_Theme_Other"				"Más téma"
+
+"Workshop_Tag_Enemies"					"Ellenség- és NPC-típusok"
+"Workshop_Tag_Enemies_Combine"			"Társulási katonák"
+"Workshop_Tag_Enemies_Headcrabs"		"Fejrágók"
+"Workshop_Tag_Enemies_Zombies"			"Zombik"
+"Workshop_Tag_Enemies_Antlions"			"Hangyalesők"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Baráti társak"
+"Workshop_Tag_Enemies_Other"			"Más ellenségek"
+
+"Workshop_Tag_Length"					"Hossz"
+"Workshop_Tag_Length_Short"				"Rövid (kevesebb mint 20 perc)"
+"Workshop_Tag_Length_Long"				"Hosszú (egy óra)"
+"Workshop_Tag_Length_Campaign"			"Kampány (2 óra vagy több)"
+"Workshop_Tag_Length_Infinite"			"Végtelen / ismétlődő"
+
+"Workshop_Tag_Difficulty"				"Nehézség"
+"Workshop_Tag_Difficulty_NoCombat"		"Nincs harc"
+"Workshop_Tag_Difficulty_Beginner"		"Kezdő"
+"Workshop_Tag_Difficulty_Hardcore"		"Kemény"
+
 } 
 }

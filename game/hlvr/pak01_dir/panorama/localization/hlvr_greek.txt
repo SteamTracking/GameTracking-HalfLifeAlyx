@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"ΣΥΝΕΧΕΙΑ"
 "HLVR_MainMenu_LoadGame"					"ΦΟΡΤΩΣΗ ΑΠΟΘΗΚ. ΠΑΙΧΝΙΔΙΟΥ"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"ΠΙΣΤΟΤΗΤΑ"
 "HLVR_Options_Graphics_desc"					 "Οι ρυθμίσεις επίδοσης του παιχνιδιού ορίζονται αυτόματα. Η τροποποίηση αυτών των ρυθμίσεων μπορεί να επηρεάσει τον ρυθμό καρέ."
 
+"HLVR_Options_Graphics_Category"				"Γραφικά"
+"HLVR_Options_Graphics_Quality"					"Ποιότητα"
+"HLVR_Options_Graphics_Performance"				"Επιδόσεις"
+
 "HLVR_Options_Graphics_Textures_Base"			"ΥΦΕΣ"
 "HLVR_Options_Graphics_Textures_Desc"			"Ορίζει την ποιότητα υφών\n\nΗ ποιότητα υφών διαμορφώνεται ανεξάρτητα από την ρύθμιση επιδόσεων πιστότητας"
 "HLVR_Options_Graphics_Textures_Low"			"ΧΑΜΗΛΕΣ"
 "HLVR_Options_Graphics_Textures_Medium"	"ΜΕΣΑΙΕΣ"
 "HLVR_Options_Graphics_Textures_High"		"ΥΨΗΛΕΣ"
 "HLVR_Options_Graphics_Textures_Ultra"		"ΚΟΡΥΦΑΙΕΣ"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Απόδοση βάσει εστίασης όρασης"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Η απόδοση βάσει εστίασης όρασης χρησιμοποιεί δεδομένα ανίχνευσης ματιών για να αποδώσει περιοχές όπου δεν κοιτούν τα μάτια σας με χαμηλότερη πιστότητα, βελτιώνοντας έτσι τις επιδόσεις. Πρέπει να ενεργοποιήσετε την κοινοποίηση δεδομένων ανίχνευσης ματιών στις ρυθμίσεις του headset VR σας."
 
 "HLVR_Options_Graphics_Shadows_Base"			"ΣΚΙΑ"
 "HLVR_Options_Graphics_Shadows_Low"			"ΧΑΜΗΛΗ"
@@ -681,5 +688,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Ετικέτες Εργαστηρίου"
+
+"Workshop_Tag_AddonType"				"Τύπος πρόσθετου"
+"Workshop_Tag_AddonType_Maps"			"Χάρτες"
+"Workshop_Tag_AddonType_Mods"			"Τροποποιήσεις και αντικαταστάσεις παιχνιδιού"
+"Workshop_Tag_AddonType_DevResources"	"Πόροι δημιουργών"
+"Workshop_Tag_AddonType_Other"			"Άλλοι τύποι πρόσθετων"
+
+"Workshop_Tag_GameContent"				"ΠΕΡΙΕΧΟΜΕΝΟ ΠΑΙΧΝΙΔΙΟΥ"
+"Workshop_Tag_GameContent_AssetPacks"	"Πακέτα στοιχείων"
+"Workshop_Tag_GameContent_Prefabs"		"Prefab"
+"Workshop_Tag_GameContent_NPCs"			"NPC"
+"Workshop_Tag_GameContent_Weapons"		"Όπλα"
+"Workshop_Tag_GameContent_Models"		"Μοντέλα"
+"Workshop_Tag_GameContent_Textures"		"Υφές"
+"Workshop_Tag_GameContent_Sounds"		"Ήχοι"
+"Workshop_Tag_GameContent_Particles"	"Σωματίδια"
+"Workshop_Tag_GameContent_QualityOfLife"	"Ποιότητα ζωής"
+"Workshop_Tag_GameContent_CustomMechanics"	"Προσαρμοσμένες μηχανικές"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Δέσμες ενεργειών και ΤΝ"
+"Workshop_Tag_GameContent_Misc"				"Άλλοι τύποι περιεχομένου"
+
+"Workshop_Tag_GameplayGenre"			"ΕΙΔΟΣ ΤΡΟΠΟΥ ΠΑΙΧΝΙΔΙΟΥ"
+"Workshop_Tag_GameplayGenre_HLALike"	"Εκστρατεία τύπου HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Δράση"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Γρίφοι"
+"Workshop_Tag_GameplayGenre_Showcase"	"Παρουσίαση και τοπία"
+"Workshop_Tag_GameplayGenre_Platforming"	"Πλατφόρμα και αναρρίχηση"
+"Workshop_Tag_GameplayGenre_Adventure" "Περιπέτεια"
+"Workshop_Tag_GameplayGenre_Stealth"	"Stealth"
+"Workshop_Tag_GameplayGenre_RPG"		"Ρόλων"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arcade και μίνι παιχνίδια"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Άλλο είδος"
+
+"Workshop_Tag_Environment"				"Περιβάλλον"
+"Workshop_Tag_Environment_Urban"		"Αστικό"
+"Workshop_Tag_Environment_Xenfestation"	"Παρασιτική χλωρίδα Ξεν"
+"Workshop_Tag_Environment_Combine"		"Κτήρια Combine"
+"Workshop_Tag_Environment_Rural"		"Επαρχιακό"
+"Workshop_Tag_Environment_Nature"		"Φύση"
+"Workshop_Tag_Environment_Industrial"	"Βιομηχανικό"
+"Workshop_Tag_Environment_Underground"	"Υπόγειο"
+"Workshop_Tag_Environment_Exotic"		"Εξωτικό"
+"Workshop_Tag_Environment_Snow"			"Χιόνι"
+"Workshop_Tag_Environment_Water"		"Νερό"
+"Workshop_Tag_Environment_Other"		"Άλλο περιβάλλον"
+
+"Workshop_Tag_Theme"					"ΘΕΜΑ"
+"Workshop_Tag_Theme_Valve"				"Παιχνίδια Valve"
+"Workshop_Tag_Theme_Recreations"		"Αναδημιουργίες και ριμέικ"
+"Workshop_Tag_Theme_Ports"				"Μεταφορά περιεχομένου"
+"Workshop_Tag_Theme_OpenWorld"			"Ανοικτός κόσμος"
+"Workshop_Tag_Theme_Defense"			"Άμυνα και αρένες"
+"Workshop_Tag_Theme_Vehicle"			"Όχημα"
+"Workshop_Tag_Theme_Horror"				"Τρόμος"
+"Workshop_Tag_Theme_SciFi"				"Επιστημονική φαντασία"
+"Workshop_Tag_Theme_PopCulture"			"Ποπ κουλτούρα"
+"Workshop_Tag_Theme_Comedy"				"Κωμωδία"
+"Workshop_Tag_Theme_Fantasy"			"Φαντασία"
+"Workshop_Tag_Theme_Musical"			"Μουσικό"
+"Workshop_Tag_Theme_Crime"				"Έγκλημα"
+"Workshop_Tag_Theme_Abstract"			"Αφηρημένο"
+"Workshop_Tag_Theme_Historical"			"Ιστορικό"
+"Workshop_Tag_Theme_Seasonal"			"Εποχιακό"
+"Workshop_Tag_Theme_Training"			"Εξάσκηση"
+"Workshop_Tag_Theme_Educational"		"Εκπαιδευτικό"
+"Workshop_Tag_Theme_Other"				"Άλλο θέμα"
+
+"Workshop_Tag_Enemies"					"ΤΥΠΟΙ ΕΧΘΡΩΝ ΚΑΙ NPC"
+"Workshop_Tag_Enemies_Combine"			"Στρατιώτες Combine"
+"Workshop_Tag_Enemies_Headcrabs"		"Κεφαλοκάβουρες"
+"Workshop_Tag_Enemies_Zombies"			"Ζόμπι"
+"Workshop_Tag_Enemies_Antlions"			"Μυρμηγκολέοντες"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Φιλικοί σύντροφοι"
+"Workshop_Tag_Enemies_Other"			"Άλλοι εχθροί"
+
+"Workshop_Tag_Length"					"ΔΙΑΡΚΕΙΑ"
+"Workshop_Tag_Length_Short"				"Μικρής διάρκειας (κάτω από 20 λεπτά)"
+"Workshop_Tag_Length_Long"				"Μεγάλης διάρκειας (μία ώρα)"
+"Workshop_Tag_Length_Campaign"			"Εκστρατεία (2 ώρες ή παραπάνω)"
+"Workshop_Tag_Length_Infinite"			"Απεριόριστης διάρκειας / Σε επανάληψη"
+
+"Workshop_Tag_Difficulty"				"ΔΥΣΚΟΛΙΑ"
+"Workshop_Tag_Difficulty_NoCombat"		"Χωρίς μάχη"
+"Workshop_Tag_Difficulty_Beginner"		"Αρχάριος"
+"Workshop_Tag_Difficulty_Hardcore"		"Βετεράνος"
+
 } 
 }

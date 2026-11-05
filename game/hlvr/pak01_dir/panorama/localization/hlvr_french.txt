@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Continuer"
 "HLVR_MainMenu_LoadGame"					"Charger une partie sauvegardée"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Qualité"
 "HLVR_Options_Graphics_desc"					 "Les paramètres de performances du jeu sont réglés automatiquement. La modification de ces paramètres peut impacter la fréquence de rafraîchissement."
 
+"HLVR_Options_Graphics_Category"				"Graphiques"
+"HLVR_Options_Graphics_Quality"					"Qualité"
+"HLVR_Options_Graphics_Performance"				"Performances"
+
 "HLVR_Options_Graphics_Textures_Base"			"Textures"
 "HLVR_Options_Graphics_Textures_Desc"			"Définissez la qualité des textures\n\nLa qualité des textures est configurée indépendamment du réglage de la qualité des performances"
 "HLVR_Options_Graphics_Textures_Low"			"Min."
 "HLVR_Options_Graphics_Textures_Medium"	"Moy."
 "HLVR_Options_Graphics_Textures_High"		"Sup."
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Rendu fovéal"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Le rendu fovéal utilise les données de suivi des yeux pour diminuer la fidélité des zones que vous ne regardez pas, ce qui améliore les performances. Nécessite d'activer l'option de partage des données de suivi des yeux dans les paramètres de votre casque VR."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Ombres"
 "HLVR_Options_Graphics_Shadows_Low"			"Min."
@@ -698,6 +705,7 @@
 "HLVR_Commentary_Breakable_Glass"					"Verre cassable"
 "HLVR_Commentary_Weapon_Upgrades"					"Améliorations d'armes"
 "HLVR_Commentary_Comfort_Pacing"					"Confort du joueur et rythme"
+"HLVR_Commentary_Art_Pacing"						"Art et cadence"
 "HLVR_Commentary_Headcrab_Foreshadowing"			"Préintroduction du crabe de tête"
 
 // a2_hideout
@@ -1150,5 +1158,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Étiquettes du Workshop"
+
+"Workshop_Tag_AddonType"				"Type d'extension"
+"Workshop_Tag_AddonType_Maps"			"Cartes"
+"Workshop_Tag_AddonType_Mods"			"Modifications et remplacements en jeu"
+"Workshop_Tag_AddonType_DevResources"	"Ressource de développement"
+"Workshop_Tag_AddonType_Other"			"Autre type d'extension"
+
+"Workshop_Tag_GameContent"				"Contenu de jeu"
+"Workshop_Tag_GameContent_AssetPacks"	"Packs de ressources"
+"Workshop_Tag_GameContent_Prefabs"		"Préfabs"
+"Workshop_Tag_GameContent_NPCs"			"PNJ"
+"Workshop_Tag_GameContent_Weapons"		"Armes"
+"Workshop_Tag_GameContent_Models"		"Modèles"
+"Workshop_Tag_GameContent_Textures"		"Textures"
+"Workshop_Tag_GameContent_Sounds"		"Sons"
+"Workshop_Tag_GameContent_Particles"	"Particules"
+"Workshop_Tag_GameContent_QualityOfLife"	"Améliorations de confort"
+"Workshop_Tag_GameContent_CustomMechanics"	"Mécaniques personnalisées"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Scripts et IA"
+"Workshop_Tag_GameContent_Misc"				"Contenu divers"
+
+"Workshop_Tag_GameplayGenre"			"Type de gameplay"
+"Workshop_Tag_GameplayGenre_HLALike"	"Campagne style HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Action"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Casse-têtes"
+"Workshop_Tag_GameplayGenre_Showcase"	"Démonstrations et paysages"
+"Workshop_Tag_GameplayGenre_Platforming"	"Plateformes et escalade"
+"Workshop_Tag_GameplayGenre_Adventure" "Aventure"
+"Workshop_Tag_GameplayGenre_Stealth"	"Infiltration"
+"Workshop_Tag_GameplayGenre_RPG"		"LANCE-ROQUETTES"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arcade et minijeux"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Bac à sable"
+"Workshop_Tag_GameplayGenre_Other"		"Autre genre"
+
+"Workshop_Tag_Environment"				"Environnement"
+"Workshop_Tag_Environment_Urban"		"Urbain"
+"Workshop_Tag_Environment_Xenfestation"	"Invasion Xen"
+"Workshop_Tag_Environment_Combine"		"Structures du Cartel"
+"Workshop_Tag_Environment_Rural"		"Rural"
+"Workshop_Tag_Environment_Nature"		"Nature"
+"Workshop_Tag_Environment_Industrial"	"Industriel"
+"Workshop_Tag_Environment_Underground"	"Souterrain"
+"Workshop_Tag_Environment_Exotic"		"Exotique"
+"Workshop_Tag_Environment_Snow"			"Neige"
+"Workshop_Tag_Environment_Water"		"Aquatique"
+"Workshop_Tag_Environment_Other"		"Autre environnement"
+
+"Workshop_Tag_Theme"					"Thème"
+"Workshop_Tag_Theme_Valve"				"Jeux de Valve"
+"Workshop_Tag_Theme_Recreations"		"Reconstitutions et remakes"
+"Workshop_Tag_Theme_Ports"				"Contenu importé"
+"Workshop_Tag_Theme_OpenWorld"			"Monde ouvert"
+"Workshop_Tag_Theme_Defense"			"Défense et arènes"
+"Workshop_Tag_Theme_Vehicle"			"Véhicule"
+"Workshop_Tag_Theme_Horror"				"Horreur"
+"Workshop_Tag_Theme_SciFi"				"Science-fiction"
+"Workshop_Tag_Theme_PopCulture"			"Pop culture"
+"Workshop_Tag_Theme_Comedy"				"Comédie"
+"Workshop_Tag_Theme_Fantasy"			"Fantasy"
+"Workshop_Tag_Theme_Musical"			"Musical"
+"Workshop_Tag_Theme_Crime"				"Crime"
+"Workshop_Tag_Theme_Abstract"			"Abstrait"
+"Workshop_Tag_Theme_Historical"			"Historique"
+"Workshop_Tag_Theme_Seasonal"			"Saisonnier"
+"Workshop_Tag_Theme_Training"			"Entrainement"
+"Workshop_Tag_Theme_Educational"		"Éducatif"
+"Workshop_Tag_Theme_Other"				"Autre thème"
+
+"Workshop_Tag_Enemies"					"Types d'adversaires et de PNJ"
+"Workshop_Tag_Enemies_Combine"			"Soldats du Cartel"
+"Workshop_Tag_Enemies_Headcrabs"		"crabes de tête"
+"Workshop_Tag_Enemies_Zombies"			"Zombies"
+"Workshop_Tag_Enemies_Antlions"			"fourmis-lions"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Compagnons alliés"
+"Workshop_Tag_Enemies_Other"			"Autres adversaires"
+
+"Workshop_Tag_Length"					"Durée"
+"Workshop_Tag_Length_Short"				"Court (moins de 20 minutes)"
+"Workshop_Tag_Length_Long"				"Long (une heure)"
+"Workshop_Tag_Length_Campaign"			"Campagne (au moins 2 heures)"
+"Workshop_Tag_Length_Infinite"			"Infini ou en boucle"
+
+"Workshop_Tag_Difficulty"				"Difficulté"
+"Workshop_Tag_Difficulty_NoCombat"		"Sans combat"
+"Workshop_Tag_Difficulty_Beginner"		"Débutant"
+"Workshop_Tag_Difficulty_Hardcore"		"Vétéran"
+
 } 
 }

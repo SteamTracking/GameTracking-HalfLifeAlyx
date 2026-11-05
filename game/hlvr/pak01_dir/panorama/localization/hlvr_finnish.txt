@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Jatka"
 "HLVR_MainMenu_LoadGame"					"Lataa tallennettu peli"
@@ -317,12 +317,19 @@
 "HLVR_Options_Graphics_Base"					"Kuvatarkkuus"
 "HLVR_Options_Graphics_desc"					 "Pelin suorituskykyasetukset asetetaan automaattisesti. Asetusten muuttaminen saattaa vaikutttaa kuvataajuuteen."
 
+"HLVR_Options_Graphics_Category"				"Grafiikka"
+"HLVR_Options_Graphics_Quality"					"Laatu"
+"HLVR_Options_Graphics_Performance"				"Suorituskyky"
+
 "HLVR_Options_Graphics_Textures_Base"			"Tekstuurit"
 "HLVR_Options_Graphics_Textures_Desc"			"Valitse tekstuurien laatu.\n\nTekstuurien laatu määritetään erikseen suorituskyvyn laadun asetuksista."
 "HLVR_Options_Graphics_Textures_Low"			"Matala"
 "HLVR_Options_Graphics_Textures_Medium"	"Keskitaso"
 "HLVR_Options_Graphics_Textures_High"		"Korkea"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Silmäseurantaan perustuva renderöinti"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"Silmäseurantaan perustuva renderöinti tunnistaa alueet, joihin käyttäjän katse ei kohdistu, ja renderöi ne alhaisemmalla tarkkuudella, mikä parantaa suorituskykyä. Tätä varten silmäseurantatietojen jakaminen on otettava käyttöön VR-lasien asetuksissa."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Varjot"
 "HLVR_Options_Graphics_Shadows_Low"			"Matala"
@@ -658,6 +665,7 @@
 "HLVR_Credits_ContractorsHeader"					"Muu tuotanto"
 "HLVR_Credits_CastHeader"							"Esittäjät"
 "HLVR_Commentary_Elevator"							"Elevator"
+"HLVR_Commentary_Gauss_Cannon"						"Gaussiase"
 // Game Tips
 "HLVR_LOADING_SCREEN_TIP_COUNT"				"22"
 "HLVR_LOADING_SCREEN_TIP_MAP_0_COUNT"		"6"		// a1_intro_world
@@ -681,5 +689,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Workshop-tunnisteet"
+
+"Workshop_Tag_AddonType"				"Lisäosan tyyppi"
+"Workshop_Tag_AddonType_Maps"			"Kartat"
+"Workshop_Tag_AddonType_Mods"			"Muunnokset ja korvaukset"
+"Workshop_Tag_AddonType_DevResources"	"Kehittäjätyökalut"
+"Workshop_Tag_AddonType_Other"			"Muut lisäosat"
+
+"Workshop_Tag_GameContent"				"Pelisisältö"
+"Workshop_Tag_GameContent_AssetPacks"	"Elementtipaketit"
+"Workshop_Tag_GameContent_Prefabs"		"3D-objektit"
+"Workshop_Tag_GameContent_NPCs"			"NPC-hahmot"
+"Workshop_Tag_GameContent_Weapons"		"Aseet"
+"Workshop_Tag_GameContent_Models"		"Mallit"
+"Workshop_Tag_GameContent_Textures"		"Tekstuurit"
+"Workshop_Tag_GameContent_Sounds"		"Äänet"
+"Workshop_Tag_GameContent_Particles"	"Partikkelit"
+"Workshop_Tag_GameContent_QualityOfLife"	"Käyttökokemus"
+"Workshop_Tag_GameContent_CustomMechanics"	"Räätälöidyt mekaniikat"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Skriptit ja tekoäly"
+"Workshop_Tag_GameContent_Misc"				"Sekalaiset"
+
+"Workshop_Tag_GameplayGenre"			"Pelityyppi"
+"Workshop_Tag_GameplayGenre_HLALike"	"HL:A-tyylin kampanja"
+"Workshop_Tag_GameplayGenre_Action"		"Toiminta"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Pulma"
+"Workshop_Tag_GameplayGenre_Showcase"	"Visuaalinen kokemus"
+"Workshop_Tag_GameplayGenre_Platforming"	"Tasohyppely ja kiipeily"
+"Workshop_Tag_GameplayGenre_Adventure" "Seikkailu"
+"Workshop_Tag_GameplayGenre_Stealth"	"Hiiviskely"
+"Workshop_Tag_GameplayGenre_RPG"		"Roolipeli"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arcade- ja minipelit"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Hiekkalaatikko"
+"Workshop_Tag_GameplayGenre_Other"		"Muu"
+
+"Workshop_Tag_Environment"				"Ympäristö"
+"Workshop_Tag_Environment_Urban"		"Kaupunki"
+"Workshop_Tag_Environment_Xenfestation"	"Xen-alue"
+"Workshop_Tag_Environment_Combine"		"Combine-rakennukset"
+"Workshop_Tag_Environment_Rural"		"Maaseutu"
+"Workshop_Tag_Environment_Nature"		"Luonto"
+"Workshop_Tag_Environment_Industrial"	"Teollinen"
+"Workshop_Tag_Environment_Underground"	"Maanalainen"
+"Workshop_Tag_Environment_Exotic"		"Eksoottinen"
+"Workshop_Tag_Environment_Snow"			"Lumi"
+"Workshop_Tag_Environment_Water"		"Vesi"
+"Workshop_Tag_Environment_Other"		"Muu"
+
+"Workshop_Tag_Theme"					"Teema"
+"Workshop_Tag_Theme_Valve"				"Valven pelit"
+"Workshop_Tag_Theme_Recreations"		"Uudet versiot"
+"Workshop_Tag_Theme_Ports"				"Portattu sisältö"
+"Workshop_Tag_Theme_OpenWorld"			"Avoin maailma"
+"Workshop_Tag_Theme_Defense"			"Puolustus ja areenataistelu"
+"Workshop_Tag_Theme_Vehicle"			"Ajoneuvot"
+"Workshop_Tag_Theme_Horror"				"Kauhu"
+"Workshop_Tag_Theme_SciFi"				"Scifi"
+"Workshop_Tag_Theme_PopCulture"			"Popkulttuuri"
+"Workshop_Tag_Theme_Comedy"				"Komedia"
+"Workshop_Tag_Theme_Fantasy"			"Fantasia"
+"Workshop_Tag_Theme_Musical"			"Musiikki"
+"Workshop_Tag_Theme_Crime"				"Rikos"
+"Workshop_Tag_Theme_Abstract"			"Abstrakti"
+"Workshop_Tag_Theme_Historical"			"Historiallinen"
+"Workshop_Tag_Theme_Seasonal"			"Kausittainen"
+"Workshop_Tag_Theme_Training"			"Harjoittelu"
+"Workshop_Tag_Theme_Educational"		"Opetus"
+"Workshop_Tag_Theme_Other"				"Muut"
+
+"Workshop_Tag_Enemies"					"Viholliset ja NPC-hahmot"
+"Workshop_Tag_Enemies_Combine"			"Combine-sotilaat"
+"Workshop_Tag_Enemies_Headcrabs"		"Pääravut"
+"Workshop_Tag_Enemies_Zombies"			"Zombit"
+"Workshop_Tag_Enemies_Antlions"			"Muurahaiskorennot"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Liittolaiset"
+"Workshop_Tag_Enemies_Other"			"Muut"
+
+"Workshop_Tag_Length"					"Pituus"
+"Workshop_Tag_Length_Short"				"Lyhyt (alle 20 min)"
+"Workshop_Tag_Length_Long"				"Pitkä (tunti)"
+"Workshop_Tag_Length_Campaign"			"Kampanja (2 tuntia tai enemmän)"
+"Workshop_Tag_Length_Infinite"			"Loputon/toistuva"
+
+"Workshop_Tag_Difficulty"				"Vaikeustaso"
+"Workshop_Tag_Difficulty_NoCombat"		"Ei taistelua"
+"Workshop_Tag_Difficulty_Beginner"		"Aloittelija"
+"Workshop_Tag_Difficulty_Hardcore"		"Vaikea"
+
 } 
 }

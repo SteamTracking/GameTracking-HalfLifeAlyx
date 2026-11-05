@@ -4,7 +4,7 @@
 "Tokens" 
 { 
 
-// main menu
+// crow_mask_6_comment
 "HLVR_MainMenu_NewGame"						"Start New Game"
 "HLVR_MainMenu_Continue"					"Continuar"
 "HLVR_MainMenu_LoadGame"					"Carregar jogo gravado"
@@ -34,7 +34,7 @@
 "HLVR_MainMenu_SaveSlot"    	  	"Ficheiro"
 "HLVR_MainMenu_GameSlot"    	  	"Ficheiro"
 "HLVR_MainMenu_Overwrite"    	  	"Substituir"
-"HLVR_MainMenu_Overwrite_desc"		"Todos os ficheiros para gravar estão ocupados. Escolhe um para substituí-lo. \n\nAVISO: esta operação irá eliminar os dados existentes."
+"HLVR_MainMenu_Overwrite_desc"		"Todos os ficheiros para jogos gravados estão ocupados. Escolhe um para gravares por cima. \n\nAVISO: esta operação irá eliminar os dados existentes."
 "HLVR_MainMenu_StartOver"					"Gravar por cima?"
 "HLVR_MainMenu_NewGame"						"Novo jogo?"
 "HLVR_MainMenu_Slot"    	  			"Ficheiro"
@@ -85,7 +85,7 @@
 "HLVR_MainMenu_Attention_LowDiskSpaceForSwapfile"				"O Half-Life: Alyx pode ficar instável devido à falta de espaço no disco do teu sistema operativo, o que pode limitar o tamanho do ficheiro de paginação."
 "HLVR_MainMenu_Attention_Low_GPU_Memory"						"Foi detetada pouca memória disponível para a placa gráfica. Fecha todos os programas desnecessários para disponibilizares mais memória."
 "HLVR_MainMenu_Attention_Low_System_Memory"						"Foi detetada pouca memória de sistema disponível. Fecha todos os programas desnecessários para disponibilizares mais memória."
-"HLVR_MainMenu_Old_Driver_Version"								"A versão do driver da tua placa gráfica é mais antiga do que a recomendada para jogar Half-Life: Alyx com a API Vulkan. Por favor, instala o driver mais recente para a tua placa gráfica."
+"HLVR_MainMenu_Old_Driver_Version"								"A versão do driver da tua placa gráfica é mais antiga do que a recomendada para jogar Half-Life: Alyx com a API Vulkan. Instala o driver mais recente para a tua placa gráfica."
 "HLVR_MainMenu_Attention_LoadErrorMap"							"O jogo não pôde ser carregado porque o mapa pedido não pôde ser encontrado:"
 "HLVR_MainMenu_Attention_LoadErrorAddons"						"Isto pode dever-se a um dos addons ativados:"
 
@@ -141,7 +141,7 @@
 "HLVR_Options_Off"				"Não"
 
 "HLVR_Options_Commentary"					"Comentários dos Developers"
-"HLVR_Options_Commentary_desc"				"Ativa os comentários dos developers enquanto jogas.\n\n ATENÇÃO: Os comentários contêm GRANDES SPOILERS.\n\nRecomendamos que primeiro jogues o jogo até ao fim.
+"HLVR_Options_Commentary_desc"				"Ativa os comentários dos developers enquanto jogas.\n\nATENÇÃO: os comentários contêm SPOILERS SIGNIFICATIVOS.\n\nRecomendamos que primeiro jogues o jogo até ao fim.
  \n\nLegendas em português (Portugal) estão indisponíveis."
 
 "HLVR_Options_Movement_Base"					"Locomoção"
@@ -318,12 +318,19 @@
 "HLVR_Options_Graphics_Base"					"Fidelidade"
 "HLVR_Options_Graphics_desc"					 "As definições de desempenho do jogo são selecionadas automaticamente. Modificar estas definições pode afetar a taxa de frames."
 
+"HLVR_Options_Graphics_Category"				"Gráficos"
+"HLVR_Options_Graphics_Quality"					"Qualidade"
+"HLVR_Options_Graphics_Performance"				"Desempenho"
+
 "HLVR_Options_Graphics_Textures_Base"			"Texturas"
 "HLVR_Options_Graphics_Textures_Desc"			"Define a qualidade das texturas\n\nA qualidade das texturas é configurada independentemente da definição de fidelidade do desempenho"
 "HLVR_Options_Graphics_Textures_Low"			"Baixa"
 "HLVR_Options_Graphics_Textures_Medium"	"Média"
 "HLVR_Options_Graphics_Textures_High"		"Alta"
 "HLVR_Options_Graphics_Textures_Ultra"		"Ultra"
+
+"HLVR_Options_Graphics_foveated_rendering"	"Renderização foveada"
+"HLVR_Options_Graphics_foveated_rendering_Desc"			"A renderização foveada usa dados de deteção ocular para que o jogo renderize com menor fidelidade as áreas para as quais não estás a olhar, melhorando assim o desempenho. É necessário que atives a partilha de dados de deteção ocular nas definições do teu headset de realidade virtual."
 
 "HLVR_Options_Graphics_Shadows_Base"			"Sombras"
 "HLVR_Options_Graphics_Shadows_Low"			"Baixa"
@@ -658,7 +665,204 @@
 
 "HLVR_Credits_ContractorsHeader"					"Equipas de desenvolvimento adicional"
 "HLVR_Credits_CastHeader"							"Elenco"
+
+
+
+// Commentary Titles
+
+// a1_intro_world
+"HLVR_Commentary_Intro1"							"Boas-vindas"
+"HLVR_Commentary_Intro2"							"Introdução"
+"HLVR_Commentary_Citadel_Vista"						"Vista para a Cidadela"
+"HLVR_Commentary_Greenhouse"						"Estufa"
+"HLVR_Commentary_Strider"							"Strider"
+"HLVR_Commentary_Refuge"							"Refúgio"
+"HLVR_Commentary_Olga"								"Olga"
+"HLVR_Commentary_Music"								"Música"
+"HLVR_Commentary_Alley"								"Rua"
+
+// a1_intro_world_2
+"HLVR_Commentary_Van_Crash"							"Acidente da carrinha"
+"HLVR_Commentary_Pacing1"							"Ritmo 1"
+"HLVR_Commentary_Pacing2"							"Ritmo 2"
+"HLVR_Commentary_Pacing3"							"Ritmo 3"
+"HLVR_Commentary_Russell_Typing"					"Russell a digitar"
+"HLVR_Commentary_Russell_Choreo"					"Coreografia das personagens"
+"HLVR_Commentary_GG_Training_1"						"Treino com luvas antigravidade 1"
+"HLVR_Commentary_GG_Training_2"						"Treino com luvas antigravidade 2"
+
+// a2_quarantine_entrance
+"HLVR_Commentary_Resin"								"Resina"
+"HLVR_Commentary_Toner_Intro"						"Quebra-cabeças \"Toners\""
+"HLVR_Commentary_Lighting"							"Iluminação"
+"HLVR_Commentary_Barnacles"							"Barnacles"
+"HLVR_Commentary_Pistol_Training1"					"Recarregar a pistola"
+"HLVR_Commentary_Locker_Hacking"					"Hackear"
+
+// a2_pistol
+"HLVR_Commentary_Health_Injectors"					"Seringas curativas"
+"HLVR_Commentary_Pistol_Training2"					"Treino com pistola"
+"HLVR_Commentary_Train_Cars"						"Agachar"
+"HLVR_Commentary_Breakable_Glass"					"Vidro quebrável"
+"HLVR_Commentary_Weapon_Upgrades"					"Melhoramentos de armas"
+"HLVR_Commentary_Comfort_Pacing"					"Conforto e ritmo do jogador"
+"HLVR_Commentary_Art_Pacing"						"Arte e ritmo"
+"HLVR_Commentary_Headcrab_Foreshadowing"			"Prenúncio do Headcrab"
+
+// a2_hideout
+"HLVR_Commentary_Mural"								"Mural do Half-Life"
+"HLVR_Commentary_Mural_Music"						"Motivos musicais"
+"HLVR_Commentary_Alyx_Reacts"						"Reações da Alyx"
+"HLVR_Commentary_Hideout_Interactivity"				"Interatividade com o esconderijo"
+"HLVR_Commentary_Hideout_Scene"						"Cena do esconderijo"
+
+// a2_headcrabs_tunnel
+"HLVR_Commentary_ArmoredHeadcrabs1"					"Headcrabs encouraçados 1"
+"HLVR_Commentary_ArmoredHeadcrabs2"					"Headcrabs encouraçados 2"
+"HLVR_Commentary_ArmoredHeadcrabs3"					"Headcrabs encouraçados 3"
+"HLVR_Commentary_ShotgunGate1"						"Obstáculo - Caçadeira 1"
+"HLVR_Commentary_ShotgunGate2"						"Obstáculo - Caçadeira 2"
+"HLVR_Commentary_ShotgunDesign1"					"Design da caçadeira 1"
+"HLVR_Commentary_ShotgunDesign2"					"Design da caçadeira 2"
+"HLVR_Commentary_DarknessGate"						"Obstáculo - Escuridão"
+"HLVR_Commentary_TonerAirlock"						"\"Toner\" de transição"
+"HLVR_Commentary_Flashlight1"						"Lanterna"
+"HLVR_Commentary_Flashlight2"						"Articulação da lanterna"
+"HLVR_Commentary_Sandwiches"						"Sanduíches"
+
+// a2_drainage
+"HLVR_Commentary_Budgeting"							"Orçamento"
+"HLVR_Commentary_Barnacle_Sounds"					"Sons dos Barnacles"
+"HLVR_Commentary_Manhack_Introduction"				"Sons dos robot-serras"
+"HLVR_Commentary_Exterior_Pacing"					"Ritmo no exterior"
+"HLVR_Commentary_Xen_Barrels"						"Infestação Xen"
+"HLVR_Commentary_Volumetric_Lighting"				"Iluminação volumétrica"
+
+// a2_train_yard
+"HLVR_Commentary_Combine_Sighting"					"Avistamento dos Combine"
+"HLVR_Commentary_Single_Combine"					"Primeiro Combine"
+"HLVR_Commentary_First_Combine_Skirmish"			"Luta contra os Combine"
+"HLVR_Commentary_Train_Crash"						"Colisão do comboio"
+"HLVR_Commentary_Eli_Rescue"						"Resgate do Eli"
+
+// a3_station_street
+"HLVR_Commentary_Melee"								"Não há pé de cabra?"
+"HLVR_Commentary_Vault_View"						"Vista para a Caixa-forte"
+"HLVR_Commentary_Throwing"							"Arremessar objetos"
+"HLVR_Commentary_Optional_Toner"					"Quebra-cabeças \"Toner\""
+"HLVR_Commentary_Substation_Music"					"Sons da subestação"
+
+// a3_hotel_lobby_basement
+"HLVR_Commentary_Physics_Sounds"					"Sons da física"
+"HLVR_Commentary_Liquid_Bottles"					"Líquido das garrafas"
+"HLVR_Commentary_Xen_Art"							"Estilo visual de Xen"
+"HLVR_Commentary_Xen_Animation"						"Animação da flora de Xen"
+"HLVR_Commentary_Reviver_Intro"						"Apresentação do Reanimador"
+"HLVR_Commentary_Reviver_Animation"					"Animações do Reanimador"
+"HLVR_Commentary_HLPR"								"Trailer do jogo"
+
+// a3_hotel_underground_pit
+"HLVR_Commentary_Teleport_Immersion"				"Teletransporte e imersão"
+"HLVR_Commentary_Reviver_Foreshadowing"				"Prenúncio do Reanimador"
+"HLVR_Commentary_Reviver_Training"					"Treino do Reanimador"
+"HLVR_Commentary_Reviver_Ground_Attack"				"Ataque rasteiro do Reanimador"
+"HLVR_Commentary_Elevator_Comfort"					"Conforto do elevador"
+"HLVR_Commentary_Substation_Design"					"Design da subestação"
+
+// a3_hotel_interior_rooftop
+"HLVR_Commentary_Xen_Response"						"Reação da flora de Xen"
+"HLVR_Commentary_Particle_Effects"					"Partículas em R.V."
+"HLVR_Commentary_Darkness"							"Escuridão"
+"HLVR_Commentary_Ammo_Balancing_1"					"Gestão das munições 1"
+"HLVR_Commentary_Ammo_Balancing_2"					"Gestão das munições 2"
+"HLVR_Commentary_Ammo_Balancing_3"					"Gestão das munições 3"
+"HLVR_Commentary_Double_Reviver"					"Luta com dois Reanimadores"
+
+// a3_hotel_street
+"HLVR_Commentary_Vort_Energy"						"Energia Vortigaunt"
+"HLVR_Commentary_Substation_Vort"					"Animações do Vortigaunt"
+"HLVR_Commentary_Prefabs"							"Prefabs"
+"HLVR_Commentary_Procedural_Displacement"			"Displacement processual"
+"HLVR_Commentary_Character_Movement"				"Movimento das personagens"
+"HLVR_Commentary_Trip_Mines"						"Minas a laser"
+"HLVR_Commentary_Combat_Pacing"						"Ritmo de combate"
+"HLVR_Commentary_Xen_World_Building"				"Contextualização - Xen"
+"HLVR_Commentary_Mannequin_Headcrab"				"Manequim e Headcrab"
+
+// a3_c17_processing_plant
+"HLVR_Commentary_Pistol_Hopper"						"Reservatório da pistola"
+"HLVR_Commentary_Soundscapes"						"Sons ambientais"
+"HLVR_Commentary_Suppressor_Intro"					"Apresentação do Supressor"
+"HLVR_Commentary_Environment_Art"					"Estilo visual dos ambientes"
+"HLVR_Commentary_AI_In_VR"							"I.A. em R.V."
+"HLVR_Commentary_Ladders"							"Escadas"
+
+// a3_distillery
+"HLVR_Commentary_Jeff"								"Jeff"
+"HLVR_Commentary_Xen_Ears"							"Orelhas de Xen"
+"HLVR_Commentary_Xen_Clams"							"Plantas carnívoras de Xen"
+"HLVR_Commentary_Larry"								"Larry"
+"HLVR_Commentary_Coughing"							"Tossir"
+"HLVR_Commentary_Single_Controller"					"Modo de um só comando"
+"HLVR_Commentary_Jeff_Attack"						"Ataque do Jeff"
+"HLVR_Commentary_Training_Alcove"					"Área de treino"
+"HLVR_Commentary_Jeff_Design"						"Design do Jeff"
+"HLVR_Commentary_Freezer_Toner_Puzzle"				"\"Toner\" na câmara frigorífica"
 "HLVR_Commentary_Elevator"							"Elevator"
+"HLVR_Commentary_Cheeky_Headcrab"					"Fuga do Headcrab atrevido"
+"HLVR_Commentary_Combine_Forcefields"				"Campos de forças dos Combine"
+"HLVR_Commentary_Sounds"							"Sons"
+"HLVR_Commentary_Jeff_Death"						"Morte do Jeff"
+
+// a4_c17_zoo
+"HLVR_Commentary_Antlion_Combat"					"Luta contra os Antlions"
+"HLVR_Commentary_Foliage"							"Vegetação"
+"HLVR_Commentary_Antlion_Sounds"					"Sons dos Antlions"
+"HLVR_Commentary_Anim_Interactables"				"Elementos interativos animados"
+"HLVR_Commentary_Toner_Puzzle1"						"Quebra-cabeças \"Toner\""
+"HLVR_Commentary_Toner_Puzzle2"						"Circuitos cruciais"
+
+// a4_c17_tanker_yard
+"HLVR_Commentary_Tractor_Beam"						"Feixe de tração"
+"HLVR_Commentary_Collaborator"						"Colaboradora"
+"HLVR_Commentary_Scavenger_Hideout"					"Esconderijo do recoletor"
+"HLVR_Commentary_Spectator_HUD"						"Interface de espectador"
+"HLVR_Commentary_Tanker_Yard_Combat"				"Luta no estaleiro de cisternas"
+
+// a4_c17_water_tower
+"HLVR_Commentary_Chasm_Puzzle"						"Quebra-cabeças do fosso"
+"HLVR_Commentary_Combine_Combat"					"Luta contra os Combine"
+"HLVR_Commentary_Vertical_Tower"					"Verticalidade"
+"HLVR_Commentary_Vault_Panel"						"Painel da Caixa-forte"
+
+// a4_c17_parking_garage
+"HLVR_Commentary_Strider_Intro"						"Apresentação do Strider"
+"HLVR_Commentary_Lone_Combine"						"Combine isolado"
+"HLVR_Commentary_Disabled_Strider"					"Strider desativado"
+"HLVR_Commentary_Lion_And_Mouse"					"O leão e o rato"
+"HLVR_Commentary_AI_Animation"						"IA e animação"
+"HLVR_Commentary_Elevator"							"Viagem de elevador"
+"HLVR_Commentary_Destructible_Cover"				"Cobertura destrutível"
+"HLVR_Commentary_Minigun"							"Metralhadora do Strider"
+"HLVR_Commentary_Doorframe_Bash"					"Destruição da saída"
+"HLVR_Commentary_Strider_Sounds"					"Sons do Strider"
+"HLVR_Commentary_Gauss_Cannon"						"Canhão de Gauss"
+"HLVR_Commentary_Destroy_Strider"					"Destruição do Strider"
+"HLVR_Commentary_Mounted_Gun"						"Arma montada"
+
+// a5_vault
+"HLVR_Commentary_Broken_Vault_Music"				"Música da Caixa-forte arrombada"
+"HLVR_Commentary_Sideways_Music"					"Música da sequência de lado"
+"HLVR_Commentary_Surreal_Vault"						"Caixa-forte surreal"
+"HLVR_Commentary_Vort_Lightning"					"Raios Vortigaunt"
+
+
+// a5_ending
+"HLVR_Commentary_Coetaneous"						"Entrelaçamento contemporâneo"
+"HLVR_Commentary_GMan_Room"							"Prisão do G-Man"
+
+
+
 // Game Tips
 "HLVR_LOADING_SCREEN_TIP_COUNT"				"22"
 "HLVR_LOADING_SCREEN_TIP_MAP_0_COUNT"		"6"		// a1_intro_world
@@ -682,5 +886,95 @@
 "HLVR_LOADING_SCREEN_TIP_MAP_18_COUNT"		"0"		// a4_c17_parking_garage
 "HLVR_LOADING_SCREEN_TIP_MAP_19_COUNT"		"0"		// a5_vault
 "HLVR_LOADING_SCREEN_TIP_MAP_20_COUNT"		"0"		// a5_ending
+
+"Workshop_Tag_Section"					"Marcadores do Workshop"
+
+"Workshop_Tag_AddonType"				"Tipo de addon"
+"Workshop_Tag_AddonType_Maps"			"Mapas"
+"Workshop_Tag_AddonType_Mods"			"Substituições e modificações para o jogo"
+"Workshop_Tag_AddonType_DevResources"	"Recursos para developers"
+"Workshop_Tag_AddonType_Other"			"Outro tipo de addon"
+
+"Workshop_Tag_GameContent"				"Conteúdo do jogo"
+"Workshop_Tag_GameContent_AssetPacks"	"Packs de recursos"
+"Workshop_Tag_GameContent_Prefabs"		"Prefabs"
+"Workshop_Tag_GameContent_NPCs"			"NPCs"
+"Workshop_Tag_GameContent_Weapons"		"Armas"
+"Workshop_Tag_GameContent_Models"		"Modelos"
+"Workshop_Tag_GameContent_Textures"		"Texturas"
+"Workshop_Tag_GameContent_Sounds"		"Sons"
+"Workshop_Tag_GameContent_Particles"	"Partículas"
+"Workshop_Tag_GameContent_QualityOfLife"	"Melhorias da experiência"
+"Workshop_Tag_GameContent_CustomMechanics"	"Mecânicas personalizadas"
+"Workshop_Tag_GameContent_ScriptsAndAI"		"Scripts e IA"
+"Workshop_Tag_GameContent_Misc"				"Conteúdo diverso"
+
+"Workshop_Tag_GameplayGenre"			"Género da jogabilidade"
+"Workshop_Tag_GameplayGenre_HLALike"	"Campanha estilo HL:A"
+"Workshop_Tag_GameplayGenre_Action"		"Ação"
+"Workshop_Tag_GameplayGenre_Puzzle"		"Quebra-cabeças"
+"Workshop_Tag_GameplayGenre_Showcase"	"Apresentações e paisagens"
+"Workshop_Tag_GameplayGenre_Platforming"	"Plataformas e escalada"
+"Workshop_Tag_GameplayGenre_Adventure" "Aventura"
+"Workshop_Tag_GameplayGenre_Stealth"	"Stealth/Furtivo"
+"Workshop_Tag_GameplayGenre_RPG"		"RPG"
+"Workshop_Tag_GameplayGenre_Arcade"		"Arcade e minijogos"
+"Workshop_Tag_GameplayGenre_Sandbox"	"Sandbox"
+"Workshop_Tag_GameplayGenre_Other"		"Outro género"
+
+"Workshop_Tag_Environment"				"Ambiente"
+"Workshop_Tag_Environment_Urban"		"Urbano"
+"Workshop_Tag_Environment_Xenfestation"	"Infestação Xen"
+"Workshop_Tag_Environment_Combine"		"Estruturas Combine"
+"Workshop_Tag_Environment_Rural"		"Rural"
+"Workshop_Tag_Environment_Nature"		"Natureza"
+"Workshop_Tag_Environment_Industrial"	"Industrial"
+"Workshop_Tag_Environment_Underground"	"Subterrâneo"
+"Workshop_Tag_Environment_Exotic"		"Exótico"
+"Workshop_Tag_Environment_Snow"			"Neve"
+"Workshop_Tag_Environment_Water"		"Água"
+"Workshop_Tag_Environment_Other"		"Outro ambiente"
+
+"Workshop_Tag_Theme"					"Tema"
+"Workshop_Tag_Theme_Valve"				"Jogos da Valve"
+"Workshop_Tag_Theme_Recreations"		"Reinterpretações e remakes"
+"Workshop_Tag_Theme_Ports"				"Conteúdo portado"
+"Workshop_Tag_Theme_OpenWorld"			"Mundo aberto"
+"Workshop_Tag_Theme_Defense"			"Defesa e arenas"
+"Workshop_Tag_Theme_Vehicle"			"Veículo"
+"Workshop_Tag_Theme_Horror"				"Terror"
+"Workshop_Tag_Theme_SciFi"				"Ficção científica"
+"Workshop_Tag_Theme_PopCulture"			"Cultura pop"
+"Workshop_Tag_Theme_Comedy"				"Comédia"
+"Workshop_Tag_Theme_Fantasy"			"Fantasia"
+"Workshop_Tag_Theme_Musical"			"Musical"
+"Workshop_Tag_Theme_Crime"				"Crime"
+"Workshop_Tag_Theme_Abstract"			"Abstrato"
+"Workshop_Tag_Theme_Historical"			"Histórico"
+"Workshop_Tag_Theme_Seasonal"			"Sazonal"
+"Workshop_Tag_Theme_Training"			"Treino"
+"Workshop_Tag_Theme_Educational"		"Didático"
+"Workshop_Tag_Theme_Other"				"Outro tema"
+
+"Workshop_Tag_Enemies"					"Tipos de inimigos e NPCs"
+"Workshop_Tag_Enemies_Combine"			"Soldados Combine"
+"Workshop_Tag_Enemies_Headcrabs"		"Headcrabs"
+"Workshop_Tag_Enemies_Zombies"			"Zombies"
+"Workshop_Tag_Enemies_Antlions"			"Antlions"
+"Workshop_Tag_Enemies_Jeff"				"Jeff"
+"Workshop_Tag_Enemies_Friendlies"		"Companheiros aliados"
+"Workshop_Tag_Enemies_Other"			"Outros inimigos"
+
+"Workshop_Tag_Length"					"Duração"
+"Workshop_Tag_Length_Short"				"Curta (menos de 20 min.)"
+"Workshop_Tag_Length_Long"				"Longa (1 hora)"
+"Workshop_Tag_Length_Campaign"			"Campanha (2 horas ou mais)"
+"Workshop_Tag_Length_Infinite"			"Infinita / Em loop"
+
+"Workshop_Tag_Difficulty"				"Dificuldade"
+"Workshop_Tag_Difficulty_NoCombat"		"Sem combate"
+"Workshop_Tag_Difficulty_Beginner"		"Principiante"
+"Workshop_Tag_Difficulty_Hardcore"		"Difícil"
+
 } 
 }
